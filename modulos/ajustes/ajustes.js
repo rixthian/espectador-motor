@@ -4,9 +4,10 @@
 !function(){
   'use strict';
   var D=document,W=window,H=D.documentElement;
-  if(W.EHAjustes)return;
+  function init(){
+  if(W.EHAjustes)return true;
   var raiz=D.querySelector('.sbz-lec'),barra=raiz&&raiz.querySelector('.sl-barra');
-  if(!raiz||!barra)return;
+  if(!raiz||!barra)return false;
   W.EHAjustes=1;
 
   var KEY='eh-aa',POS='eh-pos:'+location.pathname;
@@ -193,4 +194,10 @@
   W.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){mide();aplica();},250);},{passive:true});
   if(S.b)setTimeout(function(){if(H.getAttribute('data-tema')!==S.b)fondo(S.b);},400);
   setTimeout(ofrece,900);
+  return true;
+  }
+  /* Si la página aún no ha puesto el artículo (móvil, carga lenta), espera hasta 15 s */
+  if(!init()&&D.querySelector('[data-eh-art],.post-body,#eh-app,.sbz-lec,body')){
+    var n=0,iv=setInterval(function(){if(init()||++n>60)clearInterval(iv);},250);
+  }
 }();
