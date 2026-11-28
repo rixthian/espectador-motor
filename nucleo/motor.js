@@ -24,11 +24,12 @@
     portada:  { js: 'portada.js' },
     puente:   { js: 'puente.js' },
     efectos:  { js: 'efectos.js' },
+    ajustes:  { js: 'ajustes.js' },
     articulo: { css: 'articulo.css', js: 'articulo.js' }
   };
 
   /* Módulos que arrancan siempre, en este orden, después del armazón. */
-  var ARRANQUE = ['buscador', 'portada', 'articulo', 'efectos', 'puente'];
+  var ARRANQUE = ['buscador', 'portada', 'articulo', 'efectos', 'ajustes', 'puente'];
 
   var cargados = {};
 
