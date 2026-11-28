@@ -43,7 +43,7 @@
     'html[data-aa-on] .sbz-lec .sl-v :is(p.sl-n,li.sl-n,p.sl-capitular){font-size:calc(var(--aa-b,18px) * var(--aa-esc,1))!important;line-height:var(--aa-lh,1.75)!important;}' +
   'html[data-aa-on] .sbz-lec .sl-v .sl-dek{font-size:calc((var(--aa-b,18px) + 1px) * var(--aa-esc,1))!important;line-height:var(--aa-lh,1.75)!important}' +
   'html[data-aa-f] .sbz-lec .sl-v :is(p.sl-n,li.sl-n,p.sl-capitular,.sl-dek){font-family:var(--aa-ff)!important}' +
-  '.eh-aa-btn{font-weight:700;letter-spacing:.01em}.eh-aa-btn b{font:700 15px/1 Georgia,serif}.eh-aa-btn b i{font:700 11px/1 Georgia,serif;font-style:normal}' +
+  '.eh-aa-btn{display:inline-flex;align-items:center;justify-content:center}.eh-aa-btn svg{display:block}.eh-aa-btn{font-weight:700;letter-spacing:.01em}.eh-aa-btn b{font:700 15px/1 Georgia,serif}.eh-aa-btn b i{font:700 11px/1 Georgia,serif;font-style:normal}' +
   '#eh-aa-p{position:fixed;z-index:2147483000;width:min(340px,calc(100vw - 16px));box-sizing:border-box;padding:14px 14px 12px;border-radius:14px;max-height:calc(100vh - 16px);overflow:auto;' +
    'background:var(--tarjeta,var(--white,#fffdf6));color:var(--fg,var(--ink,#2a2418));border:1px solid var(--linea,#cdbf9d);box-shadow:0 18px 44px rgba(0,0,0,.28);font:500 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}' +
   '#eh-aa-p[hidden]{display:none}' +
@@ -105,7 +105,7 @@
 
   /* ---------- Botón Aa y panel ---------- */
   var btn=D.createElement('button');btn.type='button';btn.className='sl-b eh-aa-btn';btn.setAttribute('aria-haspopup','dialog');btn.setAttribute('aria-expanded','false');
-  btn.innerHTML='<b aria-hidden="true">A<i>a</i></b>';btn.title=t('aa');btn.setAttribute('aria-label',t('aa'));
+  btn.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="12" cy="12" r="10.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="6.6" r="1.7"/><path d="M6.2 9.4c3.8 1 7.8 1 11.6 0 .5-.1.8.2.9.6.1.4-.1.8-.6.9-1.2.3-2.3.5-3.4.6v2.3l1.4 4.6c.1.4-.1.8-.5.9-.4.1-.8-.1-.9-.5L12 14.6l-1.7 4.8c-.1.4-.5.6-.9.5-.4-.1-.6-.5-.5-.9l1.4-4.6v-2.3c-1.1-.1-2.2-.3-3.4-.6-.5-.1-.7-.5-.6-.9.1-.4.5-.7.9-.6z"/></svg>';btn.title=t('aa');btn.setAttribute('aria-label',t('aa'));
   var primero=barra.querySelector('[data-sl="idioma"]');
   if(primero)barra.insertBefore(btn,primero);else barra.appendChild(btn);
 
