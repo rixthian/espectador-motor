@@ -113,7 +113,19 @@ def main():
         if hechos >= POR_VUELTA or time.time() - comienzo > PRESUPUESTO:
             break
         w = e.get('wayback') or {}
-        if w.get('h') == e.get('h') and w.get('url'):
+        igual = w.get('h') == e.get('h') and w.get('url')
+        if igual and (w.get('feed') or ruta not in feeds):
+            continue
+        if igual:
+            # La página ya tiene copia; falta la del texto (el feed), que es la que prueba el contenido.
+            ts2, url2 = guardar(feeds[ruta])
+            hechos += 1
+            if ts2:
+                w['feed'] = url2
+                e['wayback'] = w
+                escribir(estado)
+                print('Copia del texto:', ruta, flush=True)
+            time.sleep(PAUSA)
             continue
         ts, url = guardar(SITIO + ruta)
         hechos += 1
