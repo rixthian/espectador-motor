@@ -4,7 +4,12 @@
   "estado": "pendiente",
   "h": "sha384-AL+sOxdVnpXcQjIVWLvLqtBqf62VE7GHjLeY8yzp/RQE6nXCPE5sQ0fGUAa1CK20",
   "id": "34f3b30a10289209c9c53b58",
-  "sello": "2026-11-27"
+  "sello": "2026-11-27",
+  "wayback": {
+   "fecha": "2026-11-29T22:27:52Z",
+   "h": "sha384-AL+sOxdVnpXcQjIVWLvLqtBqf62VE7GHjLeY8yzp/RQE6nXCPE5sQ0fGUAa1CK20",
+   "url": "https://web.archive.org/web/20261129222752/https://www.eedh.us/2026/02/bolivarianismo-una-filosofia-no-un_8.html"
+  }
  },
  "/2026/10/blog-post.html": {
   "enviado": "2026-11-29T21:50:52Z",
@@ -18,14 +23,24 @@
   "estado": "pendiente",
   "h": "sha384-1IyshR7xCK3Af/Cuxkl9VlGba+pmEIk16gApoSkOior0HyApAXsiz1VrSTku5EEJ",
   "id": "fdba0616ef41c1ff792f49f8",
-  "sello": "2026-11-27"
+  "sello": "2026-11-27",
+  "wayback": {
+   "fecha": "2026-11-29T22:29:49Z",
+   "h": "sha384-1IyshR7xCK3Af/Cuxkl9VlGba+pmEIk16gApoSkOior0HyApAXsiz1VrSTku5EEJ",
+   "url": "https://web.archive.org/web/20261129222949/https://www.eedh.us/2026/10/blog-post_25.html"
+  }
  },
  "/2026/10/cronica-i-el-intendente-que-rechazo_8.html": {
   "enviado": "2026-11-29T21:51:00Z",
   "estado": "pendiente",
   "h": "sha384-uYtZBTflZGvOV+vzk7K1uyRq7HoiWa0Rgs25/0hL6r+DD6k0LHwIrnkQG6CJjQ1j",
   "id": "b752405e8434b0d6b01d9659",
-  "sello": "2026-11-27"
+  "sello": "2026-11-27",
+  "wayback": {
+   "fecha": "2026-11-29T22:31:31Z",
+   "h": "sha384-uYtZBTflZGvOV+vzk7K1uyRq7HoiWa0Rgs25/0hL6r+DD6k0LHwIrnkQG6CJjQ1j",
+   "url": "https://web.archive.org/web/20261129223131/https://www.eedh.us/2026/10/cronica-i-el-intendente-que-rechazo_8.html"
+  }
  },
  "/2026/10/cronicas-de-la-venezuela-colonial-una_6.html": {
   "enviado": "2026-11-29T21:51:09Z",
@@ -39,7 +54,13 @@
   "estado": "pendiente",
   "h": "sha384-6nr/Ty7bFad1O5qY3mK16HpTgIxpZ/RHitas9YMFd9H4WlY71uDSOjjOR0CKR937",
   "id": "7bdd7653b4fae865383bef1b",
-  "sello": "2026-11-27"
+  "sello": "2026-11-27",
+  "wayback": {
+   "fecha": "2026-11-29T22:33:43Z",
+   "feed": "https://web.archive.org/web/20261129223345/https://www.eedh.us/feeds/posts/default/711047250013372881?alt=json",
+   "h": "sha384-6nr/Ty7bFad1O5qY3mK16HpTgIxpZ/RHitas9YMFd9H4WlY71uDSOjjOR0CKR937",
+   "url": "https://web.archive.org/web/20261129223343/https://www.eedh.us/2026/10/el-numero-17-vida-y-muerte-de-abraham.html"
+  }
  },
  "/2026/10/estudiar-en-el-mundo-becas-embajadas-y_8.html": {
   "enviado": "2026-11-29T21:51:17Z",
@@ -137,6 +158,13 @@
   "estado": "pendiente",
   "h": "sha384-bKcQoCU0A618dMXw1my27Ra/hzti1wosT4vHK+HhM2sF3e33LaBLN1Aea+YUwsil",
   "id": "cbd3d762f4b511a5f55f7873",
+  "sello": "2026-11-29"
+ },
+ "/2026/11/cronica-15-el-orinoco-de-los-misioneros.html": {
+  "enviado": "2026-11-29T22:26:29Z",
+  "estado": "pendiente",
+  "h": "sha384-3H/T9Rs9GwLzdK3iBfsB66l9wwtj2xt1h1hPQscrJnSPwKmYZz4jT5sxZ9eWZErD",
+  "id": "87abfefef6197ae02f5c8b83",
   "sello": "2026-11-29"
  },
  "/2026/11/cronica-2-el-orinoco-de-los-misioneros.html": {
