@@ -1,0 +1,38 @@
+# Registra los sellos de autoría del blog en la blockchain de Bitcoin (OpenTimestamps).
+# Gratis: OpenTimestamps no cobra y GitHub Actions es gratuito en repositorios públicos.
+# Corre cada 3 horas y también se puede lanzar a mano desde la pestaña Actions.
+name: Sellos en Bitcoin
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sellos-bitcoin
+  cancel-in-progress: false
+
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cliente de OpenTimestamps
+        run: pip install opentimestamps-client==0.8.0
+      - name: Registrar sellos nuevos y recoger pruebas confirmadas
+        run: python herramientas/ots/registrar.py
+      - name: Guardar los cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sellos/ots
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "sellos: registro en Bitcoin (OpenTimestamps)"
+          git push
