@@ -37,6 +37,7 @@
 #eh-home{zoom:var(--cnvs-z)!important}
 .post-body > .sbz-lec{max-width:var(--cnvs-content)!important}
 .eh-art-cab{max-width:var(--cnvs-content)!important}
+@media (min-width:772px){.post-body .sbz-lec section.sl-sec > p.sl-n, .post-body .sbz-lec header.sl-cab > p.sl-dek{font-size:clamp(18px,calc(min(var(--cnvs-content),100vw) * 0.02333),21px)!important}}
 @media (min-width:1060px){.sbz-lec figure.sl-fig{width:min(var(--cnvs-wide),calc((100vw - 2*var(--cnvs-gutter))/var(--cnvs-z)))!important;max-width:none!important;margin-left:50%!important;margin-right:0!important;transform:translateX(-50%)!important}}
 @media (min-width:1060px){.eh-art-cab{width:min(var(--cnvs-wide),calc((100vw - 2*var(--cnvs-gutter))/var(--cnvs-z)))!important;max-width:none!important;margin-left:50%!important;margin-right:0!important;transform:translateX(-50%)!important}}
 }
