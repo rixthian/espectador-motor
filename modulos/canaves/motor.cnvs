@@ -12,11 +12,14 @@ install calligraphy
 
 # The page opens up on big screens: the text column is 900 px wide,
 # pictures go wider, and everything grows on desktops, TVs and consoles.
+# On wide columns the reading text grows from 18 to 21 px, so lines stay
+# easy to follow; phones keep their own size.
 layout
   content 900
   wide 1100
   gutter 16 to 48
   grow from 1280 to 3840 by 2.4
+  text 18 to 21
 
 theme main
   color background = "#fbfaf7"
@@ -33,11 +36,13 @@ theme main
   role title = ".eh-art-cab"
   role figure = ".sbz-lec figure.sl-fig"
   role home = "#eh-home"
+  role prose = ".post-body .sbz-lec section.sl-sec > p.sl-n, .post-body .sbz-lec header.sl-cab > p.sl-dek"
   scale article
   scale title
   scale home
   measure article
   measure title
+  fit prose
   wide figure
   wide title
 
