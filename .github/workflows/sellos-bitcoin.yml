@@ -31,7 +31,8 @@ jobs:
         run: python herramientas/ots/registrar.py
       - name: Copia en la Wayback Machine
         continue-on-error: true
-        run: python herramientas/wayback/archivar.py
+        timeout-minutes: 25
+        run: python -u herramientas/wayback/archivar.py
       - name: Guardar los cambios
         run: |
           git config user.name "github-actions[bot]"
