@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/10/blog-post_25.html
+Huella SHA-384 del texto: sha384-1IyshR7xCK3Af/Cuxkl9VlGba+pmEIk16gApoSkOior0HyApAXsiz1VrSTku5EEJ
+Firma digital Ed25519 del autor: nq612EFFMilIyGzR0i3L7HyNLB3EnZKqUwGUTWozT29OimvJ4F+Ne3OHrRFC/nkwafx3uZY0Lo3LG9VpA36GBg==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

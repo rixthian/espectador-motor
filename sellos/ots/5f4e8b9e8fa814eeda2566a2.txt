@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/el-estado-que-se-estampo-su-propia.html
+Huella SHA-384 del texto: sha384-tl3eQXWyWJvfwBQN5MJ9If8zY22m/IVDpPFmuvnFcQ48YPb+4mv2Ouylnh0885y4
+Firma digital Ed25519 del autor: FSo46QGsgAo8gS6m8F1H8BVJwm0Sf1MH4/4XJHQu6zNaMlP2yYYmzLWOAs9t571rS0qqLfJFG0WT0c5Z/lnpDA==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

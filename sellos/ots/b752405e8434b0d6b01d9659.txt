@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/10/cronica-i-el-intendente-que-rechazo_8.html
+Huella SHA-384 del texto: sha384-uYtZBTflZGvOV+vzk7K1uyRq7HoiWa0Rgs25/0hL6r+DD6k0LHwIrnkQG6CJjQ1j
+Firma digital Ed25519 del autor: QpBoDrwA2F15Fypn3VFZtuE1MPa2+uLD4paF/vmThlMkj5xE+PQVsZjFoy5ZUEGIeOpPjmUtE5vnm6Dud1GXDg==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

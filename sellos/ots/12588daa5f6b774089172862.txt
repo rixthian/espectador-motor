@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/la-moneda-que-caracas-pidio-y-la-corona.html
+Huella SHA-384 del texto: sha384-WC0j1PZogftDDIJQoK25f/8+nrokvMml+QJ/uy7rtEuu/1ViwWn5s+IvXpM9kpSu
+Firma digital Ed25519 del autor: FgmNVU5BUnVcKCwwv/LiCbzlQu6IOKxF8ncvUEsIyolMBS9nEHXvQxCsLJuyNnw8lwRbGd0aaDOdvBpJnVqZCA==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/el-sultan-del-sello-llevaba-casi-un-mes.html
+Huella SHA-384 del texto: sha384-u8jlc8viFpdDgpd88Kw2GB7o/yP0tjwy1z2vfR1nkaoe/IE1smMipnUlWxracK3l
+Firma digital Ed25519 del autor: tieAMHhb4iJULUycZfPXYQ/ECvfyfw7lAhztUo93LHKu4yQ6w+9vhUPA/fDfqklO9A4vU3iqn2A6IzNXRd5YAw==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

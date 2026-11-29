@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/la-perla-que-delataba-al-falsificador.html
+Huella SHA-384 del texto: sha384-Ef9g7h56QvYLAUOijwA29IeXAfRrRc7skusluMnin+aAyHJokG+A/x1gp103+Ido
+Firma digital Ed25519 del autor: Rzy19glwm/o70Z9kOluJJEJ+ZoMmoB2rNF1wYGD6TICAspuASx26FRsURrSOuWUESHjoEWWntQFltuVgQso+Bw==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

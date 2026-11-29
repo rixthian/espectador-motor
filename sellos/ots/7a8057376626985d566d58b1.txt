@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/pena-de-muerte-al-falsificador-el.html
+Huella SHA-384 del texto: sha384-dDJ0cT/3EmomzywspfyJUYJe4iu1bLlNC/gDoaP56N171Xy4MaWeWtODxDP40BjS
+Firma digital Ed25519 del autor: CFerxGhkIAiWjxkqx+aXPm8sIpWOZa5g4+FUIf8D1G0qj+d+xbOjwkx38WUji+TABqR0YUnn1IstLgPqDrEcDw==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

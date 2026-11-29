@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/el-hombre-que-pagaba-el-correo-como.html
+Huella SHA-384 del texto: sha384-NR8tvwOVTMY17rBoRgxA41nVfaD1XFwXCbVG2QjagIE+WcMv393wJzAVpBxQmYr+
+Firma digital Ed25519 del autor: Q+NimvhRXjwy6joPwreXBVSdOjxuflk5/qBxWC6v9eH7GBTAayooGp9vohfzD0prlYmeisH2Q6wb0hYuk/0vCQ==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

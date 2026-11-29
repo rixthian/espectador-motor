@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/el-dorado-i-el-hombre-que-se-banaba-en.html
+Huella SHA-384 del texto: sha384-JvukbP4lA6Rk1eeup7KYA4iAOtHHDfQxoLnevdehrhcUSvmAQti0CmtZoJ3Mkhi+
+Firma digital Ed25519 del autor: LPR3vE0dsIsGJ6BZVIeizTMqhLryi2FcBVLeGRUpuXv8b6KVEFRFUyBHZ8AfPFYVjr4msOR/IEkuSV6BWcSTBw==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

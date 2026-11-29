@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/10/cronicas-de-la-venezuela-colonial-una_6.html
+Huella SHA-384 del texto: sha384-XqB5tkB4LBu/C1bgFcKvQgXzJoafSvCix3Tn2Ss4Gcr2R6SlFODkdFKC9adV61sl
+Firma digital Ed25519 del autor: PpdegcN+5DxjBVm97m6n2kcWIzhv2OWv88wpP5qAvlpRBsmWCs/na3jybJaMYLaooWU1ih/ZTTepcalHWuSjAg==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

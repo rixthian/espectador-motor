@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/un-nombre-para-el-dinero-el-bolivar-de.html
+Huella SHA-384 del texto: sha384-6e3dY3WQLUpHY1/jkrlmynWXi1L5fnOwbgtyketsC8fJsqNQvtIpeLvMsHQXCagL
+Firma digital Ed25519 del autor: VezRhuj4wswegKR8wWRDCwKzyru2hHuXpBezn3YxnCaeB7LFtRsvMnboIto3kReDJAEj4b3yLFjMo8vVvQrjDw==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

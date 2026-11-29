@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/un-caballo-que-cambio-de-rumbo-los.html
+Huella SHA-384 del texto: sha384-U26COhGNtAl/1gLNZhozRNi7y0GOVPC6fRJbnLSDxPI9rEzY40Bn2tno2uZd5paJ
+Firma digital Ed25519 del autor: +BZTvIwQ1KyTf2BeKJkxoAsU2blYhe+hTbfwfOLbuXj/KgG87ntLatT58FvwI0aKcN/YPxGVGAEh3c+tktaGCQ==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

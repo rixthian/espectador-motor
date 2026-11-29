@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/cuarenta-anos-buscando-una-moneda-de-la.html
+Huella SHA-384 del texto: sha384-mha7TBUCmQK8KcbVT9o13tPofoZNqqOo2vF6JpCcjx7UQ5X2RwEyovA6vpEvzdk8
+Firma digital Ed25519 del autor: MCHck7xhV/HU77gZz7yBg9ES8Gi7zJlFDWr1g2j8lCYoe9FTffExtYFNbxY44MEz8oqWn1+okOlYn9glHPdzDQ==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/el-bolivar-que-valia-del-banco-central.html
+Huella SHA-384 del texto: sha384-Lu58An0Er7iFPaPHsSKelL8bIImjDbFcG6ijotQD83XcVd+PSGH6TtshJ2GltFdz
+Firma digital Ed25519 del autor: D3Vbjw6y1ILZkhbhFWz/aOivhpcJ2euODzqhfgFMywqASuknGhgOBIyHh42SzUz2GRSFqYboOiGBoam7wnXNCQ==
+Fecha del sello: 2026-11-27
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/quien-escribio-venezuela-cuatro-siglos.html
+Huella SHA-384 del texto: sha384-lL91n3zfVQkFMFAKQNyvkABVYSjXDriVIxd2YJhk7eoV9jAUnyhTa0dkh/SgdPZs
+Firma digital Ed25519 del autor: iOLb6NRbDUZD+OCV2ujQIfjfNByKZmiwGSHT37zAZUH2m2kAd35L6Wb+4cWZM9BfQrOUHsGHaP+REU1Q/YPhCA==
+Fecha del sello: 2026-11-28
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

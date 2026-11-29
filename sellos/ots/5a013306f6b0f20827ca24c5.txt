@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/los-ojos-de-francia-depons-y-dauxion.html
+Huella SHA-384 del texto: sha384-HVlkoH/NzMAJa5gzoNDyopMrvUK7Zv0OosePUC5q0axAe5TBH4evOUK2slnnw8cR
+Firma digital Ed25519 del autor: aXs6ZgRPnIKC6JBVriJ47zw2stsqa4tLqO4SqhhqkA7W10bB0m8hd7srGs/zDvoKbpFfoVeyeL/U7+Z8C4f6Ag==
+Fecha del sello: 2026-11-28
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org
