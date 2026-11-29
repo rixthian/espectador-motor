@@ -26,6 +26,7 @@ SITIO = 'https://www.eedh.us'
 ESTADO = os.path.join('sellos', 'ots', 'estado.json')
 POR_VUELTA = int(os.environ.get('EEDH_WAYBACK_POR_VUELTA', '8'))
 PAUSA = 20
+PRESUPUESTO = int(os.environ.get('EEDH_WAYBACK_SEGUNDOS', str(20 * 60)))  # tiempo máximo por vuelta
 UA = 'eedh-archivo/1.0 (+https://www.eedh.us)'
 
 
@@ -89,7 +90,14 @@ def iso(ts):
     return f'{ts[0:4]}-{ts[4:6]}-{ts[6:8]}T{ts[8:10]}:{ts[10:12]}:{ts[12:14]}Z'
 
 
+def escribir(estado):
+    with open(ESTADO, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(estado, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write('\n')
+
+
 def main():
+    comienzo = time.time()
     if not os.path.exists(ESTADO):
         print('Todavía no hay estado de los sellos.')
         return 0
@@ -102,7 +110,7 @@ def main():
         feeds = {}
     hechos = 0
     for ruta, e in sorted(estado.items()):
-        if hechos >= POR_VUELTA:
+        if hechos >= POR_VUELTA or time.time() - comienzo > PRESUPUESTO:
             break
         w = e.get('wayback') or {}
         if w.get('h') == e.get('h') and w.get('url'):
@@ -110,7 +118,7 @@ def main():
         ts, url = guardar(SITIO + ruta)
         hechos += 1
         if not ts:
-            print('Sin copia todavía:', ruta, url)
+            print('Sin copia todavía:', ruta, url, flush=True)
             time.sleep(PAUSA)
             continue
         nuevo = {'h': e.get('h'), 'fecha': iso(ts), 'url': url}
@@ -120,11 +128,10 @@ def main():
             if ts2:
                 nuevo['feed'] = url2
         e['wayback'] = nuevo
-        print('Copia:', ruta, nuevo['fecha'])
+        escribir(estado)  # se guarda tras cada copia, por si la vuelta se corta
+        print('Copia:', ruta, nuevo['fecha'], flush=True)
         time.sleep(PAUSA)
-    with open(ESTADO, 'w', encoding='utf-8', newline='\n') as f:
-        json.dump(estado, f, ensure_ascii=False, indent=1, sort_keys=True)
-        f.write('\n')
+    escribir(estado)
     con = sum(1 for v in estado.values() if (v.get('wayback') or {}).get('h') == v.get('h'))
     print(f'{con} de {len(estado)} sellos con copia en la Wayback Machine')
     return 0
