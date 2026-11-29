@@ -52,13 +52,27 @@ var OLD=[
 [101164,'Calzadas del Imperio romano','Red de calzadas romanas, griegas y fenicias. Wikimedia Commons (CC0).']]],
 ['Tierra Santa',[
 [88248,'Palestina · 1790','Mapa de Tierra Santa de finales del siglo XVIII.']]]];
+/* Lámina: el mapa antiguo se pinta en un lienzo del tamaño de la pantalla, y solo la parte que se ve.
+   Antes era una sola imagen que al acercar crecía a millones de píxeles y cerraba la página en los teléfonos. */
+var Lamina=L.Renderer.extend({options:{padding:0.25},
+initialize:function(url,b,o){L.Renderer.prototype.initialize.call(this,o);this._b=L.latLngBounds(b);this._op=o&&o.opacity!=null?o.opacity:1;var y=this,im=new Image();im.decoding='async';im.onload=function(){y._listo=1;if(y._map)y._pinta()};im.src=url;this._im=im},
+_initContainer:function(){var c=this._container=document.createElement('canvas');c.className='mt-lamina';c.style.opacity=this._op;this._ctx=c.getContext('2d')},
+_destroyContainer:function(){L.DomUtil.remove(this._container);delete this._ctx;delete this._container},
+_updatePaths:function(){},
+_update:function(){if(this._map._animatingZoom&&this._bounds)return;L.Renderer.prototype._update.call(this);var b=this._bounds,s=b.getSize(),c=this._container,r=Math.min(window.devicePixelRatio||1,2,Math.sqrt(16e6/Math.max(1,s.x*s.y)));L.DomUtil.setPosition(c,b.min);c.width=Math.max(1,Math.round(s.x*r));c.height=Math.max(1,Math.round(s.y*r));c.style.width=s.x+'px';c.style.height=s.y+'px';this._r=r;this._pinta()},
+_pinta:function(){var x=this._ctx,m=this._map;if(!x||!m||!this._bounds)return;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,this._container.width,this._container.height);if(!this._listo)return;
+var o=this._bounds.min,s=this._bounds.getSize(),nw=m.latLngToLayerPoint(this._b.getNorthWest()).subtract(o),se=m.latLngToLayerPoint(this._b.getSouthEast()).subtract(o),W=se.x-nw.x,H=se.y-nw.y;if(W<=0||H<=0)return;
+var x0=Math.max(0,nw.x),y0=Math.max(0,nw.y),x1=Math.min(s.x,se.x),y1=Math.min(s.y,se.y);if(x1<=x0||y1<=y0)return;
+var iw=this._im.naturalWidth,ih=this._im.naturalHeight,r=this._r;x.imageSmoothingEnabled=true;try{x.imageSmoothingQuality='high'}catch(e){}
+x.drawImage(this._im,(x0-nw.x)/W*iw,(y0-nw.y)/H*ih,Math.max((x1-x0)/W*iw,.01),Math.max((y1-y0)/H*ih,.01),x0*r,y0*r,(x1-x0)*r,(y1-y0)*r)},
+setOpacity:function(v){this._op=v;if(this._container)this._container.style.opacity=v;return this}});
 var sel=$('mt-old'),info={},oldLay=null;
 sel.innerHTML='<option value="">Ninguno · solo el presente</option>'+OLD.map(function(g){return '<optgroup label="'+g[0]+'">'+g[1].map(function(m){info[m[0]]=m;return '<option value="'+m[0]+'">'+m[1]+'</option>'}).join('')+'</optgroup>'}).join('');
 map.createPane('antiguo');map.getPane('antiguo').style.zIndex=350;
 sel.onchange=function(){ponOld(sel.value,true)};
 function ponOld(id,volar){if(oldLay){map.removeLayer(oldLay);oldLay=null}$('mt-oldctl').hidden=!id;if(!id){cortina(false);return}
 var P=PROPIOS[id];
-if(P){oldLay=L.imageOverlay(MAPAS_URL+P.img,P.b,{pane:'antiguo',opacity:$('mt-op').value/100,attribution:'Mapa antiguo: ajuste propio'}).addTo(map);$('mt-oldinfo').textContent=info[id][2];if(volar)map.flyToBounds(P.b,{duration:1.2});cortina($('mt-cort').checked);return}
+if(P){oldLay=new Lamina(MAPAS_URL+P.img,P.b,{pane:'antiguo',opacity:$('mt-op').value/100,attribution:'Mapa antiguo: ajuste propio'}).addTo(map);$('mt-oldinfo').textContent=info[id][2];if(volar)map.flyToBounds(P.b,{duration:1.2});cortina($('mt-cort').checked);return}
 oldLay=L.tileLayer('https://mapwarper.net/maps/tile/'+id+'/{z}/{x}/{y}.png',{pane:'antiguo',opacity:$('mt-op').value/100,maxZoom:19,attribution:'Mapa antiguo: Map Warper'}).addTo(map);
 $('mt-oldinfo').innerHTML=info[id][2]+' <a href="https://mapwarper.net/maps/'+id+'" target="_blank" rel="noopener">Ficha</a>';
 if(volar){$('mt-load').style.display='block';fetch('https://mapwarper.net/api/v1/maps/'+id+'.json').then(function(r){return r.json()}).then(function(j){var b=j.data.attributes.bbox.split(',').map(Number);map.flyToBounds([[b[1],b[0]],[b[3],b[2]]],{duration:1.2})}).catch(function(){}).then(function(){$('mt-load').style.display='none'})}
@@ -97,7 +111,9 @@ var LUG=[
 ['economia',[[10.82,-64.19,'Cubagua: las perlas'],[10.506,-66.914,'Caracas']]],
 ['cronicas-de-la-venezuela-colonial',[[10.506,-66.914,'Caracas colonial']]]];
 var artLay=L.layerGroup(),artsPos=[];
-fetch('/feeds/posts/default?alt=json&max-results=150').then(function(r){return r.json()}).then(function(j){var es=j.feed.entry||[];var mapo=[];
+/* Todos los artículos, por tandas (Blogger entrega pocos de una vez) y con el feed ligero, sin el texto completo */
+function todas(){var out=[];function pag(i,v){return fetch('/feeds/posts/summary?alt=json&max-results=25&start-index='+i).then(function(r){return r.json()}).then(function(j){var es=(j.feed&&j.feed.entry)||[];out=out.concat(es);return es.length&&v<60?pag(i+es.length,v+1):out})}return pag(1,0)}
+todas().then(function(es){var mapo=[];
 es.forEach(function(e){var u=(e.link.filter(function(l){return l.rel=='alternate'})[0]||{}).href||'',t=e.title.$t,im=(e.media$thumbnail&&e.media$thumbnail.url||'').replace(/\/s72-c\//,'/w640/'),cats=(e.category||[]).map(function(c){return c.term});
 var cm=(e.content&&e.content.$t||'').match(/<img[^>]+src="([^"]+)"/);if(cm)im=cm[1].replace(/\/s\d+(-[a-z]+)?\/|\/w\d+-h\d+[^/]*\//,'/w640/');
 LUG.forEach(function(g){if(u.indexOf(g[0])>-1)g[1].forEach(function(p){L.marker([p[0],p[1]],{icon:pin('#13254a')}).bindPopup('<div class="mt-pop"><small>De nuestros artículos</small>'+(im?'<img src="'+esc(im)+'" alt="">':'')+'<b>'+esc(p[2])+'</b>'+esc(t)+'<br><a href="'+esc(u)+'">Leer el artículo →</a></div>').addTo(artLay)})});
