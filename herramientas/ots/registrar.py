@@ -7,7 +7,8 @@ Cada vez que corre:
      SHA-384 del artículo, la firma del autor y la fecha) y la envía a los servidores
      gratuitos de OpenTimestamps. Solo viaja la huella de la constancia, nunca el texto.
   3. Para cada prueba pendiente pregunta si Bitcoin ya la confirmó y, si es así,
-     guarda la prueba completa con su número de bloque y su fecha.
+     guarda la prueba completa con su número de bloque, su fecha y la transacción de
+     Bitcoin que la lleva (comprobada en un explorador público), para enlazarla.
   4. Escribe sellos/ots/estado.json, que lee la ventana del sello en el blog.
 
 Cualquiera puede comprobar una constancia en https://opentimestamps.org subiendo el
@@ -61,6 +62,33 @@ def bloque_bitcoin(ots_path):
     return min(alturas) if alturas else None
 
 
+def transaccion(ots_path, altura, vistas):
+    """Transacción de Bitcoin que lleva la prueba al bloque `altura`, comprobada en mempool.space.
+
+    El cliente escribe en `ots info` la línea "Transaction id ..." justo antes de la rama que
+    termina en BitcoinBlockHeaderAttestation(altura); se toma esa y se confirma que de verdad
+    está en ese bloque. Si no se puede comprobar ahora, devuelve None y se intenta otra vez.
+    """
+    info = subprocess.run(['ots', 'info', ots_path], capture_output=True, text=True).stdout
+    ultima = None
+    for linea in info.splitlines():
+        m = re.search(r'Transaction id ([0-9a-f]{64})', linea, re.I)
+        if m:
+            ultima = m.group(1).lower()
+            continue
+        m = re.search(r'BitcoinBlockHeaderAttestation\((\d+)\)', linea)
+        if not (m and ultima and int(m.group(1)) == altura):
+            continue
+        if ultima not in vistas:
+            try:
+                vistas[ultima] = leer_json(f'https://mempool.space/api/tx/{ultima}/status').get('block_height')
+            except Exception:
+                vistas[ultima] = None
+        if vistas[ultima] == altura:
+            return ultima
+    return None
+
+
 def fecha_bloque(altura):
     """Fecha del bloque (UTC) según mempool.space; vacía si no responde."""
     try:
@@ -86,6 +114,7 @@ def main():
         with open(ESTADO, encoding='utf-8') as f:
             estado = json.load(f)
     nuevos = confirmados = 0
+    vistas = {}  # transacciones ya comprobadas en esta vuelta
     for ruta, s in sorted(sellos.items()):
         if not isinstance(s, dict) or not s.get('h'):
             continue
@@ -113,12 +142,17 @@ def main():
             if altura:
                 e.update({'estado': 'bitcoin', 'bloque': altura, 'fecha': fecha_bloque(altura)})
                 confirmados += 1
+        if e.get('estado') == 'bitcoin' and not e.get('tx') and e.get('bloque'):
+            tx = transaccion(ots, e['bloque'], vistas)
+            if tx:
+                e['tx'] = tx  # la ventana del sello enlaza esta transacción
         estado[ruta] = e
     with open(ESTADO, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(estado, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write('\n')
     print(f'{len(estado)} sellos · {nuevos} enviados ahora · {confirmados} confirmados ahora · '
-          f'{sum(1 for v in estado.values() if v.get("estado") == "bitcoin")} en Bitcoin')
+          f'{sum(1 for v in estado.values() if v.get("estado") == "bitcoin")} en Bitcoin · '
+          f'{sum(1 for v in estado.values() if v.get("tx"))} con su transacción')
     return 0
 
 
