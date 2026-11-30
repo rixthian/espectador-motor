@@ -1,0 +1,17 @@
+{
+  "id": "petermann-1869",
+  "titulo": "Venezuela y el Orinoco, itinerario de Humboldt y Bonpland (Petermann, 1869)",
+  "imagen": "petermann-1869.webp",
+  "limites": {
+    "sur": 2.3126,
+    "oeste": -68.5124,
+    "norte": 10.7115,
+    "este": -62.9316
+  },
+  "proyeccion": "Mercator web (EPSG:3857)",
+  "ajuste": "11 puntos de control, ajuste afín (sin deformar el grabado)",
+  "error_medio_km": 17,
+  "error_max_km": 29,
+  "nota": "Se retiraron del grabado el recuadro de México y el rótulo del título para no cubrir el mapa de hoy. El rumbo de los ríos del sur es esquemático.",
+  "fuente": "Petermanns Geographische Mitteilungen, 1869, mapa especial de A. v. Humboldt en Venezuela y el Orinoco (Wikimedia Commons), dominio público"
+}
