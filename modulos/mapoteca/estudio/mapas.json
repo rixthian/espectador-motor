@@ -84,24 +84,6 @@
 "licencia": "por verificar",
 "fuente": "https://commons.wikimedia.org",
 "estado": "pendiente"
-},
-{
-"id": "israel-1972",
-"siglo": "20",
-"fecha": "marzo de 1972",
-"titulo": "Israel, mapa político",
-"autor": "Agencia Central de Inteligencia de EE. UU. (CIA)",
-"conservacion": "Biblioteca Perry-Castañeda, Universidad de Texas en Austin",
-"cobertura": "Israel con sus distritos, ciudades, caminos y ferrocarriles, y los países vecinos. Rotula los territorios ocupados tal como los llamaba el documento en 1972.",
-"resumen": "Mapa político de Israel de la CIA, con distritos, caminos y ferrocarriles.",
-"archivo": "Escaneo de la Biblioteca Perry-Castañeda, sin retoques",
-"ancho": 984,
-"alto": 1472,
-"licencia": "Publicado por la Universidad de Texas como obra del gobierno de EE. UU.",
-"fuente": "https://maps.lib.utexas.edu/maps/israel.html",
-"nota": "Se muestra el escaneo completo, con su leyenda. 984 × 1.472 px es el tamaño más grande que ofrece la fuente; no se agrandó.",
-"pendiente": "confirmar con la biblioteca la condición de dominio público.",
-"estado": "listo"
 }
 ]
 }
