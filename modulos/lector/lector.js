@@ -45,15 +45,21 @@ document.body.appendChild(pl);
 var plEt=pl.querySelector('.sl-pl-et'),plTit=pl.querySelector('.sl-pl-tit'),plBar=pl.querySelector('.sl-pl-barra span'),bPlay=pl.querySelector('[data-a="play"]'),selVel=pl.querySelector('[data-a="vel"]'),selVoz=pl.querySelector('[data-a="voz"]');
 var VS=[],voz=null,vel=parseFloat(lee('sl-vel'))||1;selVel.value=String(vel);if(selVel.value!==String(vel)){vel=1;selVel.value='1';}
 var els=[],idx=0,partes=null,pi=0,estado='parado',token=0,actual=null,habla=false;
+/* Voces: primero las naturales (Paulina, Mónica, las «Natural» de Edge, Google...); las voces de juguete
+   de Apple (Eddy, Flo, Grandma...) suenan robóticas y solo se usan si no hay otra. */
+var ROBOT=/^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Junior|Kathy|Fred|Organ|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
+var BUENAS=/^(Paulina|M[oó]nica|Juan|Jorge|Diego|Francisca|Marisol|Ang[eé]lica|Isabela|Carlos|Soledad|Paola|Sebasti[aá]n|Dalia|Elvira|[AÁ]lvaro|Daniel|Samantha|Karen|Moira|Serena|Kate|Oliver|Ava|Allison|Susan|Tom|Evan|Nathan|Zoe|Libby|Sonia|Ryan|Jenny|Aria|Guy)\b/i;
+function limpiaVoz(v){return v.name.replace(/^(Microsoft|Google|Apple)\s+/i,'');}
 function puntua(v){var g=v.lang.replace('_','-').toLowerCase(),p=50;
   if(vl()==='es'){if(g==='es-ve')p=100;else if(/^es-(419|us|mx|co|pe|cl|ar|ec|pa|do|pr|cu|uy|bo|py|cr|gt|hn|ni|sv)$/.test(g))p=80;else if(g==='es-es')p=60;}
   else if(lang==='en'){if(g==='en-gb')p=100;else if(g==='en-us')p=80;else if(/^en-(ie|au|nz|za|in|ca)$/.test(g))p=70;}
-  if(/natural|online|neural|google|premium|enhanced|mejorada/i.test(v.name))p+=12;return p;}
+  if(/natural|online|neural|google|premium|enhanced|mejorada/i.test(v.name))p+=12;
+  var n=limpiaVoz(v);if(ROBOT.test(n))p-=60;else if(BUENAS.test(n))p+=25;return p;}
 function nombreVoz(v){return v.name.replace(/^(Microsoft|Google|Apple)\s+/,'').replace(/\s*\(Natural\)/,'').replace(/\s+Online/,'').replace(/\s+-\s+.*$/,'')+' · '+v.lang.replace('_','-');}
 function llenaVoces(){
   if(!ss){VS=[];return;}
   var re=new RegExp('^'+vl()+'([-_]|$)','i');
-  VS=ss.getVoices().filter(function(v){return re.test(v.lang);});VS.sort(function(a,b){return puntua(b)-puntua(a);});
+  VS=ss.getVoices().filter(function(v){return re.test(v.lang);});var bue=VS.filter(function(v){return !ROBOT.test(limpiaVoz(v));});if(bue.length)VS=bue;VS.sort(function(a,b){return puntua(b)-puntua(a);});
   var pref=lee('sl-voz-'+vl());voz=null;
   for(var i=0;i<VS.length;i++){if(VS[i].name===pref){voz=VS[i];break;}}
   if(!voz)voz=VS[0]||null;
@@ -72,6 +78,11 @@ function normaliza(s){
   return s;
 }
 function textoVoz(el){if(vl()===lang)return el.getAttribute('data-voz')||el.textContent;if(el.classList.contains('sl-cap'))return [].map.call(el.children,function(c){return c.textContent.trim();}).filter(Boolean).join('. ')+'.';return el.textContent;}
+/* Hebreo dentro del texto: esos trozos se leen con una voz hebrea (Carmit en Apple; Avri o Hila en Edge).
+   Si el aparato no tiene voz hebrea, se saltan en silencio en vez de leerlos mal. */
+var HEB=/[\u0590-\u05FF\uFB1D-\uFB4F]/,HEBRUN=/[\u0590-\u05FF\uFB1D-\uFB4F](?:[\u0590-\u05FF\uFB1D-\uFB4F\u05BE\u05F3\u05F4'"\s.,;:!?()\-]*[\u0590-\u05FF\uFB1D-\uFB4F\u05F3\u05F4])?/g;
+function conHebreo(arr){var out=[];arr.forEach(function(s){if(!HEB.test(s)){out.push(s);return;}var ult=0;s.replace(HEBRUN,function(m,pos){var a=s.slice(ult,pos);if(/[^\s.,;:!?()\-]/.test(a))out.push(a.trim());out.push('\u0001'+m.trim());ult=pos+m.length;return m;});var z=s.slice(ult);if(/[^\s.,;:!?()\-]/.test(z))out.push(z.trim());});return out;}
+var VHE=null;function vozHe(){if(VHE)return VHE;var vs=ss.getVoices().filter(function(v){return /^(he|iw)([-_]|$)/i.test(v.lang)&&!ROBOT.test(limpiaVoz(v));});vs.sort(function(a,b){var q=/natural|online|neural|premium|enhanced/i;return (q.test(b.name)?1:0)-(q.test(a.name)?1:0);});VHE=vs[0]||null;return VHE;}
 function trozos(s){
   var fr=s.match(/[^.!?;:]+[.!?;:]*\s*/g)||[s],out=[],cur='';
   fr.forEach(function(f){
@@ -89,9 +100,10 @@ function pintaPlay(){var h=estado==='hablando';bPlay.innerHTML=h?ICO.pausa:ICO.p
 function hablar(){
   if(estado!=='hablando')return;
   var el=els[idx];if(!el){detener();return;}
-  if(!partes){partes=trozos(normaliza(textoVoz(el)));pi=0;marca(el);}
+  if(!partes){partes=conHebreo(trozos(normaliza(textoVoz(el))));pi=0;marca(el);}
   if(pi>=partes.length){idx++;partes=null;hablar();return;}
-  var u=new UT(partes[pi]);u.lang=voz?voz.lang:(vl()==='es'?'es-ES':vl()==='en'?'en-GB':vl());if(voz)u.voice=voz;u.rate=vel;
+  var txt=partes[pi],vh=null;if(txt.charAt(0)==='\u0001'){txt=txt.slice(1);vh=vozHe();if(!vh){pi++;hablar();return;}}
+  var u=new UT(txt);if(vh){u.lang=vh.lang;u.voice=vh;}else{u.lang=voz?voz.lang:(vl()==='es'?'es-ES':vl()==='en'?'en-GB':vl());if(voz)u.voice=voz;}u.rate=vel;
   var mio=++token;
   u.onstart=function(){habla=true;};
   u.onend=function(){if(mio!==token||estado!=='hablando')return;pi++;hablar();};
@@ -221,4 +233,73 @@ textos();
 /* Sitio traducido: la version inglesa y la sigla nunca pasan por el traductor; en ingles se muestra la version propia */
 if(GT){[].forEach.call(raiz.querySelectorAll('.sl-sigla'),function(e){e.setAttribute('translate','no');e.classList.add('notranslate');});if(V.en){V.en.setAttribute('translate','no');V.en.classList.add('notranslate');}}
 if(GT==='en'&&V.en){raiz.setAttribute('translate','no');raiz.classList.add('notranslate');if(lang!=='en')cambiaIdioma();}else if(lee('sbz_lang')==='en'&&V.en&&lang!=='en'){cambiaIdioma();}
+/* Saltos dentro del articulo (indice de capitulos, notas): el desplazamiento suave se quedaba corto porque
+   las fotos de mas arriba terminan de cargar durante el viaje y empujan el destino. Al acabar, se corrige. */
+(function(){
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function tapa(){var m=0;[].forEach.call(document.querySelectorAll('.sl-barra,.cf-nav'),function(e){var cs=getComputedStyle(e);if((cs.position!=='sticky'&&cs.position!=='fixed')||!e.offsetParent)return;var z=(e.getBoundingClientRect().height/(e.offsetHeight||1))||1;var b=((parseFloat(cs.top)||0)+e.offsetHeight)*z;if(b>m)m=b;});return m+12;}
+ function destino(t){return t.getBoundingClientRect().top+window.pageYOffset-tapa();}
+ function salta(t){
+  var reloj=0,vueltas=0;
+  function corrige(){window.removeEventListener('scroll',quieto);var d=t.getBoundingClientRect().top-tapa();
+   if(Math.abs(d)>3&&vueltas<8){vueltas++;window.scrollTo({top:destino(t),behavior:'auto'});setTimeout(corrige,250);}}
+  function quieto(){clearTimeout(reloj);reloj=setTimeout(corrige,160);}
+  window.addEventListener('scroll',quieto,{passive:true});
+  window.scrollTo({top:destino(t),behavior:reduce?'auto':'smooth'});quieto();
+ }
+ raiz.addEventListener('click',function(ev){
+  if(ev.defaultPrevented||ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+  var a=ev.target.closest?ev.target.closest('a[href^="#"]'):null;if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id)return;
+  var t=document.getElementById(id);if(!t||!raiz.contains(t))return;
+  ev.preventDefault();salta(t);
+  try{history.replaceState(null,'','#'+id);}catch(e){}
+ });
+})();
+/* Modo oscuro: algunos cuadros de los articulos traen su propio fondo claro (o letra oscura fija) y en modo
+   oscuro quedaban ilegibles. Este guardian mide el contraste de cada texto y, si no se lee, le pone una tinta
+   legible. Al volver al modo claro todo queda como estaba. */
+(function(){
+ var MARCA='data-eh-tinta',OSC={r:28,g:26,b:23},CLA={r:236,g:232,b:223};
+ function rgb(c){var m=c&&c.match(/rgba?\(([^)]+)\)/);if(!m)return null;var a=m[1].split(/\s*,\s*/).map(parseFloat);return {r:a[0],g:a[1],b:a[2],a:a.length>3?a[3]:1};}
+ function lum(c){function f(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);}return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b);}
+ function contraste(a,b){var x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05);}
+ function degradado(s){var m=s.match(/rgba?\([^)]+\)/g);if(!m||/url\(/.test(s))return null;var r=0,g=0,bl=0,n=0;m.forEach(function(x){var c=rgb(x);if(c&&c.a>0.5){r+=c.r;g+=c.g;bl+=c.b;n++;}});return n?{r:r/n,g:g/n,b:bl/n,a:1}:null;}
+ function fondo(e){for(var a=e;a&&a.nodeType===1;a=a.parentElement){var cs=getComputedStyle(a);if(cs.backgroundImage&&cs.backgroundImage!=='none'){var d=degradado(cs.backgroundImage);if(d)return d;if(/url\(/.test(cs.backgroundImage))return null;}var c=rgb(cs.backgroundColor);if(c&&c.a>0.5)return c;}return {r:255,g:255,b:255,a:1};}
+ function oscuro(){var c=fondo(document.body);return !!(c&&lum(c)<0.2);}
+ function repara(){
+  [].forEach.call(document.querySelectorAll('['+MARCA+']'),function(e){var v=e.getAttribute(MARCA).split('|');e.style.removeProperty('color');if(v[0])e.style.setProperty('color',v[0],v[1]||'');e.removeAttribute(MARCA);});
+  if(!oscuro())return;
+  var zona=raiz.closest('.post-body')||raiz;
+  [].forEach.call(zona.querySelectorAll('*'),function(e){
+   if(e.namespaceURI!=='http://www.w3.org/1999/xhtml'||/^(SCRIPT|STYLE|IMG|VIDEO|CANVAS|IFRAME|NOSCRIPT)$/.test(e.tagName))return;
+   var propio=false;for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&/\S\S/.test(n.nodeValue)){propio=true;break;}}if(!propio)return;
+   var fg=rgb(getComputedStyle(e).color),bg=fondo(e);if(!fg||!bg||contraste(fg,bg)>=3)return;
+   var tinta=contraste(OSC,bg)>=contraste(CLA,bg)?'rgb(28,26,23)':'rgb(236,232,223)';
+   e.setAttribute(MARCA,e.style.getPropertyValue('color')+'|'+e.style.getPropertyPriority('color'));
+   e.style.setProperty('color',tinta,'important');
+  });
+ }
+ var reloj=0;function luego(){clearTimeout(reloj);reloj=setTimeout(repara,450);}
+ try{new MutationObserver(luego).observe(document.documentElement,{attributes:true,attributeFilter:['data-tema']});}catch(e){}
+ if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',luego);else if(mq.addListener)mq.addListener(luego);}
+ luego();setTimeout(repara,2500);
+})();
+/* Hebreo en pantalla: las palabras y citas en hebreo se marcan solas (lang="he", dir="rtl") para que se vean
+   en su sentido, con una letra hebrea a juego (Frank Ruhl Libre; solo se descarga si la pagina tiene hebreo). */
+(function(){
+ if(!HEB.test(raiz.textContent))return;
+ var F='https://cdn.jsdelivr.net/npm/@fontsource/frank-ruhl-libre@5.2.5/files/frank-ruhl-libre-hebrew-',R="unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}";
+ var st=document.createElement('style');
+ st.textContent="@font-face{font-family:'EH Hebreo';font-weight:400;font-style:normal;font-display:swap;src:url("+F+"400-normal.woff2) format('woff2');"+R+
+  "@font-face{font-family:'EH Hebreo';font-weight:700;font-style:normal;font-display:swap;src:url("+F+"700-normal.woff2) format('woff2');"+R+
+  ".sbz-lec [lang=he]{--fb:'EH Hebreo','Frank Ruhl Libre','Times New Roman',serif;--fh:'EH Hebreo','Frank Ruhl Libre','Times New Roman',serif;font-size:1.12em}.sbz-lec [lang=he] [lang=he]{font-size:1em}"+
+  "body.eh-item .sbz-lec [lang=he]:not(svg):not(svg *){font-family:'EH Hebreo','Frank Ruhl Libre','Times New Roman',serif!important}"+
+  ".sbz-lec p[lang=he],.sbz-lec li[lang=he],.sbz-lec blockquote[lang=he],.sbz-lec figcaption[lang=he],.sbz-lec h2[lang=he],.sbz-lec h3[lang=he],.sbz-lec td[lang=he]{text-align:right}";
+ document.head.appendChild(st);
+ [].forEach.call(raiz.querySelectorAll('p,li,blockquote,figcaption,h2,h3,h4,td,th,dd,dt'),function(b){if(b.closest('[lang=he],[dir=rtl]'))return;var x=b.textContent,he=(x.match(/[\u0590-\u05FF\uFB1D-\uFB4F]/g)||[]).length,la=(x.match(/[A-Za-z\u00C0-\u00FF]/g)||[]).length;if(he>8&&he>la*1.5){b.setAttribute('lang','he');b.setAttribute('dir','rtl');}});
+ var w=document.createTreeWalker(raiz,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(!HEB.test(n.nodeValue))return NodeFilter.FILTER_REJECT;var p=n.parentElement;if(!p||p.closest('script,style,textarea,[lang=he],[contenteditable]'))return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT;}}),nodos=[],n;
+ while((n=w.nextNode()))nodos.push(n);
+ nodos.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),ult=0;s.replace(HEBRUN,function(m,pos){if(pos>ult)f.appendChild(document.createTextNode(s.slice(ult,pos)));var sp=document.createElement('span');sp.setAttribute('lang','he');sp.setAttribute('dir','rtl');sp.textContent=m;f.appendChild(sp);ult=pos+m.length;return m;});if(ult<s.length)f.appendChild(document.createTextNode(s.slice(ult)));n.parentNode.replaceChild(f,n);});
+})();
 })();
