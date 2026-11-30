@@ -1,0 +1,134 @@
+El Espectador de historias
+Constancia de huellas por párrafo
+
+Artículo: https://www.eedh.us/2026/11/cronica-8-el-orinoco-de-los-misioneros.html
+Huella SHA-384 del artículo sellado: sha384-8T+UnPtgNEskLTlaJfmq0c1sBO2z4Gb8PlnffyhtCAg3suGNqOhmfYRQU23iiTP3
+El texto actual coincide con el sellado: sí
+Párrafos: 122 (texto normalizado: Unicode NFC, sin caracteres invisibles, espacios simples)
+Fecha de esta constancia: 2026-11-30T15:26:55Z
+
+Párrafo 1: sha384-HMS7rj39O0LLgFWpMjMe1KvSeLiH/sdsMzcGyyrJeA6gOIQpFr/Qzex20mNiTWAI
+Párrafo 2: sha384-S3DrZyNkDcNHzvCYVtreE9fUW1YrQxNXoAM2NYkbUcXFwgTfOoWppiq3FHYL9TkL
+Párrafo 3: sha384-tNHED0EtDRoWCaLsXqgWmaIr034/t/DDTJWlk3MNwNYp42RRIQOhyEK+46fwInm6
+Párrafo 4: sha384-oGmt/GsBy1TywyzrSOdtn3YpFDAsGidfCLMMr3gLsyzCxcMqaoNQ4G1wleVTzRZx
+Párrafo 5: sha384-fYGzOB9c6Zks5mDxWh1Sw6jIt2ViIohsQp2twaPSQqQ3+22NwvZmfvEts2pLMekW
+Párrafo 6: sha384-e3yuo7UVgbHzB2JO4s1U8SISxD7VHGbigTvKxYhhZhPjUUIpRNp1XHZvp4/pMvR+
+Párrafo 7: sha384-6/3YcHeHf1DVm0trIRQplAMVsVLsXjJlwwbLe+BilNbIFNEbrJfmGt5QMJcjt4jb
+Párrafo 8: sha384-51sOqXpNmc/c98YoUB4jGOsDcqzu+7RYNcyKTtoj79z2sAzB2Pkw9igIJX4MW5qY
+Párrafo 9: sha384-bY6+WKccOTPy1wa/WpcFP6Xq+oW08Onq5M2QP2B+p0TX7sbHzMfMnnELYai5x6ye
+Párrafo 10: sha384-JHwYFjqjuaoxv1CNJ6W5X2fXGdomzUWG6RLpXsKcskQbuwt6Q510R8TqmUINStLF
+Párrafo 11: sha384-PRmDtqvlS6PvZyDDWs93Y4b8FtSQmQZxDPzPU6xAo60p4KKlGMXzPTZWzcTRkR0R
+Párrafo 12: sha384-u3qrmgaj47HVyHndBKg7NpHB0lwucIc1PJJHM6cVWZHaF4IS7tZIvY64pPX9sU8E
+Párrafo 13: sha384-Q1NsK1B19cMjOlbBUAnK30Z3X9Lj66gssPg/EHZcPsU2NxrCX5VQl19TUB1dOwfK
+Párrafo 14: sha384-BQ5JHI3QWrMQroItVE0GBMzVPUU+VKJjU4aDc+uQTyuErAF3Qr5GnzsyIYTd7XHa
+Párrafo 15: sha384-PvNaS38cVafunEq2SLKjoG5AHmcVoNLDnDzKjrQShaC9ZCvp8en4nwFMSgyxRNRz
+Párrafo 16: sha384-I8EXqbYu0jno5AE/gaNdkaG2osmhTX5xuA/TAvCYuw9jv4T9UpN0VHh4gKzW+wq1
+Párrafo 17: sha384-u5CTMLQEIoy2nVnJy5m7TlsJMwnkrFUX/ytSWESjBi7agvtoggn6BD4IBikc/c+u
+Párrafo 18: sha384-l67IKhtzOLUUW6gDqp7VQb+DzyuJcf3awze49GgVcBP+Bt3KVEBZP8y+W0XFYEuT
+Párrafo 19: sha384-m41Xz4iC9/Z1svCMNDkTwJD6BW2riyTVPL+uwCNsFmfecav15lR5zy4wFmLK/ioI
+Párrafo 20: sha384-H2y0ducWNZLwr5x69gepEriAsmN1u5oSLDnbO1E6zcm9SeuFqJVRoQNHOTYSAmhM
+Párrafo 21: sha384-X3by498+380k9yFv8HsbIHOgkLX5YBjXhtwFgPryrWMj9askCtzv5oXIICDz8lP4
+Párrafo 22: sha384-b//+KRr/7VZ7j8XVUIKWTjdncF6/HW0yB+kkJLgz3JHSvBYCVkXIuKUgRQe3wgCL
+Párrafo 23: sha384-EJ4eybeEqVz4TbzLK9xplZrUvfaOSz7fCWWjNj66PYX2sFmCnRPAtLSTmZWFQPoB
+Párrafo 24: sha384-RtVUH6UC2YD8JippbTRgvL8+YZgeyqNbrJiUoCI0+VgwokjwrLDIi2lhoZNuhTxL
+Párrafo 25: sha384-GWiW67JKU2kCibYgzSn7A5sf026g/mRhnQ1vwdzQrDnp5v4LLkRlLJ9/7B2YZlDL
+Párrafo 26: sha384-7TtEmOCUdZj1S6GJLpNOMR/w+ZWwWTvwyFdIOPau290euvMbfh3ZGZXQkUqL58y6
+Párrafo 27: sha384-/tj4/WuhhlJ4InCV1rrmvx6+ePcT+jxCYXlW6fjhO73NulLmK1Qlsvn0/9lsJ0h1
+Párrafo 28: sha384-/DLl7x/Sr+I8Pp6z7d1tkeNxNUvtfFDVWRl4xRaeVsljQJsy/WseOTd2ghDWYvyP
+Párrafo 29: sha384-9ae6H7LeNI6uYUuOYJNCnd6vLQXdlW1LSJsbxj/PSXtr6bvDrSlDnLV17bQRUX9U
+Párrafo 30: sha384-/OW8QITlU0EgoE+h3MHIgS2t2T+a7mI4xAneNbS4nUuQNO6mk9lsYAbbxHoffWWj
+Párrafo 31: sha384-0TtBaZOw3qmkLbWai773sWLU4QobnvUx6I9H9k/7mjqCq68AlIfGGCORN2HVSHp9
+Párrafo 32: sha384-Q1KlfP9mZD8vpHNo7bbsXAQTvlv9yFi9xO1UJCtlCE6g7DI2BVJdtGRwQYmzUiTp
+Párrafo 33: sha384-ZCFgPwDkAJgOyoTaXg1gruHptFZk3zC57flI0Uh8xd/Q1Zab/DTYk5rfMHKhy4mL
+Párrafo 34: sha384-m0lkm+yBFBDR5soWFbxTWyhvoFTlbaNXexL4hgf1e8pj/e9Pf6rAEt8SsM4s5Fvp
+Párrafo 35: sha384-wW7nkw8IupktflJ11xYEjI/RTUr3G/WHaDK4iJXMXWFqx32HztGyzGW+BczLErFS
+Párrafo 36: sha384-X/9pcDNS0tyWRVpxcYjIrHcEJIb1LRjfN6PZzmlV46/Y2jpP6Cq/BbqNMir80FmH
+Párrafo 37: sha384-xnw1ZYPKEh+hGqH/1F/hkomtNIGw8qEYjMgWFoHicvzyflulyixfPL/TlsUb3LzE
+Párrafo 38: sha384-lMCv5LklKsRctSq7SuSech6O6TSBPR/C/hUGehUwAyqtOGldXBV6vs309POvR/eR
+Párrafo 39: sha384-/k8eOEeMYz9AsCVOnGiVRHpfNDMfPK0YZrrqlExTMAhvxKn6NghlKHTPe+861Cox
+Párrafo 40: sha384-02W9+hgfExUAaTVjZWKexRQBbksbCDY/+f28faAjIGZoZbmY+hT35vd3zR7hLir1
+Párrafo 41: sha384-Vk3WvGTyn0QVoq4qPbcdNL+Mt0ebOje+bbsz/266sCj6owfa++uf9932V8P7Vm9q
+Párrafo 42: sha384-5M2QLIueMcRaEtCPlZjRmOCMntzrZEdjNCKNOfhJn5knhL0H4sZRW41qEaBN1ovk
+Párrafo 43: sha384-1ts6obJLcGZl9H8wQfPx3VnyF1Ri5JkC1PNCLwS2BzfLF5zdYTZKoLxL/ARgGzoB
+Párrafo 44: sha384-x5jdn1XqRHN4eYqAxIa9yKYZTeq8A8gWdiOiijQj64VOoM4UcFoDnUSvIh8aiqtB
+Párrafo 45: sha384-k5ZwRA+9mnezPMY+gqTxG/HZEL+/bcz562sa4xoAhZQoJcnRoFhKwYQtNegfpLk8
+Párrafo 46: sha384-PjCBNWb0vwJPzUkWafiiVKjP/fGMiRR2GiOZSEV29PgizOsd+8/yFXgo8vX/irQK
+Párrafo 47: sha384-vfaaeLOoKCJo3fGDoiuEPMPUeU8vHRD5Oa8Fk6wc6kxBbJq7z/9nJG9gPc/lSZNY
+Párrafo 48: sha384-nPVHMLKd+F2B7N0/lGge6ul5p0abMLZOjBDzkgNSF7FACs4fxMHPAycCP4Lj5Lop
+Párrafo 49: sha384-u8HPYGCcD06VkNk6BZd3eS/NNPnSC3NqD8f3eCI+fhefaZqYWZY0T0iz7lYoJ0qA
+Párrafo 50: sha384-oOqBaYMQ+kkspwOYKFn9DC1X0LljyJtdvISrIUpmGM1bO+DzsAiwplH4FovEn0rM
+Párrafo 51: sha384-LfnHuuJSIPt6Y30uWhbMw5p9Y7VsAoV9TitOCFLvRfuMN1yPFW74L9GDQmiJpIxG
+Párrafo 52: sha384-Hyhwi8kzjsA5j0BbUqXo/FLFbfoG4dxS4QRlpXD5TvOAjHE/M+by9GLKnYWhvIbQ
+Párrafo 53: sha384-vbKand+4yeHcR/N1enBlcQhUPNCOD4lj4SZZJvHNZEGpmmduzmqsKCp0teRI4fan
+Párrafo 54: sha384-TdyGL4fL8Afzchy5qcPJwazOSezEeQq77K9/zrextevnJUgwzlBh9vQH6r2TzV0k
+Párrafo 55: sha384-s4abGRCGvbOPsSelQm+37hAZkSB8Tln9AWlJyb0JA3bzEFkZUySJPtn1tYwCPrFG
+Párrafo 56: sha384-x1yQUKxASxC5l3k3GSEF8X3H/oPxDQRdhYobtblVUGSibtHNounIVTrZDvwuVrgm
+Párrafo 57: sha384-OeIpp0iUoydCBjDMPDBBWC/0SvjsFl+ZnmAc3eOleOU/jGuTwNzC38vsef4kg2nC
+Párrafo 58: sha384-bYu3u7qQnZbDWRRSsHqF73/KaRoJzoUAMkYIRd3ihZ+mofStwjRIejbKjAY7C9dl
+Párrafo 59: sha384-N3+Vcmit4j+DV5jDfVW9a2zFhmmhImZthtDbD8Suhm7Udu98jXyqMSJVV6UAR6nW
+Párrafo 60: sha384-D5a3pEV8nVLQlSuM7fKDMrjsArlEHmIq5Pqs4Ud6YX1XW4Xmc9Jnn5f6rjwt6mRM
+Párrafo 61: sha384-uTcuRhfylqnitpc8j2Xe/Eo30ENnBBbaAiW+nYGfvJY1ouGn1jdm2g3AB/xUkYC7
+Párrafo 62: sha384-q24mb3WlR2d2qDV/YAsMeYLDZ/aL+Nvrr3bSBPUBrAEzw1IPN5n6P5fH/Bdy25mj
+Párrafo 63: sha384-TRaLkCcMi5Q3+4AtQCDx917mw0cgx3qn/9sdxcbslopQKkjvRVHUO4dT9k8C4xCl
+Párrafo 64: sha384-bCl54ppHb3UZNv8JCOcV7H4v2Ez6rR2mPpPJwaqOuM67qaeAFWutacZERYJF1Sm/
+Párrafo 65: sha384-0SCo4hC50KqB5oOhtpAS+wfADKqbpLdTRlZXQDgvegg6mjGn8ej19Ta/INuAedYp
+Párrafo 66: sha384-eEKFovwZhvkysx+9uG0yADLd6SHPAXlOt8tTwgAmS94sYOERcjuBvVBzNGo5FKxU
+Párrafo 67: sha384-9qyfDuTCU5MHSQ7QKxVNIBb6w4PT/BSWuwVlVk1D0XXr09c7M9KNRLYCbg3xa8uF
+Párrafo 68: sha384-/O7Qsp+DDe6eDM0YQ8CDYfKRZnLyKzPz1NyFATsa/Ezxriu5fjSQ4gp0XHqyMXjo
+Párrafo 69: sha384-j8ss+5WOkPCGDCTROInu9iTFE5AlGvbwzgN7waXGdve9EiJozEDhpNgfEzlXUrjm
+Párrafo 70: sha384-FYXtpZnGu0MntRENBSRp7jok35+WB4cwhzt5qnvd4lPlu11w6P17y5EVvYAxLNdG
+Párrafo 71: sha384-nq02X+nD69f/Y+uClNLzcUQ3tfFgI5p6kWj2/oqiNDaQyX4kO3HtIRJGzrTY5Wzc
+Párrafo 72: sha384-fmo+8glEs1zpLXqrF3OJqKDdiY2xcb+5bKOAz2f79vw1nxb8OzcYZmzFLNV0ZWyU
+Párrafo 73: sha384-KTv0rw1oN88UMb/Q5JzGhxVENPdyesZNkMc5YrKZuxsiXUIvBu5PCeKxvojYzQjU
+Párrafo 74: sha384-mn4tQQBXJqHi3Hdfomfm3eKspT82pruVhDrXO1Uq/x7aP1kuBSVhZNwY8OMlsRUY
+Párrafo 75: sha384-Lph/zYhy+wCMIIQK8QclAS9XkqDF+rmnivLk2k4/W4nwwMtt4WyYhzrWmp1d9oXR
+Párrafo 76: sha384-k6axiT+iaeKiPi2G6G/6zGasIPw61NtkrujhnctdEfuRdpbS2YMuwMI8qI0zo+vN
+Párrafo 77: sha384-6l3W5ffn18EzSQCe528pEql+3dzxa4kPVkaox04NiWyHr3sQ67yKOKNv45D7s7LL
+Párrafo 78: sha384-htqic7mQnAYQjoq8EEBodHgK+8UQ7I1Pa81EXD9EBSQqYiPNTmDHODlCm5i/Oo4c
+Párrafo 79: sha384-WkvFkYpjuud3B1gYFro9M02WQdUsBHnmCNrjxLM6xCo/iCw7YrBMCcmJ7srF7AX3
+Párrafo 80: sha384-gY+5EusTaj7A6E3tQDKxtzQlrhmLyyTzZgR+gjfRBO0tOU64suF95bmScROBTm9j
+Párrafo 81: sha384-J683clnRHFN4Qj2nVqu+6r/zW8Eedp9jOpAiFXLc9MNSsaXpGEI12bxTK05hRA9I
+Párrafo 82: sha384-HoyTVwUbCA/1bWMpybAbyLvpElkrsc/gpFrwB625PJxvFwp7QfG8sZdZ63znrdgh
+Párrafo 83: sha384-QPzIfSkAIao0t2pOOAOwy+YJWmT6DmLqOk/jtd1Ee8E3XOHLZRlWdlPmq+DZZ9xh
+Párrafo 84: sha384-rdeE/s47xpg0xKX1P9wlnMRvrhzyNCie833MT9E1SNDwsE9mpm2jtthVPgD4v4d+
+Párrafo 85: sha384-GQ4v/uIH/tVCk1S2wMO6IqkCC3mzjMfnBSX9W+WEJZLbY8e20eVKw4G0uRHYKe4W
+Párrafo 86: sha384-yVQLzkSXnrg5+0Gq1ax6dfPhMw2KAyqKzx4HdifvAnEGOGmLPMtfCbC5fA3oDA3s
+Párrafo 87: sha384-p1KuOPrfxS41c2+6y0DzGbe2/iT0ILTqbsgUhSGwg05k+AjkrZYcd2sy0WrOas5P
+Párrafo 88: sha384-f2pGYaegIHgRj4dqHeiToJWBVa2ihFZRqa6vr0/y4hPgQVrEEmXG0BY0E9GU226O
+Párrafo 89: sha384-hWiWqCyYonrVixQsa03Qx9zzzEhF2r6uudWNPmXxIGtutmgd5bgTC27GN+SzhzGG
+Párrafo 90: sha384-JLY5ggwmU7SShCOs967QSF9qIUdYxaTyu6LRWH/SWM7gGIWlBqnDzEofzRJCXFSG
+Párrafo 91: sha384-Flmpg1TF22znL530sROTCGrCDEDXDfFCb1fg+mr91onfSE2Gyhzt4TvM5F/KOMy3
+Párrafo 92: sha384-KfB8yPpPF33ncrcvtgw+4ilEsnAHl7rm2uAhriA4Lz+RMgKrHjIA0rfV+qjOc7iT
+Párrafo 93: sha384-QJnrsPUaQ7X3gxEYSeg3dHMG28GU3yHT//L5ILA4EqoG3y4ZgsnvvW1EFM8vA6Ad
+Párrafo 94: sha384-UwJzf/InUzRKFLIeKV7fBy5ZE9UIrDitpG9ORb2JokzsZ6dd/JbvglGEWwGKCm8T
+Párrafo 95: sha384-FCby2YAfUB6zSmfBcehTyZ13dUPV4jGK0d2fqSkt+Hk8+cac5b+kkPFKTT0YKe2r
+Párrafo 96: sha384-ZxA43pwl9/Xyre2pfBbewcy/nRqZGv0wORqDwmJfOVRe/zDUdaaO2XLNGJJ497b4
+Párrafo 97: sha384-k1FYDv0IOjmyHNg+w0U4scqX2ZZNJoDdpGeDa8gNn3/bHIeY1L2wG61/kAE/Cxax
+Párrafo 98: sha384-F/XKhmRDnLdJecLhEX6zB8bL02l2xYTcbWJlx+asmHZ99GMFiYG0+v9irz3x2GLn
+Párrafo 99: sha384-bwz34pTdNCNv5UFIFAUAjiqy8ex/pW5UPdp19yfYu7O694rq9bF0iLxZJXIBakjI
+Párrafo 100: sha384-ixDpda+oX4dc9WE7KfWCFRx76vqhKT/PYSdDmx2DOzSeWU2tXOZtDbCmlRSmxacC
+Párrafo 101: sha384-CEn72JMCugzMiwqF8Ql0QBSIyMC9+vXt2eiQgD8t+TZnvxMcOpiXchMQPhweHk8B
+Párrafo 102: sha384-u/8YkJebCvr5uLGSBrZ9Kjo9AHkAsBSOUaFGFKZGPp1uv7+dmT+Lj3nzEMpsZVgB
+Párrafo 103: sha384-j6a3FHK2xxg7T7DVYGptlf88uNCeP9x9GLoCs3uYPZwPsGu2oOC4vW1O+wcOxIWL
+Párrafo 104: sha384-UeGGOmHrIHnEvwia+T1RJDF3cyCeEDo72s2xZw7t4MAfTnj3bsDJ8ircQe7CvYp2
+Párrafo 105: sha384-i7lqs03r7wY/iP0GSKaA5IDJTshDkYkzeGhPlYc1ZrP7mKh/82V7WyEEFnAvL620
+Párrafo 106: sha384-Rsoc2K7qJQ7ZY2nI3GOWfm9lP/VlaT8gnzALDul7a03suRiFC2St9jAh21UPcQaG
+Párrafo 107: sha384-umcX4GL0suBoJSmYrF7ZfbCL0+RR434zwgWCSfSdbaoEAbDx5cEHxpmJDtAD2pRk
+Párrafo 108: sha384-REUthKSV2rc6o5JFDKsU6lm2h3FrxyBfYN32qqgIaR5wRQ2HuIQvutGfq24c9zpX
+Párrafo 109: sha384-zBxwq2PXDQUE+AEMsGDni1v4drSGNZbrYtgBMk6C/v5OgEhLad6Hvha9RMphmjHQ
+Párrafo 110: sha384-vG/3QGPNYDUj/EjmEpdwwEbQESEU6MwhUmF4tAI+AnyjIr7fkTsoo+UaQeqqLDUK
+Párrafo 111: sha384-s/WFWuZmBrpZNMcUvsOuUXxejTIFGcDQNzj6u3cgLwDBPTqXkPvu5+RX05j57xIQ
+Párrafo 112: sha384-QPm6hnsnm7hXTVcNNUPQ62cwrTIXgehTj6Q5+MafK5uzlJsqjnANk/gWUKCzBWik
+Párrafo 113: sha384-RYjQAWaZcEeyFjgMg5prnDQ0iHQT2Ga91eYPyhWcPrN8I0gSYb4YlXz2we4M3bIA
+Párrafo 114: sha384-I2P5yhohZ1jPN1WQm2HWazHTvB7cBsyL6r8LPCQLe6lSwRGvDgpB4NaWC31PutC0
+Párrafo 115: sha384-aSZzv/QHFGqMiTHGOBhfLnnFgVykgH+gFfH0oKZlbR97uVvGZ9akSkhFdCoZew1R
+Párrafo 116: sha384-+EBtxswFzEf0VMk0N3yMnm99yzocL0qWjKmX/7d9rs4nFAZZJmRDWDh77OUAXkja
+Párrafo 117: sha384-vNI1P1194KYbtk3yoEezttdmiYDAwkpG4tl+QPN+D+P9DHx98O7g/MqMV0RdCMOd
+Párrafo 118: sha384-ydN8CNYzW2qNIqI0GfDWE/VxFKqlugFUp/94qONqg5KuYqlUtE4899hjoqTaYzAP
+Párrafo 119: sha384-bfeh8Ys3NYIs697S/4gwDL77izk/7Hx18Gy86ZlhU9vO5aKgMb+EGkhgviLJs6Fp
+Párrafo 120: sha384-N3+Vcmit4j+DV5jDfVW9a2zFhmmhImZthtDbD8Suhm7Udu98jXyqMSJVV6UAR6nW
+Párrafo 121: sha384-ioHZ3vn79/Wej21P9Fffy72oaqUorloUAsw+/dTc9cH9R8j0Lw3Zj7bNorOlJm3p
+Párrafo 122: sha384-m+kpNSJ8b8cdMJv9faQH2xJHTWhmLfNltziUm3z/lbh1V+YrFHLXKaF7FHhZUEdq
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org

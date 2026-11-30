@@ -1,0 +1,62 @@
+El Espectador de historias
+Constancia de huellas por párrafo
+
+Artículo: https://www.eedh.us/2026/11/el-hombre-que-pagaba-el-correo-como.html
+Huella SHA-384 del artículo sellado: sha384-NR8tvwOVTMY17rBoRgxA41nVfaD1XFwXCbVG2QjagIE+WcMv393wJzAVpBxQmYr+
+El texto actual coincide con el sellado: sí
+Párrafos: 50 (texto normalizado: Unicode NFC, sin caracteres invisibles, espacios simples)
+Fecha de esta constancia: 2026-11-30T15:27:48Z
+
+Párrafo 1: sha384-COzKCSFqoV5ORkqLPr3Ast5ScgVOa6QqkHjrJbtynjGDtZHLUKCUPNcNkb92jiou
+Párrafo 2: sha384-IN9TN6gSpCHDFB3mNEs24l3FSU4NIbZZmz8W6S+O2RvV/T2TzHNRMl0p1R/FtnLF
+Párrafo 3: sha384-62oPeH8SKgLBlUNbkjsyGjssGGIlmH7YuuLK/hHa4HPZhBQDwq+HlDvIOKiR+/ZZ
+Párrafo 4: sha384-m85JGGug/c4+UQhUZh5vkBrMES0c3SyYNfhQ3X0RHSN2na/7cBhZ73IvgGTlLvrR
+Párrafo 5: sha384-jwX4evmB/d5+l3ntI9V5B7qmVaMmygUxMeqYsa9qGTqUQsYSgvvk9loFEH9xl8sj
+Párrafo 6: sha384-kQnsKREJuhr1+mR56C8AnjsH21z/UybBVO2j81tOElzvojliGk/y5Nzom3SMf+c7
+Párrafo 7: sha384-ddcIEW66RUq5wcMm31u/DKBOOZzoEtK6h5yw+4AVcq9mV9qB4Sr7mkjrjxpi+J6n
+Párrafo 8: sha384-bAle5uQwt6RK2vcPS23J90PlmYu6Gtdm5F59xKEuPxlngNqlU4NHXUNnsPdNBK6X
+Párrafo 9: sha384-0viHJlchrGCouEgxA6d64piu8/yFd1BLKHHKg5vFOYmgN6FlMRgYieOR/M5UgBhm
+Párrafo 10: sha384-MPRKgH3urhhJCsjTl83Gf3RLoPV6iJc67qkI2kgcU2JRZXueRqR7DpU0NyG6HP/Q
+Párrafo 11: sha384-PjXQJx9e52YYd+ywf0eWUCsEpQWyd087uWknvOTGJkChs3wbfgRAVENdIGrg29/J
+Párrafo 12: sha384-r1SoBzT7F6Z65gpe1qD0ZdXgFUzWvVq8aQ69hrr9T4eGf28q+p6E3zHg5DblSRnp
+Párrafo 13: sha384-29JS/ssVTFIeCfpTzqgpRLB43/R5Q6I4f/k9u0/Ta+xN6pzcJHkufARBPpq07CZu
+Párrafo 14: sha384-josmmaQAka71kF0fGGPlb4eZZdFirCZ0ISIGEkAA1E4IdJbL7UoH3uUzaYSbFKUw
+Párrafo 15: sha384-WMg6Jy4s/8EoB9D1Ztggvq+WtCAFyx3/P/N3CKv4nT7vIgt9gSylppR48iCiE7wF
+Párrafo 16: sha384-K56PID4j9Hwpoc0gACleDnu5q2d5ebwim40PTfRxkqon6BjptVCfY9ZsWZwk6wwX
+Párrafo 17: sha384-oTd290pL54W4vqIQ924s2ngNfISdhQf9DeVwpYwW0l1vdvsn0VHKdPg/But3tJDP
+Párrafo 18: sha384-FeYsqDt7IWMXeCMXV8S9Eaq+GTso31JRlVv+8S1Slml5ZgHjn+v7nFtGDZOCPyX4
+Párrafo 19: sha384-75Re6sJXm//veTzajfE+/AehnEi2J0q0DQeaAy4dEWCaGntbYMV5fV8GPvX7zZaP
+Párrafo 20: sha384-z61l7CDxbkSU8WacFs1+FilB0jju15ci5U/dgIu+/VYSsd1gqLpYXm5fQ71cwGaT
+Párrafo 21: sha384-DQ1bcS9LcUnQwnQs+RKxWuABGLmhEmCku3HDXyDhXXNpXyUUpwt2O1xqkucdRFSh
+Párrafo 22: sha384-FEHE0bLc0orH0z8oJQsIwpVBrThpQMP+UoGNTREsc1uNxmVfb3mOKfK88V44fYj5
+Párrafo 23: sha384-LaMnqQveYWWckfOrpOfvMj2RFI6vSUWg4LHfhx8VTthttUIJWppHSaD5a8kJ0I3k
+Párrafo 24: sha384-4Ublvy/RcM5glXzIRXSkyxTgNiWNgmdjJ+RzW8SsAjfW0dCqRQdW8z2N1K4CY+qO
+Párrafo 25: sha384-2rbKs6K9MX6KSJrQOhk/JuangN2ihOTIc5o0vCO35Z8u5HpC7JnRV0zXbUFY2bVa
+Párrafo 26: sha384-AUDS3OA6lIScb1HBoPfeBqXHVuFMt800M3t4saNi1yucy2rAPDqHI8cGRqNbuAry
+Párrafo 27: sha384-hDQ6zIe95iM0c+Ql1uiCWk7U85y+PubtGPOP1WVXTVMUshUR8DO1W77BnzDFz/iT
+Párrafo 28: sha384-PsduXo43eypnlwnscm5dphUiSXZuguw9IGsPdRwHUfhnvdkw+v/g2rTF7TtEUR7V
+Párrafo 29: sha384-Vu3W0WB7TvXOgicFPTReou2AvH3meH2Edzf7O7IOpB9g3jKX4nQOKeNk3e4kEwlk
+Párrafo 30: sha384-/iX0alsz3RMAfSwl3ywdJmL1fwxz8FXU/RTaPjiuAa2eAIJbeJIGujUNqGcYK6bA
+Párrafo 31: sha384-DWZsSRsNPpOY+LY8N+3YTSa7q9t9b2wWGRu27zH5PKsx3roRj47/N0t55VxYewMF
+Párrafo 32: sha384-U2TlSHLc6u24FeTFcVaiLAl9bVj9Cct9OzwtmI5BcYH4OAU2EwS7JWniIfxy2sCu
+Párrafo 33: sha384-oNeKylz9AW6yGoDo8G7ylTV4XXURoKMB6PghJo8BvDpozNfy9uqtYQ4Exdho/5c0
+Párrafo 34: sha384-N9RksKDjcev0QOpGAyKOQaJELRzDRuJVlzvJO81dHQJZc9x9vu6vnZ5Ue//cJZkW
+Párrafo 35: sha384-ajUPXg77gPka4Lxw0S2FeZ5N1cDz/mg/QhQur8qxktrfnR8kAWrcMJZKfZU6onw5
+Párrafo 36: sha384-qWYYkxSqzi5cOI25Q1JRy5J5xS0SIr1s2/raffDckAWzDI3tFXjuGzZWM0+wsO5X
+Párrafo 37: sha384-vuqpf8a215vgiqtNGb6MfKhbxvquD9Rj48c1XZKnKie6jcftZGot3BMNb/7CCpIi
+Párrafo 38: sha384-ZjIAHrOmksnhkFLYgWpCP8n5CveF2GQh1ODEq60In7v2e1S4Fy+GLsz26pX+d8HT
+Párrafo 39: sha384-xNIbAclBt8q646FoKW4gIgdwOr3lQWKbt4lDDGFxkuj3W+4o9eFRL6nnmsKP5gNk
+Párrafo 40: sha384-EgKaazhtEr8sz7yaJHlV5Q55nwsokeJilmF/INxnJobQrLf5qCDHR3wjPZI7LaE+
+Párrafo 41: sha384-4LHNlPQphrkm6qs+8jdyZK9QOvJk5nRoGs4RyZRLPBOWMn/ptIAXBcuh5bx5Cv4X
+Párrafo 42: sha384-H//tOUmws/RtRJDwlBcNtNtZx4W9aXpMzAskF2b3GgVeXmMqB5a+3Y/n09DlXg+6
+Párrafo 43: sha384-jwSV4YXMubtB5/RkUDqkzbLM7Lhq+xQcgn6Dzwc+MHFwifZXcCLpBxEg6ufXidn2
+Párrafo 44: sha384-SR5W/GNk3mVd9d7OW9raXoq8HlaHAwXk3L6Fp+HaTmnaL0LSVIYFQIzbGd9oDz9t
+Párrafo 45: sha384-JFvlzfvbXe5xCB3c/IR3/WGTyBHRmuXKslJfiSgDAimzHL9YxsqcTSVGEqwVEe8X
+Párrafo 46: sha384-y3go3uPFuf3dzgqWOOIqBjpWf0At/qv/tgbqGOk5NZ9I71jOvoJSaZg8Ka54ahaa
+Párrafo 47: sha384-FEHE0bLc0orH0z8oJQsIwpVBrThpQMP+UoGNTREsc1uNxmVfb3mOKfK88V44fYj5
+Párrafo 48: sha384-9JBye2fD7pDXZkRWRFfg14ZPZ1fg4nFQ8RgPntX8wMtGOOLa0roWbV8Bp5+n2jc3
+Párrafo 49: sha384-5b4NoUGu6nBkUUKxB+tLdqOQ3uTYQy2SmBurtL5DCqY7l8l7Q2pimezch8tm9Jr+
+Párrafo 50: sha384-5mGmFIiBQVMeunGxC5DnWiMZy8nY47qpeOoAvkUb9X3gZ4dQvUueiMjMUa9NeEVD
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org
