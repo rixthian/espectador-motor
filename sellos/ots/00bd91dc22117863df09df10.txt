@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/11/cronica-20-el-orinoco-de-los-misioneros.html
+Huella SHA-384 del texto: sha384-tpaq+/uL1RWbSTfzN8ZKAVuOJzNGMGhQPe6J/Fbq1qilDt4TFbCLZ+h3S4ODCdhf
+Firma digital Ed25519 del autor: 5Ull9zkHXxxuC5wwpNURPwk61QrXKgiFa0QXl++QZPpsSoascryoNJHQRnOaRIC5a2ChEOsOB+dQOqQNf7eaDg==
+Fecha del sello: 2026-11-30
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org
