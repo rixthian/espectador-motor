@@ -12,6 +12,8 @@ Cada vez que corre:
   4. Para cada artículo sellado, registra también una huella por párrafo (una sola constancia
      por artículo), para poder probar con fecha aunque alguien copie solo una parte.
   5. Escribe sellos/ots/estado.json, que lee la ventana del sello en el blog.
+  6. Escribe sellos/ots/obra.json con las fuentes y los mapas o documentos de cada
+     artículo, que el panel de la Colección usa para la Valoración EEDH.
 
 Cualquiera puede comprobar una constancia en https://opentimestamps.org subiendo el
 archivo .txt y su prueba .ots.
@@ -211,6 +213,64 @@ def constancia_parrafos(ruta, s, datos):
     return '\n'.join(lineas)
 
 
+# ── Medidas de la obra (Valoración EEDH) ─────────────────────────────────────
+# Además de las palabras y las fotos de cada certificado, el panel de la Colección valora
+# las fuentes consultadas y los mapas o documentos históricos de cada artículo.
+OBRA = os.path.join(CARPETA, 'obra.json')
+DOCUMENTO = re.compile(r'(?i)\b(mapas?|planos?|cartas?|portulano|atlas|documentos?|manuscritos?|acta|c[eé]dula|'
+                       r'c[oó]dice|folio|partida de|facs[ií]mil|expediente|decreto|real orden|portada del|'
+                       r'p[aá]gina \d+|tomo|grabado|edici[oó]n de 1[5-8]\d\d)\b')
+PORTADA_IMG = re.compile(r'(?i)^\s*(car[aá]tula|cover)\b')
+
+
+def contar_fuentes(c):
+    """Entradas de la lista de fuentes del artículo (la primera, en español)."""
+    m = re.search(r'<ul[^>]*class="[^"]*sl-fuentes[^"]*"[^>]*>(.*?)</ul>', c, flags=re.S)
+    if m:
+        cuerpo = m.group(1)
+    else:
+        h = re.search(r'<h[2-4][^>]*>(?:(?!</h[2-4]>).)*?(Fuentes|Bibliograf[ií]a|Referencias)(?:(?!</h[2-4]>).)*?</h[2-4]>'
+                      r'\s*(?:<[^>]+>\s*)*?<(ul|ol)[^>]*>(.*?)</\2>', c, flags=re.S)
+        if not h:
+            return 0
+        cuerpo = h.group(3)
+    return len(re.findall(r'<li[\s>]', cuerpo))
+
+
+def contar_mapas_documentos(c):
+    """Imágenes de mapas, cartas, documentos o páginas de libros antiguos (sin la carátula)."""
+    vistos, n = set(), 0
+    for f in re.finditer(r'<figure[^>]*>(.*?)</figure>', c, flags=re.S):
+        src = re.search(r'<img[^>]+src="([^"]+)"', f.group(1))
+        if not src or src.group(1) in vistos:
+            continue
+        vistos.add(src.group(1))
+        texto = html.unescape(re.sub(r'<[^>]+>', ' ', f.group(1))) + ' ' + ' '.join(re.findall(r'alt="([^"]*)"', f.group(1)))
+        if DOCUMENTO.search(texto) and not PORTADA_IMG.search(texto):
+            n += 1
+    for im in re.finditer(r'<img[^>]+>', c):
+        src = re.search(r'src="([^"]+)"', im.group(0))
+        if not src or src.group(1) in vistos:
+            continue
+        vistos.add(src.group(1))
+        alt = re.search(r'alt="([^"]*)"', im.group(0))
+        texto = html.unescape(alt.group(1)) if alt else ''
+        if DOCUMENTO.search(texto) and not PORTADA_IMG.search(texto):
+            n += 1
+    return n
+
+
+def escribir_obra(contenidos):
+    if not contenidos:
+        return
+    obra = {ruta: {'fuentes': contar_fuentes(c), 'mapas': contar_mapas_documentos(c)} for ruta, c in sorted(contenidos.items())}
+    with open(OBRA, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(obra, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write('\n')
+    print(f'Medidas de la obra: {len(obra)} artículos · {sum(x["fuentes"] for x in obra.values())} fuentes · '
+          f'{sum(x["mapas"] for x in obra.values())} mapas o documentos')
+
+
 def huellas_por_parrafo(sellos, estado):
     """Crea la constancia de párrafos de cada artículo sellado y recoge su confirmación en Bitcoin."""
     try:
@@ -218,6 +278,7 @@ def huellas_por_parrafo(sellos, estado):
     except Exception as ex:
         print('No se pudo leer el blog para las huellas por párrafo:', ex)
         contenidos = {}
+    escribir_obra(contenidos)
     nuevas = confirmadas = 0
     for ruta, s in sorted(sellos.items()):
         e = estado.get(ruta)
