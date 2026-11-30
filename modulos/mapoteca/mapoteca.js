@@ -23,11 +23,12 @@ var oscuro=document.documentElement.dataset.tema=='dark'||(document.documentElem
 var b0=null;try{b0=localStorage.getItem('mt-base')}catch(e){}
 ponBase(capas[b0]?b0:(oscuro?'Noche':'Calles'));
 /* Mapas antiguos */
-var PROPIOS={'g:codazzi-1840':{img:'codazzi-1840.webp',b:[[3.6,-75.2625],[12.0349,-60.95]],km:25},'g:gumilla-1741':{img:'gumilla-1741.webp',b:[[1.7649,-77.4938],[12.4887,-51.8663]],km:140},'g:acosta-1847':{img:'acosta-1847.webp',b:[[-2.0682,-80.0385],[12.728,-66.8269]],km:20},'g:brue-1823':{img:'brue-colombia-1823.webp',b:[[-3.5647,-82.2123],[14.0407,-61.32]],km:47},'g:lacoste-1891':{img:'lacoste-1891.webp',b:[[5.0598,-99.0],[31.4104,-59.85]],km:30},'g:dufour-cuba-1867':{img:'dufour-cuba-1867.webp',b:[[19.6307,-85.1658],[23.4246,-73.9017]],km:9},'g:colton-pr-1886':{img:'colton-pr-1886.webp',b:[[17.8294,-67.3758],[18.5845,-65.4188]],km:4},'g:newmap-jamaica-1755':{img:'newmap-jamaica-1755.webp',b:[[17.7156,-78.4426],[18.6031,-76.0712]],km:8},'g:schomburgk-espanola-1858':{img:'schomburgk-espanola-1858.webp',b:[[17.5306,-74.7816],[20.0151,-68.1192]],km:5},'g:bermuda-admiralty-1827':{img:'bermuda-admiralty-1827.webp',b:[[32.2221,-64.9985],[32.4974,-64.5925]],km:0.3},'g:bahamas-lucayas-1782':{img:'bahamas-lucayas-1782.webp',b:[[24.4353,-79.4975],[27.5343,-76.3075]],km:26},'g:verdun-antillas-1775':{img:'verdun-antillas-1775.webp',b:[[13.0466,-62.3368],[17.5,-59.8]],km:10}};
-var MAPAS_URL='https://cdn.jsdelivr.net/gh/rixthian/espectador-motor@1c31cb6d059f654d391565cce17387f69f93c074/modulos/mapoteca/mapas/';
+var PROPIOS={'g:petermann-1869':{img:'petermann-1869.webp',b:[[2.3126,-68.5124],[10.7115,-62.9316]],km:17},'g:codazzi-1840':{img:'codazzi-1840.webp',b:[[3.6,-75.2625],[12.0349,-60.95]],km:25},'g:gumilla-1741':{img:'gumilla-1741.webp',b:[[1.7649,-77.4938],[12.4887,-51.8663]],km:140},'g:acosta-1847':{img:'acosta-1847.webp',b:[[-2.0682,-80.0385],[12.728,-66.8269]],km:20},'g:brue-1823':{img:'brue-colombia-1823.webp',b:[[-3.5647,-82.2123],[14.0407,-61.32]],km:47},'g:lacoste-1891':{img:'lacoste-1891.webp',b:[[5.0598,-99.0],[31.4104,-59.85]],km:30},'g:dufour-cuba-1867':{img:'dufour-cuba-1867.webp',b:[[19.6307,-85.1658],[23.4246,-73.9017]],km:9},'g:colton-pr-1886':{img:'colton-pr-1886.webp',b:[[17.8294,-67.3758],[18.5845,-65.4188]],km:4},'g:newmap-jamaica-1755':{img:'newmap-jamaica-1755.webp',b:[[17.7156,-78.4426],[18.6031,-76.0712]],km:8},'g:schomburgk-espanola-1858':{img:'schomburgk-espanola-1858.webp',b:[[17.5306,-74.7816],[20.0151,-68.1192]],km:5},'g:bermuda-admiralty-1827':{img:'bermuda-admiralty-1827.webp',b:[[32.2221,-64.9985],[32.4974,-64.5925]],km:0.3},'g:bahamas-lucayas-1782':{img:'bahamas-lucayas-1782.webp',b:[[24.4353,-79.4975],[27.5343,-76.3075]],km:26},'g:verdun-antillas-1775':{img:'verdun-antillas-1775.webp',b:[[13.0466,-62.3368],[17.5,-59.8]],km:10}};
+var MAPAS_URL='https://cdn.jsdelivr.net/gh/rixthian/espectador-motor@69bccaf0138f9b08d9641781eae6296ea05dd463/modulos/mapoteca/mapas/';
 var OLD=[
 ['Ajuste propio (error medido)',[
 ['g:codazzi-1840','Venezuela político (Codazzi) · 1840 · ajuste propio','Mapa político de Venezuela del atlas de Codazzi, encajado sobre el mapa actual con 25 puntos de control. Error medio: unos 25 km. Dominio público.'],
+['g:petermann-1869','Venezuela y el Orinoco, ruta de Humboldt (Petermann) · 1869 · ajuste propio','Mapa especial del viaje de Humboldt y Bonpland, publicado por Petermann en 1869. Ajuste propio con 11 puntos de control: error medio de unos 17 km (el mayor, 29 km, en Cabruta). Sirve para seguir el Orinoco, el Casiquiare y el Atabapo sobre el mapa de hoy; el rumbo de los ríos del sur es esquemático. Se retiraron el recuadro de México y el título. Dominio público.'],
 ['g:gumilla-1741','Misiones del Orinoco (Gumilla) · 1741 · ajuste referencial','Mapa esquemático de las misiones jesuitas del Orinoco, de José Gumilla. Ajuste referencial con 22 puntos de control: su error ronda los 140 km, así que sirve para ver dónde andaban los misioneros, no para medir distancias. Dominio público.'],
 ['g:acosta-1847','Nueva Granada (Acosta) · 1847 · ajuste propio','Mapa de la República de la Nueva Granada del coronel Joaquín Acosta, dedicado al barón de Humboldt. Ajuste propio con 24 puntos de control: error medio de unos 20 km. Dominio público.'],
 ['g:brue-1823','Colombia: Venezuela, Nueva Granada y Quito (Brué) · 1823 · ajuste propio','Carta de Colombia de A. H. Brué, hecha con las observaciones astronómicas de Humboldt. Ajuste propio con 19 puntos de control: error medio de unos 47 km, mayor en la cordillera oriental. Dominio público (Biblioteca Nacional de Francia).'],
@@ -52,13 +53,27 @@ var OLD=[
 [101164,'Calzadas del Imperio romano','Red de calzadas romanas, griegas y fenicias. Wikimedia Commons (CC0).']]],
 ['Tierra Santa',[
 [88248,'Palestina · 1790','Mapa de Tierra Santa de finales del siglo XVIII.']]]];
+/* Lámina: el mapa antiguo se pinta en un lienzo del tamaño de la pantalla, y solo la parte que se ve.
+   Antes era una sola imagen que al acercar crecía a millones de píxeles y cerraba la página en los teléfonos. */
+var Lamina=L.Renderer.extend({options:{padding:0.25},
+initialize:function(url,b,o){L.Renderer.prototype.initialize.call(this,o);this._b=L.latLngBounds(b);this._op=o&&o.opacity!=null?o.opacity:1;var y=this,im=new Image();im.decoding='async';im.onload=function(){y._listo=1;if(y._map)y._pinta()};im.src=url;this._im=im},
+_initContainer:function(){var c=this._container=document.createElement('canvas');c.className='mt-lamina';c.style.opacity=this._op;this._ctx=c.getContext('2d')},
+_destroyContainer:function(){L.DomUtil.remove(this._container);delete this._ctx;delete this._container},
+_updatePaths:function(){},
+_update:function(){if(this._map._animatingZoom&&this._bounds)return;L.Renderer.prototype._update.call(this);var b=this._bounds,s=b.getSize(),c=this._container,r=Math.min(window.devicePixelRatio||1,2,Math.sqrt(16e6/Math.max(1,s.x*s.y)));L.DomUtil.setPosition(c,b.min);c.width=Math.max(1,Math.round(s.x*r));c.height=Math.max(1,Math.round(s.y*r));c.style.width=s.x+'px';c.style.height=s.y+'px';this._r=r;this._pinta()},
+_pinta:function(){var x=this._ctx,m=this._map;if(!x||!m||!this._bounds)return;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,this._container.width,this._container.height);if(!this._listo)return;
+var o=this._bounds.min,s=this._bounds.getSize(),nw=m.latLngToLayerPoint(this._b.getNorthWest()).subtract(o),se=m.latLngToLayerPoint(this._b.getSouthEast()).subtract(o),W=se.x-nw.x,H=se.y-nw.y;if(W<=0||H<=0)return;
+var x0=Math.max(0,nw.x),y0=Math.max(0,nw.y),x1=Math.min(s.x,se.x),y1=Math.min(s.y,se.y);if(x1<=x0||y1<=y0)return;
+var iw=this._im.naturalWidth,ih=this._im.naturalHeight,r=this._r;x.imageSmoothingEnabled=true;try{x.imageSmoothingQuality='high'}catch(e){}
+x.drawImage(this._im,(x0-nw.x)/W*iw,(y0-nw.y)/H*ih,Math.max((x1-x0)/W*iw,.01),Math.max((y1-y0)/H*ih,.01),x0*r,y0*r,(x1-x0)*r,(y1-y0)*r)},
+setOpacity:function(v){this._op=v;if(this._container)this._container.style.opacity=v;return this}});
 var sel=$('mt-old'),info={},oldLay=null;
 sel.innerHTML='<option value="">Ninguno · solo el presente</option>'+OLD.map(function(g){return '<optgroup label="'+g[0]+'">'+g[1].map(function(m){info[m[0]]=m;return '<option value="'+m[0]+'">'+m[1]+'</option>'}).join('')+'</optgroup>'}).join('');
 map.createPane('antiguo');map.getPane('antiguo').style.zIndex=350;
 sel.onchange=function(){ponOld(sel.value,true)};
 function ponOld(id,volar){if(oldLay){map.removeLayer(oldLay);oldLay=null}$('mt-oldctl').hidden=!id;if(!id){cortina(false);return}
 var P=PROPIOS[id];
-if(P){oldLay=L.imageOverlay(MAPAS_URL+P.img,P.b,{pane:'antiguo',opacity:$('mt-op').value/100,attribution:'Mapa antiguo: ajuste propio'}).addTo(map);$('mt-oldinfo').textContent=info[id][2];if(volar)map.flyToBounds(P.b,{duration:1.2});cortina($('mt-cort').checked);return}
+if(P){oldLay=new Lamina(MAPAS_URL+P.img,P.b,{pane:'antiguo',opacity:$('mt-op').value/100,attribution:'Mapa antiguo: ajuste propio'}).addTo(map);$('mt-oldinfo').textContent=info[id][2];if(volar)map.flyToBounds(P.b,{duration:1.2});cortina($('mt-cort').checked);return}
 oldLay=L.tileLayer('https://mapwarper.net/maps/tile/'+id+'/{z}/{x}/{y}.png',{pane:'antiguo',opacity:$('mt-op').value/100,maxZoom:19,attribution:'Mapa antiguo: Map Warper'}).addTo(map);
 $('mt-oldinfo').innerHTML=info[id][2]+' <a href="https://mapwarper.net/maps/'+id+'" target="_blank" rel="noopener">Ficha</a>';
 if(volar){$('mt-load').style.display='block';fetch('https://mapwarper.net/api/v1/maps/'+id+'.json').then(function(r){return r.json()}).then(function(j){var b=j.data.attributes.bbox.split(',').map(Number);map.flyToBounds([[b[1],b[0]],[b[3],b[2]]],{duration:1.2})}).catch(function(){}).then(function(){$('mt-load').style.display='none'})}
@@ -97,7 +112,9 @@ var LUG=[
 ['economia',[[10.82,-64.19,'Cubagua: las perlas'],[10.506,-66.914,'Caracas']]],
 ['cronicas-de-la-venezuela-colonial',[[10.506,-66.914,'Caracas colonial']]]];
 var artLay=L.layerGroup(),artsPos=[];
-fetch('/feeds/posts/default?alt=json&max-results=150').then(function(r){return r.json()}).then(function(j){var es=j.feed.entry||[];var mapo=[];
+/* Todos los artículos, por tandas (Blogger entrega pocos de una vez) y con el feed ligero, sin el texto completo */
+function todas(){var out=[];function pag(i,v){return fetch('/feeds/posts/summary?alt=json&max-results=25&start-index='+i).then(function(r){return r.json()}).then(function(j){var es=(j.feed&&j.feed.entry)||[];out=out.concat(es);return es.length&&v<60?pag(i+es.length,v+1):out})}return pag(1,0)}
+todas().then(function(es){var mapo=[];
 es.forEach(function(e){var u=(e.link.filter(function(l){return l.rel=='alternate'})[0]||{}).href||'',t=e.title.$t,im=(e.media$thumbnail&&e.media$thumbnail.url||'').replace(/\/s72-c\//,'/w640/'),cats=(e.category||[]).map(function(c){return c.term});
 var cm=(e.content&&e.content.$t||'').match(/<img[^>]+src="([^"]+)"/);if(cm)im=cm[1].replace(/\/s\d+(-[a-z]+)?\/|\/w\d+-h\d+[^/]*\//,'/w640/');
 LUG.forEach(function(g){if(u.indexOf(g[0])>-1)g[1].forEach(function(p){L.marker([p[0],p[1]],{icon:pin('#13254a')}).bindPopup('<div class="mt-pop"><small>De nuestros artículos</small>'+(im?'<img src="'+esc(im)+'" alt="">':'')+'<b>'+esc(p[2])+'</b>'+esc(t)+'<br><a href="'+esc(u)+'">Leer el artículo →</a></div>').addTo(artLay)})});
