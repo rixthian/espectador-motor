@@ -166,7 +166,12 @@
    "n": 125
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-11-30T22:02:37Z",
+   "h": "sha384-LYfoxEccRz1KzppJl1AfJsu0dMiP0axKOc8Bwiskllvnb8w1dK0mLoLmNkxVSSew",
+   "url": "https://web.archive.org/web/20261130220237/https://www.eedh.us/2026/10/estudiar-en-el-mundo-becas-embajadas-y_8.html"
+  }
  },
  "/2026/10/humberto-fernandez-moran.html": {
   "bloque": 978119,
@@ -305,6 +310,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-11-30T20:58:16Z",
+   "feed": "https://web.archive.org/web/20261130205818/https://www.eedh.us/feeds/posts/default/6837864814337566380?alt=json",
    "h": "sha384-NVH720kpZBkr0MhjZ8LASLH4uJ67eGDHKYqNhaqfPe42XS8Ns7kIbGIR1jEVUn9p",
    "url": "https://web.archive.org/web/20261130205816/https://www.eedh.us/2026/10/tierra-de-gracia-el-mapa-mas-antiguo-de.html"
   }
@@ -462,60 +468,80 @@
   "tx": "eb35af5023abfb3cbc7f97a55b290fbe8ba33e52c5910776613dcd46420ed8c9"
  },
  "/2026/11/cronica-16-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978242,
   "enviado": "2026-11-30T20:38:37Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-11-30T21:30:56Z",
   "h": "sha384-GLs7ptFl88NyjyBVf0O9hKH7M9A1FmlSZr918iz+o5AwNf4qp19kZuKzgvr7+as9",
   "id": "1503773ea9f79eb88885c265",
   "p": {
+   "bloque": 978242,
    "coincide": true,
    "enviado": "2026-11-30T20:39:59Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-11-30T21:30:56Z",
    "id": "p1503773ea9f79eb88885c265",
    "n": 98
   },
-  "sello": "2026-11-30"
+  "sello": "2026-11-30",
+  "tx": "63e12805def5976e89a7b81e5665387d1fe53c8b57006b74b8b490e88c076a2d"
  },
  "/2026/11/cronica-17-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978242,
   "enviado": "2026-11-30T20:38:41Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-11-30T21:30:56Z",
   "h": "sha384-88ZLW0oE8BPRh0bzTwmAhHOQm/u3uGF2poABH0QfcwGXmV1Xp9GEg7ZB9q9Sezr5",
   "id": "836c776f0f41e659da15a903",
   "p": {
+   "bloque": 978242,
    "coincide": true,
    "enviado": "2026-11-30T20:40:03Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-11-30T21:30:56Z",
    "id": "p836c776f0f41e659da15a903",
    "n": 120
   },
-  "sello": "2026-11-30"
+  "sello": "2026-11-30",
+  "tx": "63e12805def5976e89a7b81e5665387d1fe53c8b57006b74b8b490e88c076a2d"
  },
  "/2026/11/cronica-18-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978242,
   "enviado": "2026-11-30T20:38:44Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-11-30T21:30:56Z",
   "h": "sha384-QcmxbjPY12MWW75InTepf/5yz7oPsv8KImpUNdA96U/+am/VTc4rGEoopsWT+4jM",
   "id": "ae27a828d7a761ecac7467a0",
   "p": {
+   "bloque": 978242,
    "coincide": true,
    "enviado": "2026-11-30T20:40:08Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-11-30T21:30:56Z",
    "id": "pae27a828d7a761ecac7467a0",
    "n": 136
   },
-  "sello": "2026-11-30"
+  "sello": "2026-11-30",
+  "tx": "63e12805def5976e89a7b81e5665387d1fe53c8b57006b74b8b490e88c076a2d"
  },
  "/2026/11/cronica-19-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978242,
   "enviado": "2026-11-30T20:38:49Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-11-30T21:30:56Z",
   "h": "sha384-vXltq13xYZQ392K+7Oj5Q1wm+Qrg9SNSMS88jJiNsoUooBzCe9HsKl2c7Ox+2nfJ",
   "id": "6c91403dbf0b69547a0cce5a",
   "p": {
+   "bloque": 978242,
    "coincide": true,
    "enviado": "2026-11-30T20:40:14Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-11-30T21:30:56Z",
    "id": "p6c91403dbf0b69547a0cce5a",
    "n": 154
   },
-  "sello": "2026-11-30"
+  "sello": "2026-11-30",
+  "tx": "63e12805def5976e89a7b81e5665387d1fe53c8b57006b74b8b490e88c076a2d"
  },
  "/2026/11/cronica-2-el-orinoco-de-los-misioneros.html": {
   "bloque": 978119,
@@ -537,18 +563,23 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
  },
  "/2026/11/cronica-20-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978242,
   "enviado": "2026-11-30T20:38:52Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-11-30T21:30:56Z",
   "h": "sha384-tpaq+/uL1RWbSTfzN8ZKAVuOJzNGMGhQPe6J/Fbq1qilDt4TFbCLZ+h3S4ODCdhf",
   "id": "00bd91dc22117863df09df10",
   "p": {
+   "bloque": 978242,
    "coincide": true,
    "enviado": "2026-11-30T20:40:19Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-11-30T21:30:56Z",
    "id": "p00bd91dc22117863df09df10",
    "n": 154
   },
-  "sello": "2026-11-30"
+  "sello": "2026-11-30",
+  "tx": "63e12805def5976e89a7b81e5665387d1fe53c8b57006b74b8b490e88c076a2d"
  },
  "/2026/11/cronica-3-el-orinoco-de-los-misioneros.html": {
   "bloque": 978119,
