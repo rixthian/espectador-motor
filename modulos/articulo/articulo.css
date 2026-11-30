@@ -67,3 +67,25 @@
 .eh-of-err{margin:4px 0;color:#a3341f;font-weight:700}
 .eh-of-err:empty{display:none}
 @media (max-width:420px){.eh-of-2{grid-template-columns:1fr;gap:0}}
+/* Candado con contraseña, sello para quien intenta copiar y comprobador de copias */
+.eh-cl-rec{display:flex!important;align-items:center;gap:8px;text-transform:none!important;letter-spacing:0!important;font-size:14px!important}
+.eh-cl-rec input{width:auto!important;min-height:0!important;margin:0!important}
+.eh-sor{position:fixed;inset:0;z-index:2050;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;background:rgba(7,9,13,.68)}
+.eh-sor-sello{position:relative;z-index:1;width:124px;height:124px;margin-bottom:-34px;color:#c9a24b;transform:rotate(-12deg);animation:eh-sello .6s cubic-bezier(.2,1.4,.4,1) both;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45))}
+.eh-sor-sello svg{display:block;width:100%;height:100%}
+.eh-sor-c{width:min(480px,100%);max-height:calc(100dvh - 140px);overflow:auto;padding:44px 22px 20px;border-radius:20px;background:#0e1525;color:#f1eadb;border:1px solid rgba(201,162,75,.6);box-shadow:0 24px 64px rgba(0,0,0,.45);text-align:center}
+.eh-sor-c h3{margin:0 0 8px;font:800 22px/1.2 var(--fh,Georgia,serif);color:#e2c27a}
+.eh-sor-t{margin:0 0 12px;line-height:1.5}
+.eh-sor .eh-hash{background:rgba(255,255,255,.07);color:#e2c27a;text-align:left}
+.eh-sor .eh-fila{justify-content:center;flex-wrap:wrap}
+.eh-sor .eh-btn{background:transparent;color:#f1eadb;border:1px solid rgba(241,234,219,.45)}
+.eh-sor .eh-btn.eh-cad{background:#c9a24b;color:#0e1525;border-color:#c9a24b}
+@keyframes eh-sello{0%{opacity:0;transform:scale(2.3) rotate(-30deg)}65%{opacity:1;transform:scale(.9) rotate(-10deg)}100%{transform:scale(1) rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.eh-sor-sello{animation:none}}
+.eh-cmp{margin-top:16px;padding-top:12px;border-top:1px solid var(--linea,#d6dae1)}
+.eh-cmp-in{margin:0 0 8px;font-size:15px;line-height:1.45}
+.eh-cmp textarea{display:block;width:100%;box-sizing:border-box;min-height:96px;padding:10px 12px;border:1px solid var(--linea,#d6dae1);border-radius:10px;background:var(--tarjeta,#fff);color:var(--fg,#2b2f38);font:400 16px/1.45 var(--fb,system-ui,sans-serif);resize:vertical}
+.eh-cmp textarea:focus{outline:2px solid #c9a24b;outline-offset:1px}
+.eh-cmp-r p{margin:8px 0;line-height:1.45}
+.eh-cmp-r ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.eh-cmp-r code{font-size:12px;word-break:break-all}
