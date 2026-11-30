@@ -26,6 +26,7 @@ modulos/
     aura.js
 herramientas/
   huellas.py          Calcula las huellas SHA-384 y las escribe en el motor
+  cronicas-orinoco/   Scripts y documentación de la serie «El Orinoco de los misioneros» (ver LEEME.md)
 ```
 
 ## Cómo funciona
