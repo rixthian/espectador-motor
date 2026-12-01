@@ -169,6 +169,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-11-30T22:02:37Z",
+   "feed": "https://web.archive.org/web/20261130220240/https://www.eedh.us/feeds/posts/default/4542403085669905278?alt=json",
    "h": "sha384-LYfoxEccRz1KzppJl1AfJsu0dMiP0axKOc8Bwiskllvnb8w1dK0mLoLmNkxVSSew",
    "url": "https://web.archive.org/web/20261130220237/https://www.eedh.us/2026/10/estudiar-en-el-mundo-becas-embajadas-y_8.html"
   }
@@ -261,6 +262,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-11-30T15:37:43Z",
+   "feed": "https://web.archive.org/web/20261130153744/https://www.eedh.us/feeds/posts/default/6051285790080960552?alt=json",
    "h": "sha384-E6fOIbCjmTsReyOH+LzRC6bXHGkQO7iMf7fe8oGueC+mvGC2YepHk+2rOWGoDKQD",
    "url": "https://web.archive.org/web/20261130153743/https://www.eedh.us/2026/10/la-gran-colombia-cronica-de-un-sueno_4.html"
   }
@@ -351,7 +353,12 @@
    "n": 116
   },
   "sello": "2026-11-29",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-01T16:24:25Z",
+   "h": "sha384-8Hm+HSvHUyH7wPpzIzDtXs6VcbL/GtG4/YAsj55KOk25LXZO8z2qQZ7IZnIbGSFA",
+   "url": "https://web.archive.org/web/20261201162425/https://www.eedh.us/2026/11/cronica-1-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-10-el-orinoco-de-los-misioneros.html": {
   "bloque": 978119,
@@ -370,7 +377,12 @@
    "n": 114
   },
   "sello": "2026-11-29",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-01T16:27:37Z",
+   "h": "sha384-lr9kq5omNNXWQI+iRViOWUx4FEu6EwoHn9HNVE7usILE8OhBHuP8qrDaBviVqDyt",
+   "url": "https://web.archive.org/web/20261201162737/https://www.eedh.us/2026/11/cronica-10-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-11-el-orinoco-de-los-misioneros.html": {
   "bloque": 978119,
@@ -389,7 +401,12 @@
    "n": 118
   },
   "sello": "2026-11-29",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-01T16:30:58Z",
+   "h": "sha384-xAekfMBj52QX1nQkg7BV2tDKv2k6mqVL4xmc5DeDtctBByXyM/eFa61ZqVbfNU6y",
+   "url": "https://web.archive.org/web/20261201163058/https://www.eedh.us/2026/11/cronica-11-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-12-el-orinoco-de-los-misioneros.html": {
   "bloque": 978119,
