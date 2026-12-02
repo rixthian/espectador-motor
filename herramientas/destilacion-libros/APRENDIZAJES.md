@@ -54,3 +54,13 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - Etiquetas: el menú «Crónicas» lee la etiqueta en inglés «Chronicles». Poner siempre «Chronicles» primero.
 - Blogger: en el cuadro de etiquetas Ctrl+A no selecciona todo; fijar el valor con el setter nativo y disparar input/change.
 - Enlace inglés de términos: usar /p/legal-y-uso.html (terms-of-use.html da 404). Corregir en build_p1.py para próximos artículos.
+
+## 2026-12-02 (V-05, «Hagan ustedes las leyes»)
+- Documento primario hallado: FRUS 1921 (despacho de mayo y nota de los editores). Es la mejor ancla para las leyes de Torres; las fechas de 1921 y 1922 solo como «junio» mientras no se vea la Gaceta.
+- Conflictos catalogados como «matices»: fechas de las leyes, salida de Torres, Zumaque I (31-jul / 15-abr), relatos de Barroso 2, pago de la deuda (ceremonia 17-dic-1930 / pago 22-may-1930), cifras de concesiones (2.374 en total / 176, 181, 323 al año), huelga de Mene Grande 1925 (fuentes militantes).
+- Verificación de orden de los hechos: la ley de junio de 1922 es ANTERIOR al reventón de Barroso 2 (14-dic-1922). Un párrafo mío decía lo contrario y se reescribió. Regla: antes de enlazar dos hechos con «porque» o «después», poner las fechas una junto a otra.
+- Cuenta al revés: «88 veces» (1921→1929) era un cálculo mío mal hecho; 136/1,5 ≈ 90. Regla: recalcular toda cifra derivada con código antes de dejarla en el texto.
+- Herramienta: un script de reemplazos que escribe el archivo solo al final pierde todo si un patrón no coincide. Hacer assert por patrón y guardar al final, pero comprobar los patrones antes (o aplicar en lotes pequeños).
+- Errores del libro que no heredamos: Valente da «1936» y «23 años» (fue 17-dic-1935 y 27 años); no explica el mecanismo de centralización; «Gómez no cobró impuestos» es media verdad.
+- No consultados (lectura pendiente): Baptista, Lieuwen original, McBeth, Gaceta Oficial, Tinker Salas.
+- Gráficas propias en SVG (un archivo por idioma) servidas por jsDelivr con el hash fijado: funcionan como <img> y son nítidas en móvil.
