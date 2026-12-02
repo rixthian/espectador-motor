@@ -11,7 +11,7 @@ Esta carpeta guarda el estado de cada libro para que nada dependa de la memoria 
 
 | Libro | Época | Estado | Avance | Dónde está el plan |
 |---|---|---|---|---|
-| Lemmo, *Historiografía colonial de Venezuela* | Colonia | En pausa desde el 30-nov-2026 | ~40 % (14 de 36) | `../cronicas-orinoco/LEEME.md` y `Plan_cronicas_Lemmo.md` |
+| Lemmo, *Historiografía colonial de Venezuela* | Colonia | En pausa desde el 30-nov-2026 | ~40 % (14 de 36) | `../cronicas-orinoco/LEEME.md`, `Plan_cronicas_Lemmo.md` y `lemmo/OPORTUNIDADES.md` |
 | Valente, *The political, economic, and labor climate in Venezuela* (Wharton, 1979) | Siglo XX (1908-1978) | Plan hecho, sin crónicas | 0 de 12 | `valente-1979/PLAN.md` |
 
 Regla de rotación: tandas de 3 a 4 crónicas por libro, y se cambia de libro. Rodolfo decide cuándo cambiar.
