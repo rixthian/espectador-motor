@@ -88,3 +88,9 @@ Lectura hecha por resumen automático de la herramienta (falta confirmar artícu
 
 **Registro NATLEX de la OIT (Ley Orgánica de 1990).** Según el extracto de búsqueda: la ley de 1990 deroga la ley de 1936 y sus reformas; remite a la Serie Legislativa 1936-Ven. Confirma «nadie la retiró» hasta 1990. No pude abrir la ficha completa (error del sitio).
 **Puerta nueva:** Serie Legislativa OIT 1936-Ven. (el texto completo está ahí). Buscar en la biblioteca digital de la OIT (webapps.ilo.org/public/libdoc/ilo/...). Pendiente.
+
+## Serie Legislativa OIT 1936 (2-dic-2026, quinta pasada)
+- El volumen de la Serie Legislativa 1936 NO apareció en la biblioteca digital de la OIT con cuatro búsquedas. Queda como puerta cerrada por ahora; sigue la edición oficial de 1939 y la Gaceta del 16-jul-1936.
+- Confirmado por el texto del PDF mismo (no por resumen): el índice del Boletín 549 lista la Ley del Trabajo del 23-jul-1928 (p. 5), su Decreto Reglamentario del 13-ago-1928 (p. 9), la Ley del Banco Obrero del 30-jun-1928 (p. 12) y su reglamento del 22-mar-1930 (p. 13). Es una traducción hecha bajo la dirección de Ethel Y. Larson, de textos obtenidos por el Departamento de Estado vía el cónsul general en Caracas. Los artículos concretos siguen leídos por resumen.
+- Puerta: Monthly Labor Review (BLS), ago-1936, p. 346: «Establishment of National Labor Office in Venezuela» (aparece en el índice; la página no se pudo abrir). Los números de 1937 (feb, mar, abr) también están en FRASER y podrían traer algo de la huelga; sin comprobar.
+- La OIT tenía como corresponsal en Caracas a Rafael Caldera (Anuarios 1936-37 y 1938-39).
