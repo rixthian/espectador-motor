@@ -14,6 +14,8 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - **2-dic-2026 (Valente).** El libro se contradice: dice que la ley laboral de 1936 se retiró ese año y luego que siguió vigente hasta 1945. Se resuelve solo con el texto de la ley y la Gaceta. Lección: un libro secundario puede traer errores; no se repite nada sin verificar.
 - **2-dic-2026 (Valente).** El libro es de 1979, para empresarios, con tono optimista. Sirve de mapa, no de verdad. Contrastar siempre con otras voces.
 
+- **2-dic-2026 (Valente).** Las notas del libro (≈190) son sobre todo prensa, manuales del gobierno de EE. UU. y estudios de segunda mano. Los hechos de 1908 a 1958 casi no tienen nota: para ellos la fuente se busca fuera. Catálogo en `valente-1979/FUENTES_DEL_LIBRO.md`.
+
 ## Técnica de publicación
 - Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
 - Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.
