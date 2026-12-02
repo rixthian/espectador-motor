@@ -29,6 +29,12 @@ Regla de rotación: tandas de 3 a 4 crónicas por libro, y se cambia de libro. R
 9. Estilo: Robert Caro con algo de Jill Lepore y la voz de Rodolfo; con gancho y criterio. Una crónica debe tomar 20 minutos o menos.
 10. Método de publicación: ver `../cronicas-orinoco/LEEME.md` (seis pasos).
 
+## Entrega por libro nuevo (en este orden)
+1. Autopsia (fuentes, cómo se hizo el libro, derechos).
+2. Reporte de oportunidades (`PLANTILLA_REPORTE_OPORTUNIDADES.md`): semáforo de fuentes, puertas, huecos del autor y obras posibles.
+3. Plan de crónicas.
+Rodolfo aprueba cada paso antes del siguiente.
+
 ## Estados de una crónica
 `pendiente` → `fuentes` (ya busqué y verifiqué) → `borrador` (enviado a Rodolfo) → `aprobada` → `publicada` → `verificada en vivo`.
 Se anota en el `ESTADO.md` de cada libro, una línea por crónica.

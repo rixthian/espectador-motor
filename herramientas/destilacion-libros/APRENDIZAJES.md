@@ -20,6 +20,8 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 
 - **2-dic-2026 (Valente).** Cómo se hizo el libro: estudio con plantilla de una serie de Wharton, pagado por empresas, escrito en unos 14 meses por una ayudante de investigación; mira a Venezuela como clima de inversión. Detalle en `valente-1979/COMO_SE_HIZO.md`. Lección general: ante cualquier libro, mirar quién lo encargó, para quién y con qué plantilla, antes de fiarnos de su tono.
 
+- **2-dic-2026.** Rodolfo pide que de cada libro se reporte: qué fuentes libres y datos públicos lo sostienen, qué puertas se pueden usar y qué obras podemos hacer que el autor no hizo. Quedó como paso fijo (plantilla de reporte de oportunidades). Mirar siempre los huecos: lo que un libro no cubre es donde mejor podemos escribir.
+
 ## Técnica de publicación
 - Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
 - Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.
