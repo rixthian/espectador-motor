@@ -23,3 +23,10 @@
 - No afirmar la edad ni la profesión de Caldera en 1936 («joven abogado»): no está verificado. Se dejó «entonces muy joven».
 - No se puede generar imagen nueva si se agota la cuota gratuita de ZeroGPU en Hugging Face (error «quota exceeded»); se reutilizaron ilustraciones simuladas ya hechas con pies honestos. Pendiente: generar ilustraciones nuevas cuando haya cuota.
 - Se descartó el mapa de la cuenca del Lago: sin datos verificados de ubicación en nuestras fuentes, no se dibuja.
+
+## V-06: publicación (2-dic-2026)
+- Título sin «Crónica N»: las crónicas de «Petróleo y poder» (V-04, V-05) se publican con título propio; etiquetas usadas: Chronicles, Crónicas, Historia de Venezuela, Petróleo.
+- Método que funciona: subir el HTML a `_tmp/post_p3.html` del repositorio, abrir entrada nueva desde «Create New Post» (la URL `/post/create/...` da 404), `CodeMirror.setValue` con el texto traído de raw.githubusercontent, título con `fill`, etiquetas escritas separadas por comas en Post settings, Publish y Confirm.
+- `tabs.get` imprime un volcado enorme cuando el editor tiene el HTML cargado: usar `tabs.switch` (no imprime) y `tabs.create('about:blank')` + `goto`. Límite de 5 pestañas: cerrar las viejas.
+- La página en vivo no muestra las clases `sl-sec`/`cr6-ficha` en el HTML crudo (igual que V-05): la plantilla las reconstruye; se verifica por texto, títulos y URLs de imágenes.
+- Verificación por servidor: texto ES y EN presentes, 13 imágenes de jsDelivr con código 200. El navegador del Mac dio ERR_CERT_AUTHORITY_INVALID en eedh.us: no se salta; queda pendiente la revisión visual.
