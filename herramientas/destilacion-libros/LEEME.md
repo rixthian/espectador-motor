@@ -17,6 +17,7 @@ Esta carpeta guarda el estado de cada libro para que nada dependa de la memoria 
 Regla de rotación: tandas de 3 a 4 crónicas por libro, y se cambia de libro. Rodolfo decide cuándo cambiar.
 
 ## Reglas fijas (valen para todos los libros)
+0. **Fuente primaria primero.** No basta destilar el libro: se abre el documento original y se llena la `PLANTILLA_DESBLOQUEO.md` antes de escribir. Todo lo aprendido se anota en `APRENDIZAJES.md` en el momento.
 1. El libro es **guía, no texto**. Las crónicas se escriben desde fuentes originales o públicas; si el libro tiene derechos de autor, no se copia ni se parafrasea de cerca.
 2. Antes de publicar: borrador, y Rodolfo aprueba. Nunca se publica sin su visto bueno.
 3. Nivel «Smithsonian»: se verifica todo; si las fuentes discrepan, se dice; no se afirma de más.

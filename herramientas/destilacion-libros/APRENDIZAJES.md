@@ -1,0 +1,18 @@
+# Cuaderno de aprendizajes
+
+Regla: cada vez que aprendemos algo (un error, un truco, una verificación, un hallazgo sobre una fuente), se anota aquí en el momento, con fecha. Así no volvemos a «reescribir» ni a descubrir lo mismo dos veces.
+Formato: fecha, qué aprendimos, qué hacemos desde ahora.
+
+## Método
+- **2-dic-2026. La fuente primaria va primero.** El libro es la puerta, no la casa. Destilar un libro solo repite lo que otro ya dijo; abrir la fuente original (la ley, el acta, el artículo de la época, el mapa) es lo que nos da algo propio que decir y nos libera de depender de un texto con derechos de autor. Desde ahora cada crónica pasa por la «Ficha de desbloqueo» (ver `PLANTILLA_DESBLOQUEO.md`).
+- **2-dic-2026. Cómo se abre una fuente:** del libro a su nota al pie, de la nota al documento original, y del documento a la biblioteca o archivo digital público donde está. Si no se encuentra el original, se dice en la crónica que no se consultó.
+
+## Contenido
+- **30-nov-2026 (Crónica 20).** Revisando mi propio borrador encontré afirmaciones de más: una fecha demasiado precisa, un número de jesuitas mal atribuido y fuentes que no decían lo que yo les hacía decir. Se corrigieron antes de entregar. Desde ahora: cada afirmación debe poder señalarse en una fuente; lo que no, se suaviza o se quita.
+- **2-dic-2026 (Valente).** El libro se contradice: dice que la ley laboral de 1936 se retiró ese año y luego que siguió vigente hasta 1945. Se resuelve solo con el texto de la ley y la Gaceta. Lección: un libro secundario puede traer errores; no se repite nada sin verificar.
+- **2-dic-2026 (Valente).** El libro es de 1979, para empresarios, con tono optimista. Sirve de mapa, no de verdad. Contrastar siempre con otras voces.
+
+## Técnica de publicación
+- Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
+- Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.
+- No volver a correr `linea_roja.py` en las carátulas.
