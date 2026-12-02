@@ -26,8 +26,8 @@ def ficha(i):
       f'<div style="padding:12px 14px 6px">{marco("zum",i,full=True)}<p style="margin:6px 0 0;text-align:center;font-size:.76rem;color:#5a4710">{E(C.FIG["zum"]["cap"][i])}</p></div>'
       f'<table style="width:100%;border-collapse:collapse;margin:4px 0 0;font-size:.88rem"><tbody>{rows}</tbody></table>'
       f'<div style="padding:6px 12px;font-size:.74rem;color:#5a4710;border-top:1px solid #d6c68f">{E(fd["pie"])}</div></aside>')
-LIC=['<p class="sl-lic">Texto: Redacción de El Espectador de historias · © El Espectador de historias. Todos los derechos reservados; se permiten citas breves con atribución (<a href="/p/terms-of-use.html#permitted">Términos de uso</a>). Las imágenes conservan sus propios derechos y licencias, indicadas en cada pie.</p>',
-     '<p class="sl-lic">Text: Editorial staff of El Espectador de historias · © El Espectador de historias. All rights reserved; brief quotations are permitted with attribution (<a href="/p/terms-of-use.html#permitted">Terms of use</a>). Images retain their own rights and licences, stated in each caption.</p>']
+LIC=['<p class="sl-lic">Texto: Redacción de El Espectador de historias · © El Espectador de historias. Todos los derechos reservados; se permiten citas breves con atribución (<a href="/p/legal-y-uso.html">Términos de uso</a>). Las imágenes conservan sus propios derechos y licencias, indicadas en cada pie.</p>',
+     '<p class="sl-lic">Text: Editorial staff of El Espectador de historias · © El Espectador de historias. All rights reserved; brief quotations are permitted with attribution (<a href="/p/legal-y-uso.html">Terms of use</a>). Images retain their own rights and licences, stated in each caption.</p>']
 def block(i,lang):
     sec=[]
     for n,s in enumerate(C.SEC):
