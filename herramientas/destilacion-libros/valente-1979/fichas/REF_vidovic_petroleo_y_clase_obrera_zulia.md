@@ -2,7 +2,9 @@
 
 Obra: Jorge Fymark Vidovic López, *Petróleo y clase obrera en el Zulia. Trabajo, poder y vida cotidiana en la cuenca del lago de Maracaibo, 1914–1976*. Ediciones Clío / Academia de Historia del Estado Zulia, 2026, 120 pp. PDF aportado por Rodolfo.
 
-Uso decidido por Rodolfo: **fortalecedor** (refuerzo), no base. El libro de Valente sigue siendo solo guía; las fuentes reales son documentos primarios.
+**NIVEL: confianza baja (decisión de Rodolfo, 2-dic-2026: «se ve muy mediocre y AI también»).** Indicios: PDF creado en Word el mismo día, edición única, editorial e ISBN no verificados, notas con plantilla F01–F74, escenas íntimas sin fuente rastreable. No se cita ni se toma ningún dato de este libro: solo sirve como lista de enlaces a buscar. Todo lo de abajo está **sin verificar** hasta hallarlo en el documento original.
+
+Uso inicial: **fortalecedor** (refuerzo), no base. El libro de Valente sigue siendo solo guía; las fuentes reales son documentos primarios.
 
 ## Cautelas
 - Es una obra regional reciente (2026), en una sola edición. Su autor también edita las reediciones de López Contreras en Clío (F08, F74): el círculo editorial es cerrado. No verificado de forma independiente: editorial, ISBN, coedición de la Academia.
