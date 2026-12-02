@@ -8,7 +8,7 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 | V-01 | «Sembrar el petróleo» | título verificado (matiz) | fichas/V-01_sembrar_el_petroleo.md | | |
 | V-02 | El reparto mitad y mitad | pendiente | sin hacer | | |
 | V-03 | Bagdad, 1960 | pendiente | sin hacer | | |
-| V-04 | 1 de enero de 1976 | fuentes (en curso) | fichas/V-04_1_enero_1976.md | | |
+| V-04 | 1 de enero de 1976 | hechos verificados | fichas/V-04_1_enero_1976.md | | |
 | V-05 | Gómez y el petróleo | pendiente | sin hacer | | |
 | V-06 | 1936: aparecen los trabajadores | título verificado | fichas/V-06_1936_aparecen_los_trabajadores.md | | verificar contradicción sobre la ley |
 | V-07 | El trienio y la caída de Gallegos | pendiente | sin hacer | | |
