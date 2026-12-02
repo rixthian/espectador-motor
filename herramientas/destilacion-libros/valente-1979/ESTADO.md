@@ -5,7 +5,7 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 
 | N.º | Título de trabajo | Estado | Ficha de desbloqueo | Enlace | Notas |
 |---|---|---|---|---|---|
-| V-01 | «Sembrar el petróleo» | fuentes (en curso) | fichas/V-01_sembrar_el_petroleo.md | | |
+| V-01 | «Sembrar el petróleo» | título verificado (matiz) | fichas/V-01_sembrar_el_petroleo.md | | |
 | V-02 | El reparto mitad y mitad | pendiente | sin hacer | | |
 | V-03 | Bagdad, 1960 | pendiente | sin hacer | | |
 | V-04 | 1 de enero de 1976 | fuentes (en curso) | fichas/V-04_1_enero_1976.md | | |
