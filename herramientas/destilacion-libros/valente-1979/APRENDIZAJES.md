@@ -9,3 +9,6 @@
 - Ley de 1936: texto sin copia libre (Justia no la indexa). Seguir con Gaceta/hemeroteca u OIT.
 - Anuario de la OIT 1936-37 (libre en webapps.ilo.org): fuente de época para la ley de 1936 (jornada 8 h / 48 semanales vs 9 h en 1928). WebFetch lee en bloques de 100.000 caracteres: para un PDF grande hay que pedir los 5 bloques con offset y avisar que lo que no aparece no está confirmado. No dice nada sobre sindicatos ni huelgas.
 - La ley de 1990 deroga la de 1936 (NATLEX/OIT). Respalda el título «La ley que nadie retiró».
+- Prensa de la época de la huelga 1936-37: Papers Past, Trove y Chronicling America no devolvieron notas sobre Venezuela en dic-1936/ene-1937 (sí sobre México y Trinidad). No inventar «cobertura de prensa». Las puertas reales son Lucena (1982), despachos del Departamento de Estado y El Universal del 21-ene-1937.
+- Cuidado con una nota de Time sobre una huelga petrolera venezolana: es de otra década; no es de 1936.
+- Cifra a no heredar: «cientos de obreros muertos» (JWSR, sin fuente primaria y sin ligarla a la huelga). Sin verificar.
