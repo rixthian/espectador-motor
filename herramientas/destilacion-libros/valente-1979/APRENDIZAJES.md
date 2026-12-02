@@ -14,3 +14,12 @@
 - Cifra a no heredar: «cientos de obreros muertos» (JWSR, sin fuente primaria y sin ligarla a la huelga). Sin verificar.
 - Lucena (1982) no está libre. Los despachos del Departamento de Estado (831.6363, 836.6, 850.4) están en NARA y no en línea; se anotaron sus referencias para pedirlos.
 - La herramienta de lectura de PDF largos resume por bloques de 100.000 caracteres y puede dar versiones distintas del mismo dato («por día» / «por hora»). Para cifras y decretos hay que abrir la página, no fiarse del resumen.
+
+## V-06: escritura (2-dic-2026)
+- El esquema propio traía errores que se cazaron antes de enseñarlo: una cuenta de días (el 14-dic-1936 está 3 días ANTES del aniversario del 17-dic-1935, no después), cifras de producción, un congreso con fecha y una cita que no estaban en las notas verificadas. Regla: antes de enviar un esquema, contrastar cada cifra y cada cita con la ficha.
+- Aritmética de fechas de la huelga: 14-dic a 25-ene = 42 días de diferencia (43 contando ambos extremos); 11-dic a 22-ene también da 42/43; 11-dic a 26-ene da 46/47; 14-dic a 22-ene da 39. Dos pares de fechas distintos pueden dar la misma duración, así que la duración no prueba las fechas.
+- Del 17-dic-1935 al 14-dic-1936 hay 363 días (1936 fue bisiesto).
+- Texto de 1928 confirmado contra el PDF del Boletín 549: art. 9 (nueve horas), art. 10 (ocho solo bajo tierra en minas), sin tope semanal, arts. 38 a 41 (huelga), art. 42 (asociaciones), art. 4 (inspección posible), sin artículo sobre contratos colectivos.
+- No afirmar la edad ni la profesión de Caldera en 1936 («joven abogado»): no está verificado. Se dejó «entonces muy joven».
+- No se puede generar imagen nueva si se agota la cuota gratuita de ZeroGPU en Hugging Face (error «quota exceeded»); se reutilizaron ilustraciones simuladas ya hechas con pies honestos. Pendiente: generar ilustraciones nuevas cuando haya cuota.
+- Se descartó el mapa de la cuenca del Lago: sin datos verificados de ubicación en nuestras fuentes, no se dibuja.
