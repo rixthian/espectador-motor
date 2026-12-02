@@ -35,8 +35,9 @@ Estas hay que resolverlas en el documento original antes de usarlas:
 **Puerta A: los documentos originales** (fuera del libro): texto de la Ley del Trabajo de 1936 y sus reformas, Gaceta Oficial, leyes de hidrocarburos, constituciones de 1947 y 1961, el artículo de Uslar Pietri de 1936, actas de la fundación de la OPEP, prensa venezolana de cada época.
 **Puerta B: las fuentes que el libro cita**, de segunda mano pero con sus propias notas: el Manual del Área y el estudio del Departamento de Trabajo son publicaciones del gobierno de EE. UU. y, en general, no tienen derechos de autor, así que se pueden usar con más libertad (verificar caso por caso).
 
-## 6. La regla de las mitades (lectura provisional)
-Mi lectura, pendiente de que Rodolfo la confirme o la corrija: cada crónica es mitad guía del libro (qué buscar, en qué orden) y mitad trabajo propio sobre el documento original (lo que dice la fuente, versiones, lo que no consta). Nada de la mitad del libro se copia.
+## 6. La regla de Rodolfo (dicha por él, 2-dic-2026)
+Los libros son como personas que nos hablan y nos dan guías. Todo libro dice en qué fuentes se basó. Tomamos del libro la guía, pero **nuestras fuentes de verdad son siempre las fuentes del libro**, no el libro. Así no tocamos el libro: lo que escribimos sale de los documentos que él señala, y el libro queda como quien nos indicó el camino.
+Aplicación: leer las notas y la bibliografía, seguir cada cita hasta el documento, y si esa cita es otro libro, repetir el paso con sus notas hasta llegar al original.
 
 ## 7. Qué sigue (cuando Rodolfo lo diga)
 Con esta autopsia, cada crónica empieza por su ficha de desbloqueo, partiendo de la Puerta A para los hechos antiguos y de la Puerta B para 1958-1978.

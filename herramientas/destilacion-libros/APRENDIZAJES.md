@@ -7,6 +7,8 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - **2-dic-2026. La fuente primaria va primero.** El libro es la puerta, no la casa. Destilar un libro solo repite lo que otro ya dijo; abrir la fuente original (la ley, el acta, el artículo de la época, el mapa) es lo que nos da algo propio que decir y nos libera de depender de un texto con derechos de autor. Desde ahora cada crónica pasa por la «Ficha de desbloqueo» (ver `PLANTILLA_DESBLOQUEO.md`).
 - **2-dic-2026. Cómo se abre una fuente:** del libro a su nota al pie, de la nota al documento original, y del documento a la biblioteca o archivo digital público donde está. Si no se encuentra el original, se dice en la crónica que no se consultó.
 
+- **2-dic-2026. Los libros son guías, no fuentes.** Regla de Rodolfo: el libro nos habla y nos señala dónde buscar; nuestras fuentes de verdad son las que el libro cita. No se toca el libro: se sigue su cadena de notas hasta el documento original.
+
 ## Contenido
 - **30-nov-2026 (Crónica 20).** Revisando mi propio borrador encontré afirmaciones de más: una fecha demasiado precisa, un número de jesuitas mal atribuido y fuentes que no decían lo que yo les hacía decir. Se corrigieron antes de entregar. Desde ahora: cada afirmación debe poder señalarse en una fuente; lo que no, se suaviza o se quita.
 - **2-dic-2026 (Valente).** El libro se contradice: dice que la ley laboral de 1936 se retiró ese año y luego que siguió vigente hasta 1945. Se resuelve solo con el texto de la ley y la Gaceta. Lección: un libro secundario puede traer errores; no se repite nada sin verificar.
