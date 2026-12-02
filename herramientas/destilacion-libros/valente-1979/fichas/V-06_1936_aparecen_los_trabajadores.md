@@ -106,3 +106,24 @@ Lectura hecha por resumen automático de la herramienta (falta confirmar artícu
   - Guardia Nacional creada en 1937 para «proteger» la zona petrolera (Tinker Salas 2009; mote «Guardia Petrolera»).
 - **Discrepancia de duración:** 42 (AIME) / 43 (JWSR) / 47 (La Izquierda Diario). Con inicio 14-dic y fin 25-ene salen 42 días de diferencia (43 contando ambos extremos): AIME y JWSR cuadran con 14-dic a 25-ene, sin que sean fuentes independientes entre sí necesariamente.
 - Todas las citas de Lucena/McBeth/Tennassee son de segunda mano. Para citarlas hay que leer esos libros.
+
+## Lucena, despachos de EE. UU. y Taborda (2-dic-2026, séptima pasada)
+
+**Lucena (1982), *El movimiento obrero petrolero*:** no hay copia libre. Se citó solo por segunda mano (JLAS, JWSR). Pendiente: biblioteca universitaria.
+
+**Despachos del Departamento de Estado (NARA, RG 59, no libres en línea).** Referencias tomadas de las notas del artículo de Cambridge (JLAS) para poder pedirlos o consultarlos en un archivo:
+- 836.6, Nicholson al Secretario de Estado, desp. 309 (8-jun-1936) y desp. 371 (21-jul-1936) — junio de 1936.
+- 831.6363, desp. 404 (7-ago-1936); /878 (desp. 218, 21-mar-1936); /894 (desp. 404, 7-ago-1936); /908 (desp. 433, 26-ago-1936).
+- 850.4, cónsul R. M. Brooks (Curazao), desp. 153 confidencial (15-feb-1937) — la huelga vista desde Curazao.
+- 836.6, resumen de periódicos matutinos venezolanos, División de Información Corriente (30-mar-1937).
+- 831.6363/976 (desp. 740, 11-jun-1937) y /1011 (memorando 24-ene-1938).
+Estas referencias son de segunda mano; los documentos no se han visto.
+
+**Taborda (CLACSO, libre; testigo sindical, mecanoscritos de los años 70):** leído por bloques de la herramienta, que da resúmenes y a veces se contradice. Lo que salió, sin verificar contra la página:
+- La parte de la huelga de dic-1936/ene-1937 **no trae fechas exactas** ni días contados en lo leído. Solo «diciembre de 1936» y «enero 1937».
+- Cita un decreto del gobierno: según un resumen, un bolívar adicional por día en lugar de vivienda y agua fría en los puestos de trabajo; otro resumen dice «por hora». **Contradicción interna de la herramienta: abrir la página.** Los obreros lo aceptaron a regañadientes (versión de Zadel Taborda, su hija, no la de él).
+- Testigo de 1935-36: muertes en Lagunillas en dic-1935 (pp. 116-117, sin cifra), sindicato petrolero de Maracaibo fundado el 1-ene-1936 con 72 obreros de la Caribbean y Taborda de presidente (p. 119), matanza de Caracas del 14-feb-1936 con cinco muertos con nombre y más de cien heridos (pp. 122-123).
+- El capítulo «Masacre en la zona petrolera» (V) no apareció en lo leído. Pendiente.
+- No menciona la CVT en lo leído.
+
+**Otra fecha de fin:** 26-ene-1937 (Prieto Soto 2004, vía página de opinión; solo orienta). Fin: 22 / 25 / 26 de enero. Duración: 42 / 43 / 47 días.

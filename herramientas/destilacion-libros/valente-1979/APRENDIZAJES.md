@@ -12,3 +12,5 @@
 - Prensa de la época de la huelga 1936-37: Papers Past, Trove y Chronicling America no devolvieron notas sobre Venezuela en dic-1936/ene-1937 (sí sobre México y Trinidad). No inventar «cobertura de prensa». Las puertas reales son Lucena (1982), despachos del Departamento de Estado y El Universal del 21-ene-1937.
 - Cuidado con una nota de Time sobre una huelga petrolera venezolana: es de otra década; no es de 1936.
 - Cifra a no heredar: «cientos de obreros muertos» (JWSR, sin fuente primaria y sin ligarla a la huelga). Sin verificar.
+- Lucena (1982) no está libre. Los despachos del Departamento de Estado (831.6363, 836.6, 850.4) están en NARA y no en línea; se anotaron sus referencias para pedirlos.
+- La herramienta de lectura de PDF largos resume por bloques de 100.000 caracteres y puede dar versiones distintas del mismo dato («por día» / «por hora»). Para cifras y decretos hay que abrir la página, no fiarse del resumen.
