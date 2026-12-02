@@ -16,3 +16,8 @@ Preguntas de control:
 4. ¿Qué aprendimos que haya que anotar en `APRENDIZAJES.md`?
 
 Por qué: tomar la fuente original es lo que nos deja hablar con libertad. Lo que se apoya en un documento público se puede decir y mostrar sin pedir permiso a nadie.
+
+## Auditoría de errores del libro (regla del 2-dic-2026)
+Estado posible por afirmación: confirmada / matizada / errónea / sin respaldo.
+Lista aparte al final de cada ficha: «Errores del libro que no heredamos».
+Y una línea: «Título especial propuesto» (gancho, no descripción).
