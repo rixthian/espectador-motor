@@ -16,4 +16,4 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 | V-09 | Los años de la guerrilla | pendiente | sin hacer | | historia delicada |
 | V-10 | La CTV | pendiente | sin hacer | | |
 | V-11 | Los petroleros y sus huelgas | pendiente | sin hacer | | verificar fechas |
-| V-12 | Hierro y acero en el Orinoco | fuentes (en curso) | fichas/V-12_hierro_y_acero_en_el_orinoco.md | | enlaza con Serie 2 |
+| V-12 | Hierro y acero en el Orinoco | fecha resuelta | fichas/V-12_hierro_y_acero_en_el_orinoco.md | | enlaza con Serie 2 |
