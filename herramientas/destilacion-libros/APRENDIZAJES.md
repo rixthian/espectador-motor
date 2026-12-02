@@ -73,3 +73,5 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - Rodolfo aportó «Petróleo y clase obrera en el Zulia» (Vidovic López, 2026): se usa como fortalecedor, nunca como fuente. Cada dato se sube a la fuente F-n que el libro cita. Cautela: obra regional reciente de una sola edición y círculo editorial cerrado con las reediciones de López Contreras.
 - Un PDF con 38.000 palabras se lee mejor con pdftotext a un archivo y búsquedas por palabra clave (ley, 1936, huelga, fuentes) que página a página.
 - Rodolfo juzgó mediocre y probablemente generado por IA el PDF de Vidovic López. Regla: un texto aportado de origen dudoso (creado hoy, edición única, sin editorial verificable) se baja a «solo índice de enlaces»; ningún dato pasa a una crónica sin su fuente original.
+- V-06: las primarias (texto de la ley, decreto de enero de 1937) no están libres en línea; la crónica debe decir qué datos descansan en estudios y no en el documento. Un sitio de ensayos escolares y artículos de opinión no cuentan como fuente: solo orientan.
+

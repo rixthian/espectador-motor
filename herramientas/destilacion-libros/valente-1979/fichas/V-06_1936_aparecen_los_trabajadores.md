@@ -34,3 +34,13 @@ Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law No
 - Nuevas discrepancias: decreto 20 o 22 de enero; muertes de Mene Grande 24-jun (libro) o 14-jun (artículo de opinión).
 - Aún sin primaria: texto de la Ley del Trabajo (Gaceta 1936), decreto de enero de 1937. Puertas: López Contreras, *Gobierno y administración 1936–1941* (Zenodo 15225624).
 
+## Búsqueda de primarias (2-dic-2026) — RESULTADO: ninguna primaria libre en línea todavía
+- **Ley del Trabajo 16-jul-1936:** el texto no está libre en la web. Existe edición oficial de 1939 (Ministerio del Trabajo y de Comunicaciones, Tip. Cosmos; Open Library, «no disponible»). Justia aloja gacetas de 1936 (n.º 19.005 del 11-jul; n.º 19.105 del 7-nov): la del 16-jul podría estar sin indexar. Autoría: Oficina Nacional del Trabajo, con Caldera de subdirector y la OIT (estudios de LUZ).
+- **Decreto de enero de 1937:** sin primaria. Secundarias: fin de la huelga el 22-ene-1937 (varias, de opinión); aumento de 1 bolívar a quienes ganaban 7, 8 o 9 y uno adicional a quienes no vivían en casa de la compañía (sitio de ensayos escolares, débil).
+- **Inicio del paro:** 11-dic (ensayos escolares, aporrea «casa del petróleo») o 14-dic (aporrea, Izquierda Diario). Sin primaria.
+- **CVT:** congreso 26-dic-1936 a 7-ene-1937 (Arrieta 1995, vía aporrea); ilegalizada «en los primeros días de febrero de 1937» (revista SIC, Centro Gumilla, 2013) frente a «disuelta en enero» (La Patilla 2026). **Discrepancia nueva.**
+- **«Ley Lara»** = Ley de Orden Público (Consalvi 2012, vía aporrea; una sola fuente).
+- **Muertos de Mene Grande en 1936:** 14-jun, 5 trabajadores (La Patilla); el PDF dudoso decía 24-jun. Sin resolver.
+- **Puertas libres:** Taborda, *Petróleo y clase obrera* (CLACSO, texto completo, testimonio sindical); tesis UCV de Medina sobre 1936-37 (capítulo sobre la ley y la huelga de junio). Página de Polar sobre el 22-ene-1937: el sitio no se pudo abrir.
+- Lo que falta de verdad: Gaceta Oficial de julio de 1936 y de enero de 1937 (Biblioteca Nacional, hemeroteca) o prensa de la época.
+
