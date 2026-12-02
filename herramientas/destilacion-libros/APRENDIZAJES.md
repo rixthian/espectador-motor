@@ -22,6 +22,10 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 
 - **2-dic-2026.** Rodolfo pide que de cada libro se reporte: qué fuentes libres y datos públicos lo sostienen, qué puertas se pueden usar y qué obras podemos hacer que el autor no hizo. Quedó como paso fijo (plantilla de reporte de oportunidades). Mirar siempre los huecos: lo que un libro no cubre es donde mejor podemos escribir.
 
+- **2-dic-2026. Idea guía de Rodolfo:** aquí no reescribimos libros; es «una segunda oportunidad para la historia» (second chance, second opportunity for history). Se usa el libro con inteligencia para llegar a las fuentes y contar lo que quedó sin contar.
+- **2-dic-2026 (primeras fichas de Valente).** Hallazgos que corrigen o matizan el libro: (1) la frase «sembrar el petróleo» tiene versiones: el editorial de Uslar (*Ahora*, 14-jul-1936) y un estudio que la atribuye antes a Alberto Adriani; (2) existió una ley del trabajo de 1928 antes de la de 1936; (3) no se halló que la ley de 1936 fuera derogada ese año: lo que hubo fue la huelga petrolera desde el 14-dic-1936 y la represión sindical de enero de 1937; (4) la nacionalización del hierro aparece el 1 y el 4 de enero de 1975 según la fuente: verificar el decreto; (5) el nombre de la confederación sindical de 1936 aparece como CVT o CTV. Detalle en `valente-1979/fichas/`.
+- Lección: la prensa regional y de opinión sirve para pistas, no para fechas; toda fecha final se confirma en la Gaceta o el texto original.
+
 ## Técnica de publicación
 - Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
 - Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.

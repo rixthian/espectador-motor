@@ -5,15 +5,15 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 
 | N.º | Título de trabajo | Estado | Ficha de desbloqueo | Enlace | Notas |
 |---|---|---|---|---|---|
-| V-01 | «Sembrar el petróleo» | pendiente | sin hacer | | |
+| V-01 | «Sembrar el petróleo» | fuentes (en curso) | fichas/V-01_sembrar_el_petroleo.md | | |
 | V-02 | El reparto mitad y mitad | pendiente | sin hacer | | |
 | V-03 | Bagdad, 1960 | pendiente | sin hacer | | |
-| V-04 | 1 de enero de 1976 | pendiente | sin hacer | | |
+| V-04 | 1 de enero de 1976 | fuentes (en curso) | fichas/V-04_1_enero_1976.md | | |
 | V-05 | Gómez y el petróleo | pendiente | sin hacer | | |
-| V-06 | 1936: aparecen los trabajadores | pendiente | sin hacer | | verificar contradicción sobre la ley |
+| V-06 | 1936: aparecen los trabajadores | fuentes (en curso) | fichas/V-06_1936_aparecen_los_trabajadores.md | | verificar contradicción sobre la ley |
 | V-07 | El trienio y la caída de Gallegos | pendiente | sin hacer | | |
 | V-08 | 23 de enero de 1958 | pendiente | sin hacer | | |
 | V-09 | Los años de la guerrilla | pendiente | sin hacer | | historia delicada |
 | V-10 | La CTV | pendiente | sin hacer | | |
 | V-11 | Los petroleros y sus huelgas | pendiente | sin hacer | | verificar fechas |
-| V-12 | Hierro y acero en el Orinoco | pendiente | sin hacer | | enlaza con Serie 2 |
+| V-12 | Hierro y acero en el Orinoco | fuentes (en curso) | fichas/V-12_hierro_y_acero_en_el_orinoco.md | | enlaza con Serie 2 |
