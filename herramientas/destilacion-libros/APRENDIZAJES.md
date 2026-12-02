@@ -32,3 +32,4 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
 - Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.
 - No volver a correr `linea_roja.py` en las carátulas.
+- **2-dic-2026. V-06 verificada.** La Ley del Trabajo de 1936 no fue retirada: rigió hasta 1991 con reformas en 1945, 1947, 1966, 1974, 1975 y 1983 (Gaceta 5.152 Ext.). Valente erró. Título «La ley que nadie retiró» queda firme. Pendiente: fecha exacta de inicio (11 o 14 dic) y fin de la huelga en fuente primaria.

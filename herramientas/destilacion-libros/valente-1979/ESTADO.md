@@ -10,7 +10,7 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 | V-03 | Bagdad, 1960 | pendiente | sin hacer | | |
 | V-04 | 1 de enero de 1976 | fuentes (en curso) | fichas/V-04_1_enero_1976.md | | |
 | V-05 | Gómez y el petróleo | pendiente | sin hacer | | |
-| V-06 | 1936: aparecen los trabajadores | fuentes (en curso) | fichas/V-06_1936_aparecen_los_trabajadores.md | | verificar contradicción sobre la ley |
+| V-06 | 1936: aparecen los trabajadores | título verificado | fichas/V-06_1936_aparecen_los_trabajadores.md | | verificar contradicción sobre la ley |
 | V-07 | El trienio y la caída de Gallegos | pendiente | sin hacer | | |
 | V-08 | 23 de enero de 1958 | pendiente | sin hacer | | |
 | V-09 | Los años de la guerrilla | pendiente | sin hacer | | historia delicada |

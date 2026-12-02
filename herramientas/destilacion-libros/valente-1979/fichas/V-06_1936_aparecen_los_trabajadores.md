@@ -12,3 +12,19 @@ Fecha: 2-dic-2026. Estado: fuentes (en curso).
 Gancho: la ley que nació sin constitución que la respaldara y la primera huelga que la puso a prueba.
 
 Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law Nobody Withdrew. Condición: confirmar en Gaceta que no fue derogada en 1936.
+
+## Verificación del título (2-dic-2026) — RESULTADO
+**Título «La ley que nadie retiró»: CONFIRMADO en lo esencial.**
+- La Ley del Trabajo del 16-jul-1936 **no fue retirada ni derogada en 1936**. Siguió vigente hasta ser derogada por la Ley Orgánica del Trabajo (1990-91), con reformas parciales del 4-may-1945, 3-nov-1947, 11-jul-1966, 4-jun-1974, 25-abr-1975, 5-may-1975 y 12-jul-1983. Fuente: texto de la Ley Orgánica del Trabajo en Gaceta Oficial n.º 5.152 Ext. (artículo derogatorio), que lista esas fechas; y la exposición de motivos de la LOTTT (2012), que dice que se mantuvo vigente casi 55 años.
+- Su primer Reglamento es del 30-nov-1938 y duró hasta 1973 (TSJ, estudio sobre jurisdicción del trabajo).
+- Antecedente: ley del 23-jul-1928, abrogada por la de 1936 (LOTTT 2012; estudio de la ULA).
+- Autoría: Oficina Nacional del Trabajo (creada feb-1936) con asesoría de la OIT; David Blelloch, asesor técnico de la OIT, ayudó en la redacción (revista de derecho laboral RVLJ).
+
+## Errores del libro que no heredamos (V-06)
+1. **Errónea:** que la ley fue «retirada» a fines de 1936. Lo que ocurrió fue represión sindical, no derogación.
+2. **Matiz:** presenta la ley de 1936 casi como el comienzo; existía la de 1928 (sin oficina que la hiciera cumplir).
+3. **Por resolver:** reforma de 1947: 3-nov (Gaceta 5.152) vs 13-nov (artículo ULA). Gana la Gaceta salvo que el texto original diga otra cosa.
+4. **Por resolver:** inicio de la huelga petrolera: 14-dic-1936 (varias fuentes) vs 11-dic (Wikipedia); fin por decreto de López Contreras, 22-ene-1937 (Wikipedia). Falta la fuente primaria (prensa de la época / decreto).
+5. **Matiz sobre la CTV:** el congreso fundacional de la primera confederación (CVT) fue del 26-dic-1936 al 7-ene-1937 en plena huelga (artículo en dialnet); no es el de 1944-45 que el libro parece señalar.
+
+## Estado: título verificado; texto original de la ley en Gaceta de 1936: aún no consultado.
