@@ -45,3 +45,5 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - 50-50: principio en ley 1943; decreto 31-dic-1945 (corrige 43/57 de 1944); reforma ISLR sancionada 12-nov-1948 (art. 31 «impuesto adicional»); golpe 24-nov-1948 (12 días después).
 - Discrepancia abierta: acto del 1-ene-1976 «en Cabimas» (discurso) vs Zumaque 1 en Mene Grande (Polar).
 - Preferencia: «hook» significa que YO escribo las partes más importantes con narrativa que entretenga, no solo añadir un gancho.
+
+- 2026-12-02: Publicado «Sembrar el petróleo» (eedh.us/2026/12/sembrar-el-petroleo-cuarenta-anos-de.html). En el editor HTML de Blogger, insertText admite 20.000 caracteres por llamada: pegar en trozos de 12.000 (52 KB = 5 trozos) funcionó. Etiquetas: textarea «Separate labels by commas». Imágenes (4) responden 200 en jsDelivr. El navegador integrado tardó más de 50 s en cargar eedh.us; la verificación de texto se hizo por WebFetch.
