@@ -76,3 +76,15 @@ Lectura hecha por resumen automático de la herramienta (falta confirmar artícu
 **Ley de 1936 — texto aún sin conseguir.** Justia no la indexa (tiene otras leyes de 1936, como las Gacetas del 11-jul y el 7-nov). Existe la edición oficial de 1939 (Ministerio del Trabajo y de Comunicaciones, Tip. Cosmos; Open Library: «Not in Library»). Puertas: Gaceta del 16-jul-1936 en una hemeroteca; serie legislativa OIT; Anuario OIT 1938-39.
 
 **Quién la redactó (fuente académica, no primaria).** Oficina Nacional del Trabajo, con Rafael Caldera de subdirector y asesoría de la OIT (revista Gaceta Laboral, LUZ). Dato que Caldera mismo dio sobre 1928: valor «meramente formal».
+
+## Ley de 1936: primer documento de la época (2-dic-2026, cuarta pasada)
+
+**Anuario de la OIT 1936-37** (OIT, Ginebra, 1937; libre en webapps.ilo.org/public/libdoc/ilo/P/09614/09614(1936-1937).pdf). Leído por resúmenes de herramienta de los 500.000 caracteres; páginas aproximadas (pueden fallar en uno). Confirma de una fuente de la época:
+- La nueva Ley del Trabajo se promulgó el 16-jul-1936 (p. 104).
+- Jornada: obreros manuales 8 horas diarias y 48 semanales; comercio y oficinas 44 semanales (pp. 104 y 123). Trabajo nocturno solo para varones adultos, de 9 p.m. a 6 a.m. Vacaciones anuales pagadas: una semana a manuales, quince días a no manuales (p. 141). Protección de mujeres y niños, y disposiciones de higiene (pp. 146, 162).
+- Rafael Caldera, de la Oficina Nacional del Trabajo en Caracas, figura como corresponsal nacional de la OIT (pp. 2-3).
+- **CONTRASTE 1928 vs 1936 (jornada).** 1928: máximo 9 horas, 8 solo en minería subterránea (BLS 549). 1936: 8 horas y 48 semanales. Esto responde a «qué era nuevo». Con fuentes de época, no con el libro.
+- NO dice nada de sindicatos, huelga ni contratos colectivos de 1936. Eso sigue sin confirmar.
+
+**Registro NATLEX de la OIT (Ley Orgánica de 1990).** Según el extracto de búsqueda: la ley de 1990 deroga la ley de 1936 y sus reformas; remite a la Serie Legislativa 1936-Ven. Confirma «nadie la retiró» hasta 1990. No pude abrir la ficha completa (error del sitio).
+**Puerta nueva:** Serie Legislativa OIT 1936-Ven. (el texto completo está ahí). Buscar en la biblioteca digital de la OIT (webapps.ilo.org/public/libdoc/ilo/...). Pendiente.

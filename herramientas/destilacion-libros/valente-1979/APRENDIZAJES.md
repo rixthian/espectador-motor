@@ -7,3 +7,5 @@
 - El texto de la ley de 1936 no está libre en línea. Puertas: Gaceta del 16-jul-1936, edición oficial de 1939, Serie OIT, Anuario OIT 1938-39.
 - Ley del Trabajo de 1928: el texto de época es libre (BLS Boletín 549, 1931, traducción al inglés, FRASER). No hace falta fiarse de resúmenes del libro. Pendiente: confirmar artículos con el PDF. Ojo: la herramienta de lectura da resúmenes, no el texto; para citar un artículo hay que abrir la página del PDF.
 - Ley de 1936: texto sin copia libre (Justia no la indexa). Seguir con Gaceta/hemeroteca u OIT.
+- Anuario de la OIT 1936-37 (libre en webapps.ilo.org): fuente de época para la ley de 1936 (jornada 8 h / 48 semanales vs 9 h en 1928). WebFetch lee en bloques de 100.000 caracteres: para un PDF grande hay que pedir los 5 bloques con offset y avisar que lo que no aparece no está confirmado. No dice nada sobre sindicatos ni huelgas.
+- La ley de 1990 deroga la de 1936 (NATLEX/OIT). Respalda el título «La ley que nadie retiró».
