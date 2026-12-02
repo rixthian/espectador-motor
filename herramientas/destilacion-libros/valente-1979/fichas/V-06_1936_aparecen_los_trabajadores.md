@@ -44,3 +44,22 @@ Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law No
 - **Puertas libres:** Taborda, *Petróleo y clase obrera* (CLACSO, texto completo, testimonio sindical); tesis UCV de Medina sobre 1936-37 (capítulo sobre la ley y la huelga de junio). Página de Polar sobre el 22-ene-1937: el sitio no se pudo abrir.
 - Lo que falta de verdad: Gaceta Oficial de julio de 1936 y de enero de 1937 (Biblioteca Nacional, hemeroteca) o prensa de la época.
 
+
+## Fuentes mejores (2-dic-2026, segunda pasada) — corrige la búsqueda anterior
+
+**Nivel de las fuentes.** Solo orientan, no sostienen nada: Aporrea, La Patilla, La Izquierda Diario, clubensayos, la tesis de la UCV (Medina) y el PDF de Vidovic. Lo que sí sostiene: documentos de la época y revistas académicas.
+
+**Huelga petrolera: fechas (documentos de la época).**
+- AIME (ingenieros de minas y petróleo), balance de 1937: la huelga empezó el 14-dic-1936 y duró hasta el 25-ene-1937; se perdieron unos 10.000.000 de barriles (5.750.000 en 1936, el resto en 1937). onemine.org, B. N. Zavoico y otros (1938).
+- AIME, balance de 1936: dos paros en la zona del Lago, en junio (cinco días) y en diciembre; la huelga duró 42 días. Cuadra: del 14-dic al 25-ene hay 42 días. Eso favorece el 25-ene sobre el 22-ene. Sigue siendo una sola familia de fuentes (ingenieros de las compañías): marcar como «matiz», no como cierre.
+- Abierto: inicio 11 vs 14-dic; fin 22 vs 25-ene. Para cerrar: El Universal del 21-ene-1937 (lo cita el artículo de JLAS) y prensa extranjera digitalizada.
+
+**Texto de la ley de 1936.** Sin copia libre todavía. Puertas: Gaceta Oficial del 16-jul-1936 (Justia tiene Gacetas de 1936 sin indexar); edición oficial de 1939 (Ministerio del Trabajo y de Comunicaciones); Serie Legislativa de la OIT (no encontrada en línea); Anuario de la OIT 1938-39 (webapps.ilo.org, P/09614), que puede resumir la ley.
+
+**Ley de 1928 (el antecedente).** Boletín 549 de la Oficina de Estadísticas Laborales de EE. UU., «Labor Legislation of Venezuela», en FRASER (St. Louis Fed). Por su numeración parece de 1931: cubriría la ley de 1928, no la de 1936. Sin verificar: abrir y confirmar fecha y texto.
+
+**Diplomacia de EE. UU. (FRUS 1936 y 1937, vol. V).** Los capítulos de Venezuela tratan solo del acuerdo comercial. No sirven para la huelga. Descartado como fuente de V-06.
+
+**Revista académica.** Journal of Latin American Studies, «Oil politics in Venezuela during the López Contreras administration, 1936-1941» (Cambridge): cita El Universal del 21-ene-1937. Puerta para leer la versión del gobierno.
+
+**Siguen abiertos:** muertos de Mene Grande (14 vs 24-jun-1936); disolución de la CVT (enero vs principios de febrero 1937); «Ley Lara» = Ley de Orden Público (una sola fuente de opinión; sin confirmar); 3 vs 13-nov-1947.

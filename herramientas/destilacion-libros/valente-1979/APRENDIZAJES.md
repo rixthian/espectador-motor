@@ -1,0 +1,7 @@
+
+## 2-dic-2026 — Calidad de fuentes en V-06 (corrección de Rodolfo)
+- Aporrea, La Patilla, La Izquierda Diario, clubensayos, tesis de grado y el PDF de Vidovic solo orientan. Nunca sostienen un dato.
+- Para huelgas y leyes laborales de 1936-37 lo que sostiene es: la Gaceta Oficial, la Serie Legislativa de la OIT, los informes de ingenieros (AIME en onemine.org), la prensa de la época y revistas académicas (JLAS).
+- FRUS 1936/1937 vol. V sobre Venezuela es solo comercio. No buscar ahí la huelga.
+- Dato de método: comprobar la aritmética de fechas entre fuentes (14-dic a 25-ene = 42 días, igual que dice AIME 1936).
+- El texto de la ley de 1936 no está libre en línea. Puertas: Gaceta del 16-jul-1936, edición oficial de 1939, Serie OIT, Anuario OIT 1938-39.
