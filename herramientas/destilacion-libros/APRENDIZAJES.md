@@ -64,3 +64,6 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - Errores del libro que no heredamos: Valente da «1936» y «23 años» (fue 17-dic-1935 y 27 años); no explica el mecanismo de centralización; «Gómez no cobró impuestos» es media verdad.
 - No consultados (lectura pendiente): Baptista, Lieuwen original, McBeth, Gaceta Oficial, Tinker Salas.
 - Gráficas propias en SVG (un archivo por idioma) servidas por jsDelivr con el hash fijado: funcionan como <img> y son nítidas en móvil.
+- Publicación de V-05 (2-dic-2026): editor nuevo de Blogger abre ya en vista HTML; el texto (159.393 caracteres) entró en 14 trozos de 12.000 con insertText y se comprobó con hash idéntico al original. Etiquetas: Chronicles primero, luego Crónicas, Historia de Venezuela, Petróleo, Gómez.
+- Comprobación en vivo: las imágenes son lazy y las del otro idioma están ocultas, así que «no cargadas» al inicio no es error; forzar la carga y mirar solo las visibles (7 en ES, 7 en EN, 0 rotas). La página /search/label/Chronicles tarda unos 10 s en pintar las tarjetas.
+- Pendiente: la entrada V-01 tiene una etiqueta suelta «Chro» además de «Chronicles» (se ve en el listado de Blogger); limpiarla cuando Rodolfo lo pida.

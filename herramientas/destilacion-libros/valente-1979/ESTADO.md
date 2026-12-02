@@ -9,7 +9,7 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 | V-02 | El reparto mitad y mitad | fuentes (en curso) | fichas/V-02_mitad_y_mitad.md | | |
 | V-03 | Bagdad, 1960 | fuentes (en curso) | fichas/V-03_bagdad_1960.md | | |
 | V-04 | 1 de enero de 1976 | hechos verificados | fichas/V-04_1_enero_1976.md | | |
-| V-05 | Gómez y el petróleo | borrador listo (2-dic-2026) | ficha de fuentes hecha; ES 11.100 / EN 10.700 palabras; esperando aprobación de Rodolfo | no publicar antes | «Hagan ustedes las leyes» (título especial supuesto) |
+| V-05 | Gómez y el petróleo | publicada (2-dic-2026) | https://www.eedh.us/2026/12/hagan-ustedes-las-leyes-gomez-y-la.html · ES 11.134 / EN 10.743 palabras · 15 imágenes · sale primera en «Crónicas» | hecho | «Hagan ustedes las leyes» (título especial supuesto) |
 | V-06 | 1936: aparecen los trabajadores | título verificado | fichas/V-06_1936_aparecen_los_trabajadores.md | | verificar contradicción sobre la ley |
 | V-07 | El trienio y la caída de Gallegos | pendiente | sin hacer | | |
 | V-08 | 23 de enero de 1958 | pendiente | sin hacer | | |
