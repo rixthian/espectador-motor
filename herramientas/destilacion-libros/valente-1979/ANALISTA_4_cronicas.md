@@ -19,8 +19,10 @@ Regla: lo comprobado va como hecho; lo que es inferencia va marcado HIPÓTESIS.
 4. **Error heredado entre fuentes.** El mismo error (hierro/acero) aparece en la Biblioteca del Congreso. No prueba copia; sí que el error circulaba en la literatura anglosajona sobre Venezuela.
 
 ## 4. Silencios medibles (hecho: búsqueda en el texto de trabajo)
-El libro no menciona: Adriani, Mene Grande, el año 1925, la huelga petrolera de 1936-37 (el año 1937 aparece 0 veces), Pérez Alfonzo, Zumaque, ni la Guayana Esequiba/Guyana (hallazgo anterior). «Huelga/strike» sí aparece en otros contextos (30 veces), pero no ligada a 1936.
+El libro no menciona: Adriani, Mene Grande, el año 1925, la huelga petrolera de 1936-37 (el año 1937 aparece 0 veces), Zumaque, ni la Guayana Esequiba/Guyana (hallazgo anterior). «Huelga/strike» sí aparece en otros contextos (30 veces), pero no ligada a 1936.
 **Lectura:** la historia del movimiento obrero petrolero antes de 1958 es lo menos tocado del libro. Es justo el hueco que cubren las cuatro crónicas.
+
+**CORRECCIÓN (2-dic-2026):** una versión anterior de esta lista incluía a Pérez Alfonzo. Era un error mío: el OCR del libro lo escribe «Pérez Alfonso» y sí aparece (cofundador de la OPEP, y crítico de PETROVEN). Moraleja: buscar siempre variantes de ortografía antes de afirmar un silencio.
 
 ## 5. Qué hacemos con esto (decisión de método, no de contenido)
 - Cada crónica cita a Valente solo como «según Valente (1979)» donde sirva y marca el error cuando ayuda a la historia (ejemplo: «ni la propia autora se pone de acuerdo»).
