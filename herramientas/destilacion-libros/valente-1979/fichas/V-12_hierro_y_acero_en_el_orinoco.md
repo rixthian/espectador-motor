@@ -11,3 +11,5 @@ Fecha: 2-dic-2026. Estado: fuentes (en curso). Enlaza con la Serie 2.
 | Planificación de la siderúrgica en 1953-58 | No | Estudio de Guzmán (dialnet) | dialnet 3579131 | por consultar |
 
 Gancho: del raudal que los misioneros no podían pasar al acero que sale del mismo río.
+
+Título especial elegido (2-dic-2026): «El río que ahora hace acero» / The River That Now Makes Steel. (Lectura de Rodolfo: B.)

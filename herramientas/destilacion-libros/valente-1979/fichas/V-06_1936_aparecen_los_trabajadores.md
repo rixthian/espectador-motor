@@ -10,3 +10,5 @@ Fecha: 2-dic-2026. Estado: fuentes (en curso).
 | Primera confederación sindical nacional fundada el 26-dic-1936 en plena huelga y disuelta en enero de 1937 por decreto | No (el libro sitúa la CTV en el trienio) | Fuentes de opinión dan el nombre como CVT o CTV | lapatilla, aporrea (opinión) | **por verificar; nombre discrepa** |
 
 Gancho: la ley que nació sin constitución que la respaldara y la primera huelga que la puso a prueba.
+
+Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law Nobody Withdrew. Condición: confirmar en Gaceta que no fue derogada en 1936.

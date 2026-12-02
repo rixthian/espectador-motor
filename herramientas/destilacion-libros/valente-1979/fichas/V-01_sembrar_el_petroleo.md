@@ -9,3 +9,5 @@ Fecha: 2-dic-2026. Estado: fuentes (en curso). Libro guía: Valente solo dice qu
 | Críticas modernas: el planteamiento fue influyente pero mal interpretado o dañino | No | Caracas Chronicles (2016) y otros | Prensa y ensayos | voces críticas (sección propia) |
 
 Notas: Uslar murió en 2001, su texto tiene derechos: se cita brevemente y se atribuye. Gancho: ¿quién sembró primero, y qué sembró de verdad el país?
+
+Título especial elegido (2-dic-2026): «La frase tiene dos padres» / The Phrase Has Two Fathers. Condición: confirmar con texto de Adriani.
