@@ -63,3 +63,16 @@ Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law No
 **Revista académica.** Journal of Latin American Studies, «Oil politics in Venezuela during the López Contreras administration, 1936-1941» (Cambridge): cita El Universal del 21-ene-1937. Puerta para leer la versión del gobierno.
 
 **Siguen abiertos:** muertos de Mene Grande (14 vs 24-jun-1936); disolución de la CVT (enero vs principios de febrero 1937); «Ley Lara» = Ley de Orden Público (una sola fuente de opinión; sin confirmar); 3 vs 13-nov-1947.
+
+## Texto de la ley (2-dic-2026, tercera pasada)
+
+**Ley de 1928 — SÍ hay texto de época, libre.** Boletín 549 de la Oficina de Estadísticas Laborales de EE. UU. (oct-1931, Ethel Y. Larson): traducción al inglés de la Ley del Trabajo del 23-jul-1928 (arts. 1-45), su Decreto Reglamentario del 13-ago-1928, la Ley del Banco Obrero del 30-jun-1928 y su reglamento del 22-mar-1930. PDF: https://fraser.stlouisfed.org/docs/publications/bls/bls_0549_1931.pdf
+Lectura hecha por resumen automático de la herramienta (falta confirmar artículo por artículo con el PDF):
+- No fija jornada general de 8 horas: máximo 9 (art. 9). Las 8 horas solo en minería subterránea (art. 10).
+- Huelga: parar el trabajo da solo derecho a daños; los huelguistas no pueden impedir que la empresa contrate a otros (art. 38); la violencia contra la libertad de trabajo va al Código Penal (art. 39); el patrono puede cerrar (art. 40); el gobernador puede arbitrar si ambas partes quieren (art. 41).
+- Asociaciones (art. 42): no pueden afiliarse a organismos extranjeros sin permiso del Ejecutivo; se disuelven si hacen propaganda comunista o van contra el orden público.
+- Uso para V-06: contraste directo con 1936. Usarlo para mostrar qué era NUEVO en 1936 y qué no (por ejemplo la jornada de 8 horas). Importante: comparar con el texto de 1936 antes de afirmar nada; solo con el texto de 1928 no se puede decir qué cambió.
+
+**Ley de 1936 — texto aún sin conseguir.** Justia no la indexa (tiene otras leyes de 1936, como las Gacetas del 11-jul y el 7-nov). Existe la edición oficial de 1939 (Ministerio del Trabajo y de Comunicaciones, Tip. Cosmos; Open Library: «Not in Library»). Puertas: Gaceta del 16-jul-1936 en una hemeroteca; serie legislativa OIT; Anuario OIT 1938-39.
+
+**Quién la redactó (fuente académica, no primaria).** Oficina Nacional del Trabajo, con Rafael Caldera de subdirector y asesoría de la OIT (revista Gaceta Laboral, LUZ). Dato que Caldera mismo dio sobre 1928: valor «meramente formal».

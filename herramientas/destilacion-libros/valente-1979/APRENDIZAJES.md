@@ -5,3 +5,5 @@
 - FRUS 1936/1937 vol. V sobre Venezuela es solo comercio. No buscar ahí la huelga.
 - Dato de método: comprobar la aritmética de fechas entre fuentes (14-dic a 25-ene = 42 días, igual que dice AIME 1936).
 - El texto de la ley de 1936 no está libre en línea. Puertas: Gaceta del 16-jul-1936, edición oficial de 1939, Serie OIT, Anuario OIT 1938-39.
+- Ley del Trabajo de 1928: el texto de época es libre (BLS Boletín 549, 1931, traducción al inglés, FRASER). No hace falta fiarse de resúmenes del libro. Pendiente: confirmar artículos con el PDF. Ojo: la herramienta de lectura da resúmenes, no el texto; para citar un artículo hay que abrir la página del PDF.
+- Ley de 1936: texto sin copia libre (Justia no la indexa). Seguir con Gaceta/hemeroteca u OIT.
