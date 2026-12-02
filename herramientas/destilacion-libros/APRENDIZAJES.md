@@ -68,3 +68,8 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 - Comprobación en vivo: las imágenes son lazy y las del otro idioma están ocultas, así que «no cargadas» al inicio no es error; forzar la carga y mirar solo las visibles (7 en ES, 7 en EN, 0 rotas). La página /search/label/Chronicles tarda unos 10 s en pintar las tarjetas.
 - Hecho (2-dic-2026): quitada la etiqueta suelta «Chro» de V-01. En el editor, el setter nativo mueve el valor pero Blogger no lo registra: hay que teclear algo real en el cuadro (una coma y Retroceso) para que se active «Update». Después de re-guardar una entrada, abrir la página pública y comprobarla (no solo el listado de Blogger).
 - Las comprobaciones en vivo dependen del idioma activo: tras pulsar EN la página recuerda el idioma, así que los botones salen como «Listen» y no «Escuchar». Buscar por el atributo aria-label estable, no por el texto.
+
+## 2026-12-02 (referencia de refuerzo)
+- Rodolfo aportó «Petróleo y clase obrera en el Zulia» (Vidovic López, 2026): se usa como fortalecedor, nunca como fuente. Cada dato se sube a la fuente F-n que el libro cita. Cautela: obra regional reciente de una sola edición y círculo editorial cerrado con las reediciones de López Contreras.
+- Un PDF con 38.000 palabras se lee mejor con pdftotext a un archivo y búsquedas por palabra clave (ley, 1936, huelga, fuentes) que página a página.
+

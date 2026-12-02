@@ -28,3 +28,9 @@ Título especial elegido (2-dic-2026): «La ley que nadie retiró» / The Law No
 5. **Matiz sobre la CTV:** el congreso fundacional de la primera confederación (CVT) fue del 26-dic-1936 al 7-ene-1937 en plena huelga (artículo en dialnet); no es el de 1944-45 que el libro parece señalar.
 
 ## Estado: título verificado; texto original de la ley en Gaceta de 1936: aún no consultado.
+
+## Refuerzo (2-dic-2026): ver fichas/REF_vidovic_petroleo_y_clase_obrera_zulia.md
+- Añade cadena junio (Ley Lara, cine San Felipe) → agosto (San Lorenzo) → diciembre (paro) → enero 1937 (decreto).
+- Nuevas discrepancias: decreto 20 o 22 de enero; muertes de Mene Grande 24-jun (libro) o 14-jun (artículo de opinión).
+- Aún sin primaria: texto de la Ley del Trabajo (Gaceta 1936), decreto de enero de 1937. Puertas: López Contreras, *Gobierno y administración 1936–1941* (Zenodo 15225624).
+
