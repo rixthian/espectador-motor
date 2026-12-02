@@ -16,6 +16,8 @@ Formato: fecha, qué aprendimos, qué hacemos desde ahora.
 
 - **2-dic-2026 (Valente).** Las notas del libro (≈190) son sobre todo prensa, manuales del gobierno de EE. UU. y estudios de segunda mano. Los hechos de 1908 a 1958 casi no tienen nota: para ellos la fuente se busca fuera. Catálogo en `valente-1979/FUENTES_DEL_LIBRO.md`.
 
+- **2-dic-2026 (Valente).** Derechos: libro de 1979 con aviso de la Universidad de Pensilvania; protegido hasta 2074. Se puede citar al autor y el libro y usar los hechos; no se copia el texto. Lo que viene de entrevistas o archivos privados de la autora se atribuye a ella y se marca como no verificable.
+
 ## Técnica de publicación
 - Subir y empujar al repositorio **todos** los archivos (carátula incluida) antes de calcular el código de versión (hash) que va en el HTML. Si no, las imágenes no cargan.
 - Al verificar la página en vivo, filtrar las imágenes por `jsdelivr` y esperar a que carguen; un selector demasiado estrecho da «0 imágenes» aunque estén bien.

@@ -39,5 +39,11 @@ Estas hay que resolverlas en el documento original antes de usarlas:
 Los libros son como personas que nos hablan y nos dan guías. Todo libro dice en qué fuentes se basó. Tomamos del libro la guía, pero **nuestras fuentes de verdad son siempre las fuentes del libro**, no el libro. Así no tocamos el libro: lo que escribimos sale de los documentos que él señala, y el libro queda como quien nos indicó el camino.
 Aplicación: leer las notas y la bibliografía, seguir cada cita hasta el documento, y si esa cita es otro libro, repetir el paso con sus notas hasta llegar al original.
 
+## 6b. Estado de derechos de autor (2-dic-2026)
+- El libro lleva aviso «© 1979 Trustees of the University of Pennsylvania». Publicado en 1979 con aviso, está protegido; no es dominio público (en EE. UU. el plazo para obras de empresa o institución es de 95 años desde la publicación, hasta 2074). La copia de Internet Archive está marcada como de acceso restringido.
+- Lo que sí se puede: citar al autor y al libro como fuente, usar los hechos y las ideas (los hechos no tienen derechos de autor) y escribir con palabras propias.
+- Lo que no: copiar o parafrasear de cerca su texto.
+- Lo no recuperable (entrevistas, archivos privados de la autora): no se usa como prueba. Si hiciera falta mencionarlo, se atribuye a ella («según Valente, 1979») y se dice que no se pudo verificar.
+
 ## 7. Qué sigue (cuando Rodolfo lo diga)
 Con esta autopsia, cada crónica empieza por su ficha de desbloqueo, partiendo de la Puerta A para los hechos antiguos y de la Puerta B para 1958-1978.
