@@ -1,5 +1,5 @@
 # Esquema V-08: del 23 de enero de 1958 al Pacto de Punto Fijo
-Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 2). Esquema por aprobar («adelante»). Nada escrito todavía. Antes de escribir: abrir las puertas pendientes de la ficha.
+Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 2). Esquema aprobado por Rodolfo el 3-dic-2026 («1»). Nada escrito todavía. Antes de escribir: abrir las puertas pendientes de la ficha.
 
 **Título elegido:** «Tres intentos y una firma: 1958, el año en que se escribió que un golpe era delito contra la Patria». Los «tres intentos» (3-dic-2026, con fuente): alzamiento del 1-2 de enero (FRUS VE-1, contra Pérez Jiménez); crisis de Castro León del 19-24 de julio (Boletín ANH 2006 y NIE: versiones distintas sobre si fue plan de golpe); alzamiento del 7 de septiembre (NIE 89-58, abortado). La palabra «intentos» se justifica en el texto y se avisa de la versión del testigo.
 
