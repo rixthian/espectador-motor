@@ -103,3 +103,9 @@
 - Corregidos en vivo (ES+EN, verificados por feed): Nogales Bey murió 10-jul-1937; Caulín franciscano (Crónica 1); «Tratado de El Pardo» (Crónicas 8 y 20); Manuel Taborda (no Rafael) en «La ley que nadie retiró»; quitado el nº de Gaceta 5.152 como Ley del Trabajo 1936 en «Sembrar el petróleo» (5.152 Ext. es la reforma de 1997; en «La ley que nadie retiró» se usa bien, como artículo derogatorio de la LOT).
 - Pendiente: nº real de la Gaceta de la Ley del Trabajo de 1936; fecha de disolución de la CTV (artículo 64 «Entre dos golpes») sin fuente clara aún; resto de la tabla de errores urgentes de la auditoría.
 - Regla nueva antes de publicar: dos fuentes por fecha o nombre, página por dato, Wikipedia no cuenta como autoridad, ninguna imagen repetida.
+
+## Limpieza técnica 3-dic-2026 (auditoría, verificada por feed)
+- Enlaces rotos: 10 enlaces a elespectadordehistorias.blogspot.com (serie colonial: «Crónicas de la Venezuela colonial» y Crónica I) pasaron a https://www.eedh.us/...; las dos rutas responden 200.
+- Etiquetas: las 6 entradas sin etiqueta (Crónicas 16-20 del Orinoco y «Hagan ustedes las leyes») ya tienen las de su serie; 0 de 66 sin etiqueta.
+- Método Blogger para etiquetar: abrir editor, «Post settings», escribir en el campo con teclas reales (fill no guarda) y Enter, luego Update. Si el editor por URL rebota a la lista, abrir clicando el enlace de la entrada.
+- Pendiente técnico: enlaces internos «anterior · índice · siguiente» en las series; etiquetas duplicadas ES/EN; portadas repetidas.
