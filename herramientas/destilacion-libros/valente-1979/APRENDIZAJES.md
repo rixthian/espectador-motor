@@ -52,3 +52,12 @@
 ## V-07: publicación (3-dic-2026)
 - Etiquetas: escribirlas en el cuadro «Separate labels by commas» antes de publicar NO las guardó (la entrada salió sin etiquetas). Se arregló reabriendo la entrada, escribiéndolas con `pressSequentially`, Enter y botón «Update»; el feed confirmó las cuatro. Regla: tras publicar, comprobar las etiquetas en el feed (`/feeds/posts/default?alt=json`).
 - Con `browser_repl`, los primeros resultados de `tabs.getActive/create` imprimen una página enorme: guardar la variable `tab` y reutilizarla.
+
+## Indexación y alojamiento (3-dic-2026)
+- Paso final de toda publicación: pedir la indexación en Search Console, siempre en la propiedad de dominio `sc-domain:eedh.us` (no en las de prefijo). Inspeccionar la URL, ver la prueba en vivo y pulsar «Solicitar indexación». La cuota es de unas 10 al día: se reparte entre lo nuevo y lo pendiente, empezando por lo nuevo.
+- Google es quien decide: pedir indexación acelera, no garantiza. Al 3-dic, 28 páginas indexadas y 109 no, la mayoría por ritmo de Google («rastreada, sin indexar» / «descubierta») más entradas inofensivas (?m=1, redirecciones, 404).
+- «Redirect error» que Search Console mostraba en entradas nuevas era dato viejo, de cuando el dominio aún pasaba por el WordPress de GoDaddy. La prueba en vivo da «URL disponible, puede indexarse» y `curl` responde 200 sin redirecciones. Regla: ante un error de Google, mirar primero la prueba en vivo y `curl -IL`, no el último rastreo.
+- Lección del apex/caché: el navegador enseñó el WordPress antiguo en eedh.us por caché; el servidor ya redirigía a www. Comprobar siempre con `curl`, no con lo que se ve en un navegador.
+- WordPress administrado de GoDaddy (plan de eedh.us) eliminado el 3-dic-2026 a petición de Rodolfo, sin copia. Dominios, correo y DNS de Cloudflare quedan intactos. GoDaddy exige confirmar por correo («Sí, deseo eliminar»): esa parte la hace él.
+- En GoDaddy no hay interruptor de autorenovación por producto: solo «Cancelar plan» o «Cancelar dominio». Para que no se cobre nada solo, quitar la tarjeta en «Métodos de pago».
+- El panel integrado del navegador puede quedar en formato estrecho: el cuadro «Inspect any URL» de Search Console queda oculto tras el icono de la lupa; hay que pulsarla primero.
