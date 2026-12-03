@@ -118,3 +118,8 @@
 ## Serie colonial y etiquetas (3-dic-2026)
 - Navegación añadida a Crónica I y II de «Crónicas de la Venezuela colonial» (enlace «Ver el índice de la serie» → entrega índice). Total 34 entradas con nav, todas con bloque ES y EN. Las citas en bloque usan `<footer class="fm-cita-a">`: al insertar buscar solo `<footer class="sl-pie"`.
 - Etiquetas duplicadas ES/EN: NO se borran. El menú del sitio depende de /search/label/Chronicles, Philately y Numismatics; quitar las inglesas rompería las secciones. Cualquier unificación exige cambiar primero el menú.
+
+## Fechas de Abalos (Crónica I colonial) — fuentes en desacuerdo (3-dic-2026)
+- La auditoría pedía cambiar «22 de agosto de 1777» por «22 de septiembre». No se aplicó: el Diccionario de Historia de Venezuela (BiblioFEP, «Ábalos, José de») da llegada a La Guaira 22-ago-1777, Caracas el 24, toma de posesión 17-nov-1777, traspaso en Maiquetía 22-ago-1783, embarque a España 30-nov-1783. El estudio de Dialnet (texto con errores de lectura) da septiembre de llegada, 1-oct-1777 como inicio de gestión y 18-jul-1783 como cese. Scielo (Cuadernos de Historia 51): salió de Caracas hacia Maiquetía el 19-jul-1783; Saavedra llegó a La Guaira el 21-ago-1783.
+- El texto mezclaba dos fuentes (22 ago del Diccionario + 1 oct de Dialnet). Ahora cada fecha va atribuida a su fuente y se dice que no coinciden; pie de imagen de Crame sin mes. Pendiente: leer el artículo de Dialnet sin errores de lectura o ir a la fuente primaria (AGI/AGN) para decidir.
+- Regla: cuando dos fuentes serias discrepan, no se elige en silencio ni se obedece a una auditoría: se atribuye cada fecha y se marca la discrepancia.
