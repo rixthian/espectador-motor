@@ -17,3 +17,14 @@ Estados: pendiente, fuentes, borrador, aprobada, publicada, verificada en vivo.
 | V-10 | La CTV | pendiente | sin hacer | | |
 | V-11 | Los petroleros y sus huelgas | pendiente | sin hacer | | verificar fechas |
 | V-12 | Hierro y acero en el Orinoco | fecha resuelta | fichas/V-12_hierro_y_acero_en_el_orinoco.md | | enlaza con Serie 2 |
+
+## Pendiente de Google (anotado 3-dic-2026)
+Cuota de «Solicitar indexación» agotada el 3-dic. Pedir mañana, en la propiedad de dominio `sc-domain:eedh.us`, en este orden:
+1. sembrar-el-petroleo-cuarenta-anos-de (2-dic)
+2. hagan-ustedes-las-leyes-gomez-y-la (2-dic)
+3. la-ley-que-nadie-retiro-la-ley-del (2-dic)
+4. crónicas 1 a 20 de «El Orinoco de los misioneros», las que Google no conozca
+5. las demás entradas de nov. (Depons, Humboldt ya pedida, Pedro Luengo, etc.) y las páginas fijas
+Ya pedidas el 3-dic: Humboldt, El Dorado VI, V-07, y siete anteriores.
+Regla: antes de pedir, inspeccionar la URL; si ya está en Google, no gastar cuota.
+
