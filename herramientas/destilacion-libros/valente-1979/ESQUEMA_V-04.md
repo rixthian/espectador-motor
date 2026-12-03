@@ -1,5 +1,7 @@
 # Esquema V-04: el 1 de enero de 1976
-Serie «Petróleo y poder». Estado: PARA APROBAR (3-dic-2026). Nada escrito todavía. Ficha cerrada: fichas/V-04_1_enero_1976.md.
+Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 1); esquema PARA APROBAR. Nada escrito todavía.
+
+**Título elegido:** «El día que el dueño tomó el negocio» / *The Day the Owner Took Over the Business*. Ficha cerrada: fichas/V-04_1_enero_1976.md.
 
 ## El problema del título (hay que decidirlo antes de escribir)
 El título que elegiste, «El día que el subsuelo cambió de dueño», choca con un hecho firme: **el subsuelo nunca cambió de dueño**. La Nación siempre conservó el dominio de los hidrocarburos; las compañías tenían concesiones para explotarlos (revista SIC 1976, citando a Pérez Alfonzo; Alfonzo Bolívar 2025; Brewer-Carías). Lo que pasó de manos el 1-ene-1976 fue **el negocio**: plantas, equipos, personal y comercio exterior. Un lector que sepa esto lo notaría, y una crónica «Smithsonian» no puede arrancar con un error.
