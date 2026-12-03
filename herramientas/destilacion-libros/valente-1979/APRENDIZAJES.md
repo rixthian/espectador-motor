@@ -48,3 +48,7 @@
 - Pequeñas discrepancias aún no mostradas: electores inscritos 1.621.607 (López Maya) frente a 1.621.687 (Nohlen).
 - Importar `charts_p3` regenera las gráficas de V-06 (inofensivo).
 - Armado: `build_p4.py` (copia de build_p3) con numeración romana hasta XIV; se necesita `HASH` del commit con las imágenes ya subidas.
+
+## V-07: publicación (3-dic-2026)
+- Etiquetas: escribirlas en el cuadro «Separate labels by commas» antes de publicar NO las guardó (la entrada salió sin etiquetas). Se arregló reabriendo la entrada, escribiéndolas con `pressSequentially`, Enter y botón «Update»; el feed confirmó las cuatro. Regla: tras publicar, comprobar las etiquetas en el feed (`/feeds/posts/default?alt=json`).
+- Con `browser_repl`, los primeros resultados de `tabs.getActive/create` imprimen una página enorme: guardar la variable `tab` y reutilizarla.
