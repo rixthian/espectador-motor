@@ -1,5 +1,7 @@
 # Esquema V-08: del 23 de enero de 1958 al Pacto de Punto Fijo
-Serie «Petróleo y poder». Estado: PROPUESTA (3-dic-2026), a la espera de que Rodolfo elija título y apruebe. Nada escrito todavía.
+Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 2). Esquema por aprobar («adelante»). Nada escrito todavía. Antes de escribir: abrir las puertas pendientes de la ficha.
+
+**Título elegido:** «Tres intentos y una firma: 1958, el año en que se escribió que un golpe era delito contra la Patria». Los «tres intentos» (3-dic-2026, con fuente): alzamiento del 1-2 de enero (FRUS VE-1, contra Pérez Jiménez); crisis de Castro León del 19-24 de julio (Boletín ANH 2006 y NIE: versiones distintas sobre si fue plan de golpe); alzamiento del 7 de septiembre (NIE 89-58, abortado). La palabra «intentos» se justifica en el texto y se avisa de la versión del testigo.
 
 ## Títulos propuestos (neutrales; ninguno elige héroe ni villano)
 1. **«Del 23 de enero a Punto Fijo: nueve meses para cerrarle la puerta a los cuarteles (1958)»** ← mi recomendación. Son 9 meses y 8 días exactos entre la caída y la firma; el título es un dato y una imagen a la vez.
@@ -8,7 +10,7 @@ Serie «Petróleo y poder». Estado: PROPUESTA (3-dic-2026), a la espera de que 
 Inglés del 1: *From January 23 to Punto Fijo: Nine Months to Close the Barracks Door (1958)*.
 
 ## Gancho (con fuente)
-En octubre de 1958 tres partidos firmaron que la intervención de las Fuerzas Armadas contra autoridades electas sería «delito contra la Patria» (texto del Pacto). Lo firmaron después del plan del ministro de Defensa contra la Junta (23-jul) y del alzamiento del 7-sep (por confirmar con fuente primaria). Lo que el texto no dice es tan importante como lo que dice: no nombra al PCV ni a ningún excluido.
+En octubre de 1958 tres partidos firmaron que la intervención de las Fuerzas Armadas contra autoridades electas sería «delito contra la Patria» (texto del Pacto). Lo firmaron después de la crisis con el ministro de Defensa (23-jul) y del alzamiento abortado del 7-sep (NIE de EE. UU., 9-sep-1958). Lo que el texto no dice es tan importante como lo que dice: no nombra al PCV ni a ningún excluido.
 
 ## Partes
 1. La firma y lo que dice el texto (cláusulas, quiénes firman, qué no dice).
