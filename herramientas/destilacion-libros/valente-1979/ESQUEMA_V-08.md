@@ -28,3 +28,5 @@ En octubre de 1958 tres partidos firmaron que la intervención de las Fuerzas Ar
 
 ## Reglas que ya aprobaste
 ES y EN; estilo Caro con algo de Lepore y tu voz; caja estilo Wikipedia; audio; sin examen y sin «Aura»; carátula bilingüe en la plantilla única; más de 3 imágenes públicas; mapas con la Guayana Esequiba si aparece Venezuela; voz neutral y sin psicologizar.
+
+> Nota 3-dic-2026: el orden final escrito tiene 12 partes (firma, plebiscito, enero, quién lo hizo, la Junta, julio, 7 de septiembre, octubre, 7 de diciembre, petróleo, lecturas, cierre). Ver p5_a.py y p5_b.py.

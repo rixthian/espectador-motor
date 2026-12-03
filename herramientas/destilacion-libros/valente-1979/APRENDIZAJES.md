@@ -61,3 +61,12 @@
 - WordPress administrado de GoDaddy (plan de eedh.us) eliminado el 3-dic-2026 a petición de Rodolfo, sin copia. Dominios, correo y DNS de Cloudflare quedan intactos. GoDaddy exige confirmar por correo («Sí, deseo eliminar»): esa parte la hace él.
 - En GoDaddy no hay interruptor de autorenovación por producto: solo «Cancelar plan» o «Cancelar dominio». Para que no se cobre nada solo, quitar la tarjeta en «Métodos de pago».
 - El panel integrado del navegador puede quedar en formato estrecho: el cuadro «Inspect any URL» de Search Console queda oculto tras el icono de la lupa; hay que pulsarla primero.
+
+## V-08 (3-dic-2026)
+- Valente (1979) no menciona el Pacto de Punto Fijo, a Larrazábal ni a la Junta; sobre 1958 afirma cosas que se contrastan (huelgas que frenan intentos; AD y COPEI «socios» en 1958).
+- Plebiscito: 15-dic-1957 (despacho de la Embajada + Filippi 1993); circulan tres fechas erradas. 39 días hasta la caída.
+- Julio de 1958: dos versiones que no se concilian (testigo vs. NIE 89-58). La palabra «intento» va entre comillas.
+- Gancho nuevo: decreto petrolero del 19-dic-1958 (49 días tras el Pacto), con FRUS VE-16/VE-19 y Time. El anexo del Pacto (programa mínimo) queda como puerta abierta.
+- Nulos del 7-dic-1958: 111.220 vs 104.732; la participación de 93,42 % cuadra con la primera, sin cerrar la duda.
+- Time atribuye a Betancourt el 50-50 de 1945; choca con el 12-nov-1948 de la V-07; no se usó.
+- Lección de proceso: Rodolfo avisó que las fotos se repiten entre crónicas; hay que tener fotos nuevas por crónica antes de armar la página, o decirlo desde el principio.

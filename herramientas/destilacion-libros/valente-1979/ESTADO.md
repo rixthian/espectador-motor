@@ -28,3 +28,13 @@ Cuota de «Solicitar indexación» agotada el 3-dic. Pedir mañana, en la propie
 Ya pedidas el 3-dic: Humboldt, El Dorado VI, V-07, y siete anteriores.
 Regla: antes de pedir, inspeccionar la URL; si ya está en Google, no gastar cuota.
 
+
+## V-08 «Tres intentos y una firma» (3-dic-2026, tarde)
+- Texto ES/EN terminado: 12 partes, 4.527 / 4.473 palabras (`petroleo/p5_a.py`, `p5_b.py`). Gráficas: meses58, votos58, reparto58, dudas58 (ES/EN). Carátula `caratula-p5.jpg`. Constructor `build_p5.py`; HTML en `/home/claude/work/out/petroleo/blogger_post_p5.html` con HASH 388879d (imágenes ya en jsdelivr).
+- Auditoría hecha: citas ≤ 6 palabras; fechas y sumas recalculadas (281 días = 9 meses y 8 días; 49 días del Pacto al decreto; 68 días de la votación a la toma de posesión; 39 días del plebiscito a la caída; votos suman 2.610.833).
+- **NO publicada.** Falta el visto bueno de Rodolfo.
+- Fotos: Rodolfo dijo que se repiten mucho. Sin cuota ZeroGPU hoy. Pendiente generar fotos nuevas de 1958 (ver prompts abajo) y cambiar `despacho-1921`, `zumaque-1914` en `contenido_p5.py`.
+  1. Calle de Caracas, 1958, blanco y negro, civiles junto a un quiosco de prensa, coches antiguos, sin texto legible.
+  2. Sala de gabinete, 1958, hombres de traje y uniforme alrededor de una mesa larga, humo de cigarrillo, cuadro de Bolívar sin rostro nítido.
+  3. Mitin nocturno de multitud con pancartas sin texto legible, años 50, grano de película.
+  4. Oficina de una petrolera, años 50, escritorio con mapas y papeles, ventana con torre de perforación al fondo.
