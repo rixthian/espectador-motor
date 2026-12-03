@@ -165,3 +165,9 @@
 - BCV (notas a los estados financieros 2019): creado por la Ley del 8-sep-1939, inicia operaciones el 15-oct-1940. Catálogo Numismático de Venezuela da 7-sep-1939 (discrepancia de un día; no se usa). Inauguración formal 1-ene-1941 (columna de Cacique, La Patilla).
 - Aplicado en ES y EN: 8-sep-1939 (ley) y 15-oct-1940 (operaciones). Verificado por feed. Alineado con «El bolívar que valía».
 - Pendiente: Gaceta Oficial n.º 19.974 (aparece en dos fuentes, no vista la Gaceta); si el 13-jul-1939 fue una sanción del Congreso, falta el documento.
+
+## Audit 27: tercera emisión de 1812 (3-dic-2026)
+- «Moneda de guerra» (1327995029975123910) decía «tercera emisión del 31 de diciembre de 1812». Imposible: el 25-jul-1812 la República capituló y los realistas recogieron y quemaron los billetes. Ninguna fuente vista da esa fecha.
+- Fuentes de la tercera emisión (firmas Sata, Yarza y Salicrup): Memorias de Venezuela, «sale a circulación en mayo de 1812»; Ven para Saber, tres meses después del 7-feb-1812 (≈ mayo); Greysheet, introducción 05-1812 «sin confirmar». Todas son fuentes secundarias o de catálogo.
+- Aplicado en ES y EN: «una tercera que, según las fuentes consultadas, salió hacia mayo de 1812». Coincide con «Pena de muerte al falsificador» (≈ dos meses antes del 25-jul-1812). Verificado por feed.
+- Pendiente: Gaceta de Caracas o el decreto del Congreso de la tercera emisión; en «Pena de muerte» sigue pendiente verificar el 7-feb-1812 (audit 25) y el titular «81 días».
