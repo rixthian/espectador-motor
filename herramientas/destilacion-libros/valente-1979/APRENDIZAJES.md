@@ -39,3 +39,12 @@
 - El libro de Valente se contradice a sí mismo sobre la CTV (texto: huelga 1949; cuadro: 1949 tras el golpe), y atribuye a AD un origen en el trienio (AD es de 1941). Regla: cada fecha de organización se contrasta con la de su fundación.
 - Los números de la Constituyente de 1946 vienen del archivo del CSE vía López Maya, con cifra oficial de participación (86,5 %) y recálculo de la autora (84,57 %): se muestran los dos.
 - Para elegir entre dos pares de resultados de 1947 (Machado 38.587 o 36.514) falta la Gaceta Oficial 22.507.
+
+## V-07: escritura y armado (3-dic-2026)
+- Cuota gratuita de imágenes con IA (ZeroGPU) agotada otra vez: V-07 sale con 3 ilustraciones simuladas ya hechas (pies honestos: «escena imaginada», «no es de 1948») más 4 gráficas propias. Pendiente: fotos simuladas nuevas (cola de votantes, cuartel, radio) cuando haya cuota.
+- La auditoría del propio borrador cazó más de 10 afirmaciones sin respaldo (siete miembros de la Junta, «dos años y once días», quién mató a Delgado Chalbaud, la visita del agregado aéreo). Regla: tras escribir, reabrir cada documento FRUS citado y comparar frase por frase.
+- Plazo del ultimátum (FRUS 103): vencía el 23-nov-1948 y se cumplió con un día de retraso; Delgado Chalbaud «salió con Barrios» como último esfuerzo.
+- Tres años, un mes y seis días entre los golpes (18-oct-1945 a 24-nov-1948). Gallegos: 9 meses y 9 días en el cargo.
+- Pequeñas discrepancias aún no mostradas: electores inscritos 1.621.607 (López Maya) frente a 1.621.687 (Nohlen).
+- Importar `charts_p3` regenera las gráficas de V-06 (inofensivo).
+- Armado: `build_p4.py` (copia de build_p3) con numeración romana hasta XIV; se necesita `HASH` del commit con las imágenes ya subidas.

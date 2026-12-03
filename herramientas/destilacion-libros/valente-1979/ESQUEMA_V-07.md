@@ -1,5 +1,5 @@
 # Esquema V-07: el trienio y la caída de Gallegos (1945-1948)
-Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 2); esquema a la espera de su «adelante». Nada escrito todavía.
+Serie «Petróleo y poder». Estado: título elegido por Rodolfo el 3-dic-2026 (opción 2); esquema aprobado («adelante», 3-dic-2026). Texto, 4 gráficas, carátula y armado hechos; falta su visto bueno para publicar.
 
 **Título elegido:** «Entre dos golpes: el primer voto de todos y el fin del trienio (1945-1948)». Inglés a fijar al escribir (propuesta: *Between Two Coups: The First Vote for Everyone and the End of the Trienio (1945-1948)*).
 
