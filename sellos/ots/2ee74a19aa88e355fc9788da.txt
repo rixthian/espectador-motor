@@ -1,0 +1,10 @@
+El Espectador de historias
+Constancia de sello de autoría
+
+Artículo: https://www.eedh.us/2026/12/el-dia-que-el-dueno-tomo-el-negocio-1.html
+Huella SHA-384 del texto: sha384-awyXBWFCa+i0qAExflTd5xSLfvuTz8o0ZsW40F+NznYMEUVKfqyPR+KYcwqbzpE+
+Firma digital Ed25519 del autor: DoxcgaRwt9AQFjzWctDXJ5BFDZjmXyzvyk/9heo4GQZrShv4pOJcq2r4OAD9NGFC6RSofF+PxFVVBQ9auBGzBA==
+Fecha del sello: 2026-12-03
+
+Esta constancia está registrada en la blockchain de Bitcoin mediante OpenTimestamps.
+Para comprobarla, sube este archivo y su prueba (.ots) a https://opentimestamps.org
