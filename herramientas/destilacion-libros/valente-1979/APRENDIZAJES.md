@@ -179,3 +179,12 @@
 - Por vigilar: el post dice que el 23-nov-1811 se autorizaron billetes de 2 reales; tedejo2 (blog) da un acuerdo del 27-nov-1811 para billetes pequeños de cartón (20.000 pesos). Memorias de Venezuela no da fecha. Sin resolver.
 - Por vigilar: la lista de fuentes del post incluye Wikipedia («Venezuelan peso»), contra el criterio de no usarla como autoridad.
 - Pendiente: Mondolfi Gudat (Boletín ANH n.º 359, 2007) para fechas primarias.
+
+## Audit 40: «Quién escribió Venezuela» (Gil Fortoul, Montenegro, El culto a Bolívar)
+Post 2012842492863435305. Verificado el 2026-12-03 con fuentes no-Wikipedia.
+- Gil Fortoul: nació 25-nov-1861 (Fundación Polar; otra fuente da 29-nov), murió 15-jun-1943 (Polar, ACIENPOL, Cámara de Comercio de Caracas). El post decía 1861-1942 en los dos pies de foto -> corregido a 1861-1943. (Una fuente menor dice 15 de julio; no se usa.)
+- Montenegro: Polar dice que los 4 tomos de la «Geografía general…» se imprimieron en Caracas de 1833 a 1837, y que el último es la historia de Venezuela de 1492 a 1836. El post decía 1840 (error; 1840 es el Compendio de Yanes) -> separado: 1837 Montenegro, 1840 Yanes. Año exacto del tomo 4 dentro de 1833-1837 no visto en la portada; se dice «1833-1837». Fecha de Yanes (1840) NO recomprobada.
+- «El culto a Bolívar»: fuentes en conflicto. 1970: Akademos 2013 (el propio autor cita [1970]), Tiempo y Espacio 2020 (bio) y 2022, entrevista en Historia da Historiografia 2015, Saber UCV («culminaba en 1969 su libro publicado el año siguiente»). 1969: ficha de biblioteca (Irún), nota de Tiempo y Espacio 2020 (UCV 1969, 303 p.), Acami. Decisión: se deja 1970 y se avisa que algunas fichas dan 1969. La auditoría decía 1969 como si fuera cierto: no es tan simple.
+- «Tesis doctoral»: ninguna fuente vista lo dice. Carrera Damas se doctoró en Historia en la UCV en 1971 o 1972 (Tiempo y Espacio 2020; Procesos Históricos 2015: 1972), después del libro. Se quitó «su tesis doctoral» del texto y de la cronología (ES+EN) por no estar respaldado.
+- Sin tocar: «tercer tomo» de la Historia constitucional (Polar solo dice «un nuevo tomo»; venezuelatuya dice tercero; la edición de 1953-54 tiene 3 vols.). «Séptima edición» (la ANH habla de 8 reediciones: otra forma de contar).
+- Lección: la auditoría externa acertó en 2 de 3 puntos y el tercero (1969) es un conflicto de fuentes, no un error claro; además destapó una afirmación sin respaldo (tesis doctoral).
