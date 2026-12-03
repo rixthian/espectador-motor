@@ -30,3 +30,12 @@
 - `tabs.get` imprime un volcado enorme cuando el editor tiene el HTML cargado: usar `tabs.switch` (no imprime) y `tabs.create('about:blank')` + `goto`. Límite de 5 pestañas: cerrar las viejas.
 - La página en vivo no muestra las clases `sl-sec`/`cr6-ficha` en el HTML crudo (igual que V-05): la plantilla las reconstruye; se verifica por texto, títulos y URLs de imágenes.
 - Verificación por servidor: texto ES y EN presentes, 13 imágenes de jsDelivr con código 200. El navegador del Mac dio ERR_CERT_AUTHORITY_INVALID en eedh.us: no se salta; queda pendiente la revisión visual.
+
+## V-07: fuentes y auditoría (3-dic-2026)
+- Los telegramas del Departamento de Estado (FRUS, history.state.gov) son la puerta libre más sólida para 1945 y 1948: cada documento se abre por su número (`frus1948v09/d103`). Fuente de EE. UU.: se dice siempre quién habla y desde dónde.
+- Los artículos del Boletín de la Academia Nacional de la Historia están libres en biblat.unam.mx (ruta `hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/AÑO/volN/noN/N.pdf`). WebFetch da resumen, no texto: antes de citar una cifra, reabrir la página.
+- Rodríguez (1999) fue secretario de un dirigente de AD: se avisa en el texto. Una versión «de parte» entra marcada.
+- Las páginas de search.library.wisc.edu (FRUS escaneado) dan «browser not allowed» a WebFetch; el extracto del buscador sí muestra frases sueltas. Usar history.state.gov cuando exista.
+- El libro de Valente se contradice a sí mismo sobre la CTV (texto: huelga 1949; cuadro: 1949 tras el golpe), y atribuye a AD un origen en el trienio (AD es de 1941). Regla: cada fecha de organización se contrasta con la de su fundación.
+- Los números de la Constituyente de 1946 vienen del archivo del CSE vía López Maya, con cifra oficial de participación (86,5 %) y recálculo de la autora (84,57 %): se muestran los dos.
+- Para elegir entre dos pares de resultados de 1947 (Machado 38.587 o 36.514) falta la Gaceta Oficial 22.507.
