@@ -171,3 +171,11 @@
 - Fuentes de la tercera emisión (firmas Sata, Yarza y Salicrup): Memorias de Venezuela, «sale a circulación en mayo de 1812»; Ven para Saber, tres meses después del 7-feb-1812 (≈ mayo); Greysheet, introducción 05-1812 «sin confirmar». Todas son fuentes secundarias o de catálogo.
 - Aplicado en ES y EN: «una tercera que, según las fuentes consultadas, salió hacia mayo de 1812». Coincide con «Pena de muerte al falsificador» (≈ dos meses antes del 25-jul-1812). Verificado por feed.
 - Pendiente: Gaceta de Caracas o el decreto del Congreso de la tercera emisión; en «Pena de muerte» sigue pendiente verificar el 7-feb-1812 (audit 25) y el titular «81 días».
+
+## Audit 25: segunda emisión y «81 días» (3-dic-2026)
+- «Pena de muerte al falsificador» (4867726115493774995): ley 27-ago-1811, circulación 18-nov-1811, segunda emisión autorizada 7-feb-1812. Cuenta: del 18-nov al 7-feb hay 81 días (30+31+20... verificado: 18-nov→18-dic=30, →18-ene=61, →7-feb=81). El titular se mantiene.
+- Fuentes de las fechas: Memorias de Venezuela (leída de nuevo: 27-ago, 18-nov, 7-feb, mayo 1812) y Ven para Saber (27-ago, 18-nov, 7-feb). Tedejo2 (blog) también da 18-nov. Ninguna da «30/31 de enero»; esa alternativa de la auditoría no está respaldada.
+- Todas son fuentes secundarias. Aplicado: nota en la lista de fuentes (ES y EN) con las fechas y la advertencia de que falta la ley o la Gaceta de Caracas. Cuerpo y titular sin cambios.
+- Por vigilar: el post dice que el 23-nov-1811 se autorizaron billetes de 2 reales; tedejo2 (blog) da un acuerdo del 27-nov-1811 para billetes pequeños de cartón (20.000 pesos). Memorias de Venezuela no da fecha. Sin resolver.
+- Por vigilar: la lista de fuentes del post incluye Wikipedia («Venezuelan peso»), contra el criterio de no usarla como autoridad.
+- Pendiente: Mondolfi Gudat (Boletín ANH n.º 359, 2007) para fechas primarias.
