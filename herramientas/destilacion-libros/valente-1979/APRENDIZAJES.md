@@ -92,3 +92,9 @@
 - Errores que no heredamos: ley «de julio de 1975» (el 9 de julio fue el voto del art. 5; la ley es del 29 de agosto); plazos de aceptación (45 de la ley / 15 del telegrama / 60 de Pratt); contratos de asistencia técnica (2 o 4 años según la fuente); «bandera izada» no verificada, no se afirma.
 - Página: las figuras con marco deben llevar clear:both cuando la ficha flota a la derecha; los *cursivas* del texto se convierten en <em> en build; la carátula con imagen de IA dice «Ilustración simulada con IA».
 - Revisión visual: google-chrome --headless=new --screenshot sobre preview con imágenes en base64 (/tmp/mkprev.sh).
+
+## V-04 · correcciones tras publicar (3-dic-2026)
+- Nunca reutilizar imágenes de otras crónicas: confunde al lector. Cada crónica lleva sus propias imágenes (carátula + ficha + figuras). Comprobar antes de construir con `grep` de nombres de archivo entre contenido_p*.py.
+- Cifra del voto del artículo 5: 104 (AD) + 2 (Cruzada Cívica Nacionalista) contra 94 = 106 a 94. Sumar siempre las partes antes de repetir una cifra de una sola fuente.
+- Cuando el generador de IA no está disponible (cuota ZeroGPU), se dibujan ilustraciones propias con código (art_p6.py: cabezal de pozo, tanques, corte del subsuelo) y el pie dice «Ilustración propia, hecha con código».
+- Actualizar un post ya publicado: editor Blogger → vista HTML → CodeMirror.setValue desde jsdelivr (_tmp/post_p6.html@commit) → Update → verificar en el feed y con scroll (imágenes lazy).
