@@ -13,11 +13,8 @@ GR=' Gráfica propia, hecha con las cifras citadas en el texto. © El Espectador
 GRE=' Own chart, made with the figures cited in the text. © El Espectador de historias.'
 TITLE=('Tres intentos y una firma: 1958, el año en que se escribió que un golpe era delito contra la Patria','Three Attempts and a Signature: 1958, the Year It Was Written That a Coup Was a Crime Against the Fatherland')
 FIG={
- 'zum':dict(u=H+'pacto58.webp',w=1536,h=864,mx=520,
-   alt=('Ilustración de una hoja con renglones, nueve firmas en tres grupos de tres, un sello rojo, un tintero y una pluma sobre una mesa oscura.','Illustration of a ruled sheet with nine signatures in three groups of three, a red seal, an inkwell and a pen on a dark table.'),
-   cap=('Una hoja con nueve firmas. Escena imaginada: no es el documento original ni muestra texto real.'+IL,'A sheet with nine signatures. An imagined scene: it is not the original document and shows no real text.'+ILE)),
- 'caracas58':dict(u=H+'caracas58.webp',w=1536,h=864,mx=700,
-   alt=('Ilustración de una ciudad al atardecer con edificios de ventanas encendidas ante un cordón de montañas y un sol bajo, con siluetas de personas y coches en la avenida.','Illustration of a city at dusk with buildings with lit windows before a mountain range and a low sun, with silhouettes of people and cars on the avenue.'),
+ 'zum':dict(u=H+'caracas58.webp',w=1536,h=864,mx=520,
+   alt=('Ilustración de una ciudad al atardecer con edificios de ventanas encendidas ante un cordón de montañas y un sol bajo.','Illustration of a city at dusk with buildings with lit windows before a mountain range and a low sun.'),
    cap=('Una ciudad al atardecer, con montañas al fondo. Imagen ilustrativa del tema; no es una vista exacta de Caracas en 1958.'+IL,'A city at dusk, with mountains behind. An illustration of the topic; it is not an exact view of Caracas in 1958.'+ILE)),
  'urna58':dict(u=H+'urna58.webp',w=1536,h=864,mx=700,
    alt=('Ilustración de una urna de madera con ranura sobre una mesa, papeletas sueltas marcadas con una cruz, un lápiz y una ventana iluminada.','Illustration of a wooden ballot box with a slot on a table, loose ballots marked with a cross, a pencil and a lit window.'),
@@ -60,7 +57,6 @@ _ins('pt-votos',2,'votos58')
 _ins('pt-votos',4,'urna58')
 _ins('pt-petroleo58',3,'reparto58')
 _ins('pt-petroleo58',1,'maracaibo58')
-_ins('pt-enero',3,'caracas58')
 _ins('pt-cierre',1,'dudas58')
 PAL_T=('Palabras que conviene saber','Words worth knowing')
 PALABRAS=[

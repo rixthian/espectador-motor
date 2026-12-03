@@ -81,11 +81,14 @@ def urna(im):
     # urna
     x0,x1,y0,y1=w*0.42,w*0.80,h*0.40,h*0.86; sk=w*0.07
     d.polygon([(x0,y0),(x1,y0),(x1+sk,y0-h*0.08),(x0+sk,y0-h*0.08)],fill=(150,112,66))
-    d.rectangle([x0,y0,x1,y1],fill=(120,84,46))
+    d.rectangle([x0,y0,x1,y1],fill=(96,62,32))
     d.polygon([(x1,y0),(x1+sk,y0-h*0.08),(x1+sk,y1-h*0.08),(x1,y1)],fill=(86,58,32))
     for i in range(1,9): d.line([(x0,y0+i*(y1-y0)/9),(x1,y0+i*(y1-y0)/9)],fill=(104,72,38),width=3)
     d.polygon([(x0+w*0.07,y0-h*0.045),(x1-w*0.01,y0-h*0.045),(x1+sk-w*0.02,y0-h*0.065),(x0+sk+w*0.06,y0-h*0.065)],fill=(22,14,8))
-    d.rectangle([x0+w*0.11,y0+h*0.09,x1-w*0.11,y0+h*0.26],fill=(214,190,140)); 
+    d.rectangle([x0+w*0.11,y0+h*0.09,x1-w*0.11,y0+h*0.26],fill=(214,190,140))
+    for bx in (x0+w*0.02,x1-w*0.045): d.rectangle([bx,y0,bx+w*0.025,y1],fill=(52,48,46)); [d.ellipse([bx+w*0.0075,y0+h*0.05+i*h*0.12-5,bx+w*0.0175,y0+h*0.05+i*h*0.12+5],fill=(150,140,120)) for i in range(4)]
+    d.rounded_rectangle([(x0+x1)/2-26,y0+h*0.30,(x0+x1)/2+26,y0+h*0.37],8,fill=(176,146,64)); d.ellipse([(x0+x1)/2-6,y0+h*0.325,(x0+x1)/2+6,y0+h*0.345],fill=(30,22,12))
+    
     for i in range(5): d.line([(x0+w*0.13,y0+h*0.12+i*h*0.025),(x1-w*0.13,y0+h*0.12+i*h*0.025)],fill=(120,100,70),width=3)
     # papeletas sueltas
     for i in range(9):

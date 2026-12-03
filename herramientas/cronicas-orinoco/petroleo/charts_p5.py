@@ -29,23 +29,23 @@ def meses58(es):
         (date(1958,9,7),'7 sep','Alzamiento abortado','Aborted uprising',1,2,DG),
         (date(1958,10,18),'18 y 21 oct','Candidatura\nde Larrazábal','Larrazábal’s\ncandidacy',-1,1,DG),
         (date(1958,10,31),'31 oct','Pacto de Punto Fijo','Pact of Punto Fijo',-1,3,RED),
-        (date(1958,11,14),'14 nov','Sale Larrazábal','Larrazábal leaves',1,2,DG),
+        (date(1958,11,14),'14 nov','Sale Larrazábal','Larrazábal leaves',1,1,DG),
         (date(1958,12,7),'7 dic','Elecciones','Elections',-1,2,DG),
-        (date(1958,12,19),'19 dic','Decreto del impuesto','Tax decree',1,1,DG),
-        (date(1959,2,13),'13 feb 1959','Toma de posesión','Inauguration',1,2,DG)]
+        (date(1958,12,19),'19 dic','Decreto del impuesto','Tax decree',1,2,DG),
+        (date(1959,2,13),'13 feb 1959','Toma de posesión','Inauguration',1,1,DG)]
     for d,dt,l_es,l_en,side,lvl,c in ev:
         if not es:
             for a_,b_ in M.items(): dt=dt.replace(a_,b_)
-            dt=dt.replace(' y ',' and ')
+            dt=dt.replace(' y ',', ')
         lab=l_es if es else l_en
-        x=X(d); off=62*lvl; ya=y-off if side<0 else y+off+8
+        x=X(d); off=66*lvl; ya=y-off if side<0 else y+off+8
         s+=f'<line x1="{x:.1f}" y1="{y}" x2="{x:.1f}" y2="{ya}" stroke="{c}" stroke-width="1.5"/><circle cx="{x:.1f}" cy="{y}" r="5" fill="{c}"/>'
         lines=lab.split('\n'); an='end' if 'Larraz' in lab and 'Sale' not in lab and 'leaves' not in lab else 'middle'
         xt=x-6 if an=='end' else x
         dy=-24 if side<0 else 26
-        s+=T(xt,ya+dy,dt,16,an,700,c)
+        s+=T(xt,ya+dy,dt,18,an,700,c)
         for k,l in enumerate(reversed(lines) if side<0 else lines):
-            s+=T(xt,ya+dy+(-19 if side<0 else 19)*(k+1),l,15,an)
+            s+=T(xt,ya+dy+(-21 if side<0 else 21)*(k+1),l,17,an)
     src=('Fuentes: documentos citados en el texto (memorando de Rubottom, estimación de septiembre, Pacto, Boletín de la Academia de la Historia, Time). Elaboración propia.' if es else 'Sources: documents cited in the text (Rubottom memorandum, September estimate, Pact, Bulletin of the Academy of History, Time). Own elaboration.')
     return s+foot(W,H,src)
 
@@ -104,11 +104,11 @@ def dudas58(es):
     W,H=1200,675
     s=head(W,H,('Lo que no cuadra' if es else 'What does not add up'),
       ('Ocho datos en los que las fuentes no coinciden' if es else 'Eight points on which the sources disagree'))
-    cols=[50,330,700]; wid=[34,46,52]
+    cols=[50,330,700]; wid=[27,37,42]
     hd=(['Dato','Una versión','Otra versión'] if es else ['Point','One version','Another version'])
     y=130
     s+=f'<rect x="40" y="{y-22}" width="{W-80}" height="32" fill="#efe5c4" stroke="{GRID}"/>'
-    for c,h in zip(cols,hd): s+=T(c,y,h,17,'start',700,DG)
+    for c,h in zip(cols,hd): s+=T(c,y,h,19,'start',700,DG)
     R_es=[('Fecha del Pacto','18 de octubre (texto de un profesor)','31 de octubre de 1958 (el documento)'),
           ('Fecha del plebiscito','2 de dic., 15 de nov. o 1 de nov.','15 de diciembre de 1957'),
           ('Firmantes del Pacto','Incluye a Larrazábal (enciclopedia en línea)','Nueve delegados de AD, COPEI y URD (documento)'),
@@ -126,12 +126,12 @@ def dudas58(es):
           ('Null votes, 7 Dec.','111,220 (fits 93.42%)','104,732 (would give 93.2%)'),
           ('The attempts of 1958','Halted by strikes (guide book)','The Army suppressed that of 7 Sep. (NIE)')]
     R=R_es if es else R_en
-    y=y+36
+    y=y+38
     for i,row in enumerate(R):
-        if i%2==0: s+=f'<rect x="40" y="{y-20}" width="{W-80}" height="52" fill="#f6eed2"/>'
+        if i%2==0: s+=f'<rect x="40" y="{y-22}" width="{W-80}" height="58" fill="#f6eed2"/>'
         for c,w,t,bold in zip(cols,wid,row,(True,False,False)):
-            for k,l in enumerate(wrap(t,w)[:2]): s+=T(c,y+k*19,l,15.5,'start',700 if bold else 400)
-        y+=52
+            for k,l in enumerate(wrap(t,w)[:2]): s+=T(c,y+k*21,l,18,'start',700 if bold else 400)
+        y+=58
     src=('Fuentes: las citadas en cada parte de la crónica. No damos por buena ninguna versión sin su documento. Elaboración propia.' if es else 'Sources: those cited in each part of the chronicle. We take no version as settled without its document. Own elaboration.')
     return s+foot(W,H,src)
 
