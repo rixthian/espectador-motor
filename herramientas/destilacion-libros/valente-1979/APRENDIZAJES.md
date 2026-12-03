@@ -142,3 +142,11 @@
 - Corrección de una nota anterior: no logré reproducir en esta sesión el apoyo de Correo de Lara/El Impulso al 17 de abril. No se cita como confirmación.
 - Aplicado: la nota de fuentes (ES y EN) declara la discrepancia. El texto del cuerpo NO se tocó; pendiente decidir con Rodolfo si se suaviza la fecha.
 - Pendiente: fuente académica (Boletín de la Academia Nacional de la Historia, Capriles Méndez 1991, Pocaterra).
+
+## Mango: fecha del arresto, decisión (3-dic-2026)
+- Rodolfo pidió usar «la que sirva de mejor fuente». Resultado: las fuentes de más peso apuntan a lados distintos, así que el cuerpo muestra ambas.
+- 17 de abril de 1913: Juan José Peralta (Correo de Lara y El Impulso, mismo autor en dos medios), Reinaldo Chirinos (Aporrea, 26-oct-2026), Wikipedia es.
+- 17 de mayo de 1913: Biblioteca Biográfica Venezolana vol. 33, Ocarina Castillo D'Imperio (historiadora, serie publicada), José Luis Farías (La Patilla / El Nacional 2025), un blog.
+- Chequeado y sin día/mes: Boletín ANH 1990 (Villegas) solo da 14 años de cárcel.
+- Choque de cadena: el Diccionario de Historia de Venezuela (BiblioFEP) sitúa la huida de Linares en abril de 1913, lo que encaja con abril. La escena detallada (Tirado, coche, 6 a. m.) viene de Peralta.
+- Aplicado: cuerpo ES/EN («un 17 de 1913, abril según unas fuentes, mayo según otras») y nota de fuentes. Pendiente: documento primario (prensa de la época, Pocaterra, Capriles Méndez 1991).
