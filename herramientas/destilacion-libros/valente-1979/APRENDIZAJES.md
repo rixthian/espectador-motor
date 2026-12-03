@@ -86,3 +86,9 @@
 - Dos fuentes primarias de Washington difieren con una venezolana sobre cuántas empresas aceptaron el 28-oct («todas menos dos» vs. «una excepción»): se muestra la discrepancia, no se elige.
 - FRUS llama «ley» a un decreto; un índice escaneado imprime «1.170» por «1.770». No copiar números de OCR sin verlos en facsímil.
 - Pendiente de consultar: Brewer-Carías (1981), Informe de la Comisión de Reversión, discurso del 1-ene-1976, Tugwell (1977, citado por Valente), *Memorias proscritas*.
+
+## V-04 (3-dic-2026)
+- WebFetch devuelve resúmenes de un modelo pequeño: toda cifra de Pratt, Coronel o Caracas Chronicles se marca como de segunda mano.
+- Errores que no heredamos: ley «de julio de 1975» (el 9 de julio fue el voto del art. 5; la ley es del 29 de agosto); plazos de aceptación (45 de la ley / 15 del telegrama / 60 de Pratt); contratos de asistencia técnica (2 o 4 años según la fuente); «bandera izada» no verificada, no se afirma.
+- Página: las figuras con marco deben llevar clear:both cuando la ficha flota a la derecha; los *cursivas* del texto se convierten en <em> en build; la carátula con imagen de IA dice «Ilustración simulada con IA».
+- Revisión visual: google-chrome --headless=new --screenshot sobre preview con imágenes en base64 (/tmp/mkprev.sh).
