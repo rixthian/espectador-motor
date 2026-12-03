@@ -150,3 +150,11 @@
 - Chequeado y sin día/mes: Boletín ANH 1990 (Villegas) solo da 14 años de cárcel.
 - Choque de cadena: el Diccionario de Historia de Venezuela (BiblioFEP) sitúa la huida de Linares en abril de 1913, lo que encaja con abril. La escena detallada (Tirado, coche, 6 a. m.) viene de Peralta.
 - Aplicado: cuerpo ES/EN («un 17 de 1913, abril según unas fuentes, mayo según otras») y nota de fuentes. Pendiente: documento primario (prensa de la época, Pocaterra, Capriles Méndez 1991).
+
+## Audit 29: bancos de 1882-1883 (3-dic-2026)
+- Post «Un nombre para el dinero» (3157914765545746198) decía: Banco Comercial fundado 20-jul-1882 y Banco de Maracaibo «de la misma fecha». Era un error: son dos bancos y dos fechas.
+- Banco de Maracaibo: 20-jul-1882 (El Zuliano Rajao, historia del banco; El Universal). Primera operación de descuento 3-nov-1882.
+- Banco Comercial (Caracas): 1883 (EcuRed, actualidad-24, BDV en inglés); 24-mar-1883 y operaciones en agosto 1883 según Banknote Book (Greysheet). Se transforma en Banco de Venezuela el 2-sep-1890.
+- Aplicado en ES y EN, con atribución del 24 de marzo al Banknote Book. Verificado por feed.
+- Pendiente de revisar en el mismo párrafo: Banco de Carabobo «diciembre de 1883» frente a 11-ago-1883 (actualidad-24, fuente débil); «Banco de Maracaibo emitió desde 1883» sin fuente vista.
+- Pendiente: acta o Gaceta de la fundación del Comercial (fuente primaria).
