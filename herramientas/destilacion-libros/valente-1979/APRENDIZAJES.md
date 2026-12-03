@@ -114,3 +114,7 @@
 - Bloque `<nav class="sl-serie-nav">` (ES y EN, antes del pie de cada idioma) en 32 entradas: Petróleo y poder (6), El Orinoco de los misioneros (20), El Dorado (6). Muestra «entrega N de M», anterior, siguiente y enlace a la etiqueta de la serie. Falta la serie colonial (Crónica I, II y la entrega índice).
 - Fallo técnico hallado y reparado: «Crónica IV · El Dorado · Los Welser» tenía el bloque EN anidado dentro del ES (al cambiar a inglés se escondía todo) y al ES le faltaban fuentes y cierre. Se le puso pie ES con la misma lista de fuentes y se cerró el `<div>`. Revisadas las 66 entradas: no hay más casos.
 - Regla: tras publicar, comprobar con DOMParser que `div.sl-v[lang=en]` NO está dentro de `div.sl-v[lang=es]` y que cada idioma tiene su pie.
+
+## Serie colonial y etiquetas (3-dic-2026)
+- Navegación añadida a Crónica I y II de «Crónicas de la Venezuela colonial» (enlace «Ver el índice de la serie» → entrega índice). Total 34 entradas con nav, todas con bloque ES y EN. Las citas en bloque usan `<footer class="fm-cita-a">`: al insertar buscar solo `<footer class="sl-pie"`.
+- Etiquetas duplicadas ES/EN: NO se borran. El menú del sitio depende de /search/label/Chronicles, Philately y Numismatics; quitar las inglesas rompería las secciones. Cualquier unificación exige cambiar primero el menú.
