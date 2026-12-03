@@ -7,16 +7,24 @@ HASH=os.environ.get('HASH','HASH')
 H='https://cdn.jsdelivr.net/gh/rixthian/espectador-motor@'+HASH+'/imagenes/petroleo/'
 IA=' Ilustración simulada, generada con IA. © El Espectador de historias.'
 IAE=' Simulated illustration, AI-generated. © El Espectador de historias.'
+IL=' Ilustración propia, hecha con código; no es una fotografía. © El Espectador de historias.'
+ILE=' Own illustration, made with code; not a photograph. © El Espectador de historias.'
 GR=' Gráfica propia, hecha con las cifras citadas en el texto. © El Espectador de historias.'
 GRE=' Own chart, made with the figures cited in the text. © El Espectador de historias.'
 TITLE=('Tres intentos y una firma: 1958, el año en que se escribió que un golpe era delito contra la Patria','Three Attempts and a Signature: 1958, the Year It Was Written That a Coup Was a Crime Against the Fatherland')
 FIG={
- 'zum':dict(u=H+'despacho-1921.webp',w=1536,h=864,mx=520,
-   alt=('Fotografía simulada en sepia de cinco hombres con bata blanca alrededor de una mesa con planos y papeles, frente a un gran mapa en la pared.','Simulated sepia photograph of five men in white coats around a table of plans and papers, facing a large map on the wall.'),
-   cap=('Una sala de reuniones con un mapa. Escena imaginada: no representa a personas reales ni la firma del Pacto.'+IA,'A meeting room with a map. An imagined scene: it does not depict real people or the signing of the Pact.'+IAE)),
- 'zumaque':dict(u=H+'zumaque-1914.webp',w=1536,h=864,mx=700,
-   alt=('Fotografía simulada en sepia de una torre de perforación de madera junto a una casa de máquinas, con obreros de sombrero blanco.','Simulated sepia photograph of a wooden drilling derrick beside an engine house, with workmen in white hats.'),
-   cap=('Una torre de perforación de madera, de las primeras décadas de la industria. Imagen ilustrativa del tema; no es de 1958.'+IA,'A wooden drilling derrick, from the industry’s first decades. An illustration of the topic; it is not from 1958.'+IAE)),
+ 'zum':dict(u=H+'pacto58.webp',w=1536,h=864,mx=520,
+   alt=('Ilustración de una hoja con renglones, nueve firmas en tres grupos de tres, un sello rojo, un tintero y una pluma sobre una mesa oscura.','Illustration of a ruled sheet with nine signatures in three groups of three, a red seal, an inkwell and a pen on a dark table.'),
+   cap=('Una hoja con nueve firmas. Escena imaginada: no es el documento original ni muestra texto real.'+IL,'A sheet with nine signatures. An imagined scene: it is not the original document and shows no real text.'+ILE)),
+ 'caracas58':dict(u=H+'caracas58.webp',w=1536,h=864,mx=700,
+   alt=('Ilustración de una ciudad al atardecer con edificios de ventanas encendidas ante un cordón de montañas y un sol bajo, con siluetas de personas y coches en la avenida.','Illustration of a city at dusk with buildings with lit windows before a mountain range and a low sun, with silhouettes of people and cars on the avenue.'),
+   cap=('Una ciudad al atardecer, con montañas al fondo. Imagen ilustrativa del tema; no es una vista exacta de Caracas en 1958.'+IL,'A city at dusk, with mountains behind. An illustration of the topic; it is not an exact view of Caracas in 1958.'+ILE)),
+ 'urna58':dict(u=H+'urna58.webp',w=1536,h=864,mx=700,
+   alt=('Ilustración de una urna de madera con ranura sobre una mesa, papeletas sueltas marcadas con una cruz, un lápiz y una ventana iluminada.','Illustration of a wooden ballot box with a slot on a table, loose ballots marked with a cross, a pencil and a lit window.'),
+   cap=('Una urna y papeletas. Escena imaginada: no reproduce las urnas ni las papeletas de 1958.'+IL,'A ballot box and ballots. An imagined scene: it does not reproduce the boxes or ballots of 1958.'+ILE)),
+ 'maracaibo58':dict(u=H+'maracaibo58.webp',w=1536,h=864,mx=700,
+   alt=('Ilustración de torres de perforación sobre el agua al atardecer, un petrolero en primer plano y una pequeña llama en una torre.','Illustration of drilling derricks over the water at dusk, a tanker in the foreground and a small flame on one derrick.'),
+   cap=('Torres de perforación sobre el agua y un petrolero al atardecer. Imagen ilustrativa del tema; no es un lugar ni un año concretos.'+IL,'Drilling derricks over the water and a tanker at dusk. An illustration of the topic; it is not a specific place or year.'+ILE)),
  'meses58':dict(u=(H+'meses58-es.svg',H+'meses58-en.svg'),w=1200,h=675,mx=760,
    alt=('Línea de tiempo de diciembre de 1957 a febrero de 1959 con el plebiscito, el alzamiento de enero, la caída, la crisis de julio, el 7 de septiembre, la candidatura de Larrazábal, el Pacto, las elecciones, el decreto del impuesto y la toma de posesión; una franja marca los nueve meses y ocho días entre la caída y la firma.','Timeline from December 1957 to February 1959 with the plebiscite, the January uprising, the fall, the July crisis, 7 September, Larrazábal’s candidacy, the Pact, the elections, the tax decree and the inauguration; a band marks the nine months and eight days between the fall and the signing.'),
    cap=('Las fechas que usa esta crónica, del plebiscito a la toma de posesión.'+GR,'The dates this chronicle uses, from the plebiscite to the inauguration.'+GRE)),
@@ -49,8 +57,10 @@ SEC=A.SEC+B.SEC
 def _ins(i,n,k): [s for s in SEC if s['id']==i][0]['body'].insert(n,('fig',k))
 _ins('pt-firma',5,'meses58')
 _ins('pt-votos',2,'votos58')
+_ins('pt-votos',4,'urna58')
 _ins('pt-petroleo58',3,'reparto58')
-_ins('pt-petroleo58',1,'zumaque')
+_ins('pt-petroleo58',1,'maracaibo58')
+_ins('pt-enero',3,'caracas58')
 _ins('pt-cierre',1,'dudas58')
 PAL_T=('Palabras que conviene saber','Words worth knowing')
 PALABRAS=[
@@ -95,7 +105,7 @@ FUENTES=[
  'Nohlen, Dieter. Elections in the Americas (Oxford, 2005): libro no abierto; las cifras del 7 de diciembre de 1958 vienen de tablas secundarias que lo citan. Enciclopedias digitales, un diario universitario andino y un artículo de opinión: usados solo para orientar y señalados como secundarios en el texto.',
  'Guía de lectura, no fuente: Valente, Cecilia M. The Political, Economic, and Labor Climate in Venezuela. Filadelfia: Wharton School, University of Pennsylvania, 1979. No menciona el Pacto de Punto Fijo, a Larrazábal ni a la Junta.',
  'No consultados: la edición original del Pacto y su anexo (el programa mínimo común); la Gaceta Oficial del 20 de diciembre de 1957; el decreto de renuncia de Larrazábal; el texto del decreto del 19 de diciembre de 1958; el boletín de la CIA del 23 de enero de 1958 (el PDF no se leyó entero); el texto completo de Karl; el volumen coordinado por Brewer-Carías y Ruan Santos; los libros reseñados por Ellner; el boletín del Consejo Supremo Electoral.',
- 'Las ilustraciones fotográficas de esta crónica son simuladas, generadas con IA, y no son fotografías de archivo ni representan un hecho concreto. Las gráficas son propias.']
+ 'Las imágenes de esta crónica no son fotografías: son ilustraciones propias, hechas con código, que no representan un hecho concreto. Las gráficas también son propias.']
 FUENTES_EN=[
  'Foreign Relations of the United States, 1958–1960, vol. V (microfiche supplement), history.state.gov: document VE-1 (Rubottom memorandum, 28 January 1958, with notes on the Venezuelan diplomatic note of 25 January and the staff meeting of the 23rd), VE-2 (Pérez Jiménez’s visas), VE-13 (national intelligence estimate 89-58, 9 September 1958), VE-16 and VE-19 (oil decree, memorandum of 24 December and instruction of 19 January 1959) and a note in VE-33 (arrest and extradition). Consulted. An official source, but it is the view of officials of a foreign government.',
  'Foreign Relations of the United States, 1955–1957, vol. VII, document 594 (Embassy dispatch on the plebiscite). CIA bulletins of 22 January and 29 May 1958. Consulted.',
@@ -108,7 +118,7 @@ FUENTES_EN=[
  'Nohlen, Dieter. Elections in the Americas (Oxford, 2005): book not opened; the figures for 7 December 1958 come from secondary tables that cite it. Digital encyclopedias, an Andean university daily and an opinion article: used only for orientation and flagged as secondary in the text.',
  'Reading guide, not a source: Valente, Cecilia M. The Political, Economic, and Labor Climate in Venezuela. Philadelphia: Wharton School, University of Pennsylvania, 1979. It does not mention the Pact of Punto Fijo, Larrazábal or the Junta.',
  'Not consulted: the original edition of the Pact and its annex (the common minimum program); the Official Gazette of 20 December 1957; the decree of Larrazábal’s resignation; the text of the decree of 19 December 1958; the CIA bulletin of 23 January 1958 (the PDF was not read in full); Karl’s full text; the volume coordinated by Brewer-Carías and Ruan Santos; the books reviewed by Ellner; the bulletin of the Supreme Electoral Council.',
- 'The photographic illustrations in this chronicle are simulated, AI-generated, and are neither archival photographs nor depictions of a specific event. The charts are our own.']
+ 'The images in this chronicle are not photographs: they are our own illustrations, made with code, and do not depict a specific event. The charts are our own as well.']
 FICHA={'es':{'titulo':'El Pacto de Punto Fijo (1958)','sub':'Venezuela · 1957-1958','pie':'Resumen de la crónica; varias fechas y cifras tienen versiones distintas y se señalan en el texto.','filas':[
   ('Plebiscito','15 de diciembre de 1957: sí, 2.374.790; no, 364.182 (Gaceta, según Filippi)'),
   ('Caída','23 de enero de 1958: Pérez Jiménez, forzado a renunciar por las Fuerzas Armadas'),

@@ -65,7 +65,7 @@ MIN=round(_words()/200)
 def build():
     HASH=os.environ.get('HASH','HASH')
     COVER='https://cdn.jsdelivr.net/gh/rixthian/espectador-motor@'+HASH+'/imagenes/petroleo/caratula-p5.jpg'
-    alt='Carátula: Tres intentos y una firma, 1958: un golpe, delito contra la Patria. Ilustración simulada con IA. Diseño © El Espectador de historias.'
+    alt='Carátula: Tres intentos y una firma, 1958: un golpe, delito contra la Patria. Ilustración propia. Diseño © El Espectador de historias.'
     cover=f'<div class="separator" style="clear: both;"><a href="{COVER}" style="display: block; padding: 1em 0; text-align: center;"><img alt="{EA(alt)}" border="0" style="max-width:100%;height:auto" width="1200" data-original-height="675" data-original-width="1200" src="{COVER}"></a></div>'
     css='<style>@media (max-width:700px){.cr6-ficha{float:none !important;width:auto !important;margin:0 0 20px !important}}</style>'
     i0=V.find('<div class="sl-barra"'); j0=V.find('<div class="sl-v" lang="es">')
