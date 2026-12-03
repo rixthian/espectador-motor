@@ -70,3 +70,9 @@
 - Nulos del 7-dic-1958: 111.220 vs 104.732; la participación de 93,42 % cuadra con la primera, sin cerrar la duda.
 - Time atribuye a Betancourt el 50-50 de 1945; choca con el 12-nov-1948 de la V-07; no se usó.
 - Lección de proceso: Rodolfo avisó que las fotos se repiten entre crónicas; hay que tener fotos nuevas por crónica antes de armar la página, o decirlo desde el principio.
+
+## V-09 (3-dic-2026, primera tanda de fuentes)
+- Casi todo lo abierto en línea sobre la guerrilla es de EE. UU. (FRUS, CIA, estudios del Ejército). Eso es una voz; hay que buscar las de los alzados y las de los gobiernos de la época antes de escribir.
+- Valente (1979) compacta en una página lo que tiene tres versiones (huelga de 1960, «91 %» de 1963, «derrota en 1965», «sin represión extrema»): cada una se contrasta por separado.
+- Cifras de muertos de 1962 solo aparecen en fuentes secundarias y no coinciden; no se publican como hecho.
+- WebFetch a veces devuelve la portada en lugar del documento (CIA, «Cuban Subversive Activities»): no contar un documento como leído si no se vio su texto.
