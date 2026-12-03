@@ -76,3 +76,13 @@
 - Valente (1979) compacta en una página lo que tiene tres versiones (huelga de 1960, «91 %» de 1963, «derrota en 1965», «sin represión extrema»): cada una se contrasta por separado.
 - Cifras de muertos de 1962 solo aparecen en fuentes secundarias y no coinciden; no se publican como hecho.
 - WebFetch a veces devuelve la portada en lugar del documento (CIA, «Cuban Subversive Activities»): no contar un documento como leído si no se vio su texto.
+
+## V-04 (3-dic-2026, cierre de puertas)
+- Un título bonito puede ser inexacto: «el subsuelo cambió de dueño» no es cierto (la Nación siempre fue la dueña; cambió el negocio). Revisar cada título contra la fuente primaria antes del esquema.
+- Una fuente de 1976 (SIC) decía que la palabra «nacionalización» no aparece en la ley; el texto en Justia la tiene (art. 6 Cuarta y art. 24). Un comentario de época no sustituye el texto de la ley.
+- «Petroven» era el nombre de uso en 1975-76 (Departamento de Estado, SIC, Bureau of Mines); Valente no se equivocó. Antes de llamar «error» a algo, mirar el uso de la época.
+- «1-ene-1975 / 101 millones» en Valente es el hierro. Al auditar cifras, ubicar de qué sector habla cada párrafo.
+- Una opinión de 2025 («sin incidente con EE. UU.») choca con los telegramas de 1975 (gestiones y desacuerdo sobre el estándar de compensación). Los documentos de la época mandan.
+- Dos fuentes primarias de Washington difieren con una venezolana sobre cuántas empresas aceptaron el 28-oct («todas menos dos» vs. «una excepción»): se muestra la discrepancia, no se elige.
+- FRUS llama «ley» a un decreto; un índice escaneado imprime «1.170» por «1.770». No copiar números de OCR sin verlos en facsímil.
+- Pendiente de consultar: Brewer-Carías (1981), Informe de la Comisión de Reversión, discurso del 1-ene-1976, Tugwell (1977, citado por Valente), *Memorias proscritas*.
