@@ -109,3 +109,8 @@
 - Etiquetas: las 6 entradas sin etiqueta (Crónicas 16-20 del Orinoco y «Hagan ustedes las leyes») ya tienen las de su serie; 0 de 66 sin etiqueta.
 - Método Blogger para etiquetar: abrir editor, «Post settings», escribir en el campo con teclas reales (fill no guarda) y Enter, luego Update. Si el editor por URL rebota a la lista, abrir clicando el enlace de la entrada.
 - Pendiente técnico: enlaces internos «anterior · índice · siguiente» en las series; etiquetas duplicadas ES/EN; portadas repetidas.
+
+## Navegación entre entregas y reparación (3-dic-2026)
+- Bloque `<nav class="sl-serie-nav">` (ES y EN, antes del pie de cada idioma) en 32 entradas: Petróleo y poder (6), El Orinoco de los misioneros (20), El Dorado (6). Muestra «entrega N de M», anterior, siguiente y enlace a la etiqueta de la serie. Falta la serie colonial (Crónica I, II y la entrega índice).
+- Fallo técnico hallado y reparado: «Crónica IV · El Dorado · Los Welser» tenía el bloque EN anidado dentro del ES (al cambiar a inglés se escondía todo) y al ES le faltaban fuentes y cierre. Se le puso pie ES con la misma lista de fuentes y se cerró el `<div>`. Revisadas las 66 entradas: no hay más casos.
+- Regla: tras publicar, comprobar con DOMParser que `div.sl-v[lang=en]` NO está dentro de `div.sl-v[lang=es]` y que cada idioma tiene su pie.
