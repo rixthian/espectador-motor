@@ -128,3 +128,9 @@
 - Crónica 19 (Gumilla): ingreso a la Compañía 13-jun-1704 (Diccionario de Historia de Venezuela, Larramendi/Polígrafos, Centro Gumilla); biografiasyvidas y Mienciclo dan 1702. Texto, cronología y nota metodológica en ES+EN; la discrepancia queda dicha.
 - El mango en Venezuela: «17 de mayo de 1913» -> 17 de abril (DHV, entrada Linares Alcántara: exilio en abril de 1913; el día 17 sale de Wikipedia, Delgado Chalbaud, pendiente de fuente académica). La lista de fuentes no traía NADA del episodio de 1913: se añadió DHV y se avisó de lo que falta (Regina y el diálogo de los mangos sin fuente documental). Pendiente: buscar fuente académica de ese episodio.
 - Pendientes de la tabla de la auditoría aún sin verificar: 12 café (2.592 vs 2.560 sacos, FNC), 29 (Banco Comercial, marzo 1883), 30 (primera emisión BCV), 27 (emisión 31-dic-1812), 40 (fechas Gil Fortoul, Montenegro, El culto a Bolívar), 33 (Santillana/Sailer, «cuatro meses»), 51, 55, 44, 1 (Congreso de Panamá), 10, 20, 23, 47.
+
+## Café 1835 (3-dic-2026)
+- Post «Una semilla sin pasaporte» (1823790713715422230): la cifra de la primera exportación (Cúcuta, 1835) ya no se da como dato único.
+- Fuentes: cafedecolombia.com (FNC, sitio oficial) confirma 1835 y la aduana de Cúcuta, sin cifra. Portafolio: 2.560 sacos. Semana: unos 2.592 («se cree», habla de producción). Un estudio de la CUN da otra cifra (250 sacas de 15.625 kg, destino Venezuela). Destino también varía (Portafolio dice Estados Unidos).
+- Wikipedia no se usó como autoridad. Registro aduanero original: no visto. Pendiente: fuente académica primaria (Palacios, «El café en Colombia»).
+- Aplicado en ES, EN, línea de tiempo y datos del mapa. Verificado por feed.
