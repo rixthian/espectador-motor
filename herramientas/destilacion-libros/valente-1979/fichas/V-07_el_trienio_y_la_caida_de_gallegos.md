@@ -44,4 +44,4 @@ La Patilla, Caracas Chronicles, Aporrea, un PDF de *Diario de los Andes*, Wikipe
 ## Puertas pendientes
 Acta Constitutiva de la Junta (Cervantes Virtual: error al abrir); Decreto 216 y Estatuto Electoral 1946 (*Recopilación de Leyes y Decretos* t. LXIX-LXX); Constitución 1947 (Mariñas Otero; Brewer-Carías); Gaceta Oficial 22.507; Betancourt, *Venezuela: política y petróleo*; Consalvi (documentos del 24-nov); Godio, *El movimiento obrero venezolano* t. 3 (archive.org); FRUS 1951 vol. II completo; CIA Reading Room (informe sobre el trabajo en la zona del Lago, 14-mar-1949; resumen del 6-may-1950); decreto de disolución de la CTV y de sindicatos petroleros; fecha de la ilegalización de AD.
 
-## Título elegido: pendiente de que Rodolfo apruebe (ver esquema).
+## Título elegido (3-dic-2026): «Entre dos golpes: el primer voto de todos y el fin del trienio (1945-1948)».
