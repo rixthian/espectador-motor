@@ -98,3 +98,8 @@
 - Cifra del voto del artículo 5: 104 (AD) + 2 (Cruzada Cívica Nacionalista) contra 94 = 106 a 94. Sumar siempre las partes antes de repetir una cifra de una sola fuente.
 - Cuando el generador de IA no está disponible (cuota ZeroGPU), se dibujan ilustraciones propias con código (art_p6.py: cabezal de pozo, tanques, corte del subsuelo) y el pie dice «Ilustración propia, hecha con código».
 - Actualizar un post ya publicado: editor Blogger → vista HTML → CodeMirror.setValue desde jsdelivr (_tmp/post_p6.html@commit) → Update → verificar en el feed y con scroll (imágenes lazy).
+
+## Hotfix 3-dic-2026 (auditoría externa, verificada antes de aplicar)
+- Corregidos en vivo (ES+EN, verificados por feed): Nogales Bey murió 10-jul-1937; Caulín franciscano (Crónica 1); «Tratado de El Pardo» (Crónicas 8 y 20); Manuel Taborda (no Rafael) en «La ley que nadie retiró»; quitado el nº de Gaceta 5.152 como Ley del Trabajo 1936 en «Sembrar el petróleo» (5.152 Ext. es la reforma de 1997; en «La ley que nadie retiró» se usa bien, como artículo derogatorio de la LOT).
+- Pendiente: nº real de la Gaceta de la Ley del Trabajo de 1936; fecha de disolución de la CTV (artículo 64 «Entre dos golpes») sin fuente clara aún; resto de la tabla de errores urgentes de la auditoría.
+- Regla nueva antes de publicar: dos fuentes por fecha o nombre, página por dato, Wikipedia no cuenta como autoridad, ninguna imagen repetida.
