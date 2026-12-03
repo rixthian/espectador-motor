@@ -8,7 +8,7 @@ for y in range(H*S):
     k=y/(H*S); d.line([(0,y),(W*S,y)],fill=(int(24-6*k),int(34-8*k),int(72-18*k)))
 gold=(214,176,86); cream=(250,244,226)
 d.rectangle([18*S,18*S,(W-18)*S,(H-18)*S],outline=gold,width=2*S)
-im=Image.open('/home/claude/work/motor-aa/imagenes/petroleo/bandera-1976.webp').convert('RGB').crop((300,0,1030,864))
+im=Image.open('/home/claude/work/motor-aa/imagenes/petroleo/cabezal-1976.webp').convert('RGB').crop((330,0,1206,864))
 ph=480; pw=round(im.width*ph/im.height)
 im=im.resize((pw*S,ph*S),Image.LANCZOS)
 x0,y0=880-pw//2,92; pad=11
@@ -16,7 +16,7 @@ d.rectangle([(x0-pad)*S,(y0-pad)*S,(x0+pw+pad)*S,(y0+ph+pad)*S],fill=(176,138,50
 d.rectangle([(x0-pad+4)*S,(y0-pad+4)*S,(x0+pw+pad-4)*S,(y0+ph+pad-4)*S],fill=(243,220,152))
 d.rectangle([(x0-3)*S,(y0-3)*S,(x0+pw+3)*S,(y0+ph+3)*S],fill=(120,88,28))
 bg.paste(im,(x0*S,y0*S))
-cap="Ilustración simulada con IA"
+cap="Ilustración propia"
 fc=f(R,15); cw=d.textlength(cap,font=fc)/S
 d.text(((880-cw/2)*S,(y0+ph+pad+10)*S),cap,font=fc,fill=(200,200,215))
 avail=x0-pad-60-26

@@ -125,7 +125,7 @@ def camino76(es):
          (date(1975,3,11),'11 mar 1975','Proyecto del Gobierno','Government bill',-1,1,DG),
          (date(1975,5,7),'7 may','Subcomisión: Pérez Alfonzo','Subcommittee: Pérez Alfonzo',1,1,DG)]
     t1=[(date(1974,1,1),'1974'),(date(1975,1,1),'1975')]
-    ev2=[(date(1975,7,9),'9 jul','Voto del art. 5: 104 a 94','Vote on art. 5: 104 to 94',-1,1,RED),
+    ev2=[(date(1975,7,9),'9 jul','Voto del art. 5: 106 a 94','Vote on art. 5: 106 to 94',-1,1,RED),
          (date(1975,8,21),'21 ago','Sanción del Congreso','Congress sanctions',1,1,DG),
          (date(1975,8,29),'29-30 ago','Ley y decreto 1.123','Law and decree 1,123',-1,2,RED),
          (date(1975,10,13),'13 oct','Oferta formal','Formal offer',1,1,DG),
