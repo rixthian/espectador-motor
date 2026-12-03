@@ -158,3 +158,10 @@
 - Aplicado en ES y EN, con atribución del 24 de marzo al Banknote Book. Verificado por feed.
 - Pendiente de revisar en el mismo párrafo: Banco de Carabobo «diciembre de 1883» frente a 11-ago-1883 (actualidad-24, fuente débil); «Banco de Maracaibo emitió desde 1883» sin fuente vista.
 - Pendiente: acta o Gaceta de la fundación del Comercial (fuente primaria).
+
+## Audit 30: primera emisión del BCV y fecha de creación (3-dic-2026)
+- «El bolívar que valía» (4621630212924382480) ya traía corregido: primeros billetes de 50, 100 y 500 Bs, fechados en diciembre de 1940. Verificado: el 500 dice «FECHA DIC.» (Numisquare); el BCV, citado por Pulzo, da el 6-dic-1940 para el 500 (fuente secundaria). El 10 Bs es de 1945 (19-jul-1945) y el 20 Bs de 15-feb-1941 (Catálogo Numismático de Venezuela). Sin cambios en ese post.
+- Hallazgo: «Un nombre para el dinero» (3157914765545746198) decía que el BCV se creó el 13-jul-1939 (infobox y cuerpo: «el Congreso creó…, existió desde el 8 de septiembre»). Sin fuente para el 13 de julio.
+- BCV (notas a los estados financieros 2019): creado por la Ley del 8-sep-1939, inicia operaciones el 15-oct-1940. Catálogo Numismático de Venezuela da 7-sep-1939 (discrepancia de un día; no se usa). Inauguración formal 1-ene-1941 (columna de Cacique, La Patilla).
+- Aplicado en ES y EN: 8-sep-1939 (ley) y 15-oct-1940 (operaciones). Verificado por feed. Alineado con «El bolívar que valía».
+- Pendiente: Gaceta Oficial n.º 19.974 (aparece en dos fuentes, no vista la Gaceta); si el 13-jul-1939 fue una sanción del Congreso, falta el documento.
