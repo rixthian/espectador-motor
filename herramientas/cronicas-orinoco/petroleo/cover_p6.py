@@ -16,7 +16,7 @@ d.rectangle([(x0-pad)*S,(y0-pad)*S,(x0+pw+pad)*S,(y0+ph+pad)*S],fill=(176,138,50
 d.rectangle([(x0-pad+4)*S,(y0-pad+4)*S,(x0+pw+pad-4)*S,(y0+ph+pad-4)*S],fill=(243,220,152))
 d.rectangle([(x0-3)*S,(y0-3)*S,(x0+pw+3)*S,(y0+ph+3)*S],fill=(120,88,28))
 bg.paste(im,(x0*S,y0*S))
-cap="Ilustración propia"
+cap="Ilustración simulada con IA"
 fc=f(R,15); cw=d.textlength(cap,font=fc)/S
 d.text(((880-cw/2)*S,(y0+ph+pad+10)*S),cap,font=fc,fill=(200,200,215))
 avail=x0-pad-60-26
