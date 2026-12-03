@@ -134,3 +134,11 @@
 - Fuentes: cafedecolombia.com (FNC, sitio oficial) confirma 1835 y la aduana de Cúcuta, sin cifra. Portafolio: 2.560 sacos. Semana: unos 2.592 («se cree», habla de producción). Un estudio de la CUN da otra cifra (250 sacas de 15.625 kg, destino Venezuela). Destino también varía (Portafolio dice Estados Unidos).
 - Wikipedia no se usó como autoridad. Registro aduanero original: no visto. Pendiente: fuente académica primaria (Palacios, «El café en Colombia»).
 - Aplicado en ES, EN, línea de tiempo y datos del mapa. Verificado por feed.
+
+## Mango / Delgado Chalbaud: fecha del arresto (3-dic-2026)
+- Post del mango (1460521620956540894): el cuerpo dice 17 de abril de 1913 (escena de Tirado y el coche). Esa fecha viene de la biografía en Wikipedia.
+- Dos columnas de José Luis Farías en La Patilla (ago-2025) fechan el arresto el 17 de mayo de 1913. Son columnas de opinión, no fuente académica.
+- Otras fuentes consultadas (Aporrea, La Patilla/Perozo, Wikipedia en inglés, prabook) dicen solo «1913», sin día ni mes.
+- Corrección de una nota anterior: no logré reproducir en esta sesión el apoyo de Correo de Lara/El Impulso al 17 de abril. No se cita como confirmación.
+- Aplicado: la nota de fuentes (ES y EN) declara la discrepancia. El texto del cuerpo NO se tocó; pendiente decidir con Rodolfo si se suaviza la fecha.
+- Pendiente: fuente académica (Boletín de la Academia Nacional de la Historia, Capriles Méndez 1991, Pocaterra).
