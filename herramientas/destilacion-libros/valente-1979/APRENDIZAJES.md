@@ -760,3 +760,23 @@ Lecciones:
 - Si dos fechas chocan, buscar el texto primario impreso (aquí, el decreto de 1767 en biblioteca digital) antes de escribir «no hay explicación».
 
 Pendientes (Cr9): Humboldt (47 indios, un matrimonio en 32 meses, interregno de 18 años, franciscanos desde 1785) sigue atribuido y sin ver el original; Concordia de 1734/1736, los 22 expulsados y el 4/8 de agosto en La Guaira vienen de Rey Fajardo, sin archivo propio; Dominus ac Redemptor 21 de julio de 1773 no se recontrastó; Pombal 1755/1758 queda como tesis de Rey Fajardo; Cabruta 1774/1781 solo de Polar.
+
+## Auditoría 69 — Crónica 10 (Los huesos de Ataruipe)
+
+Fuente base: Humboldt, Personal Narrative, vol. II, trad. Ross (Gutenberg 7014); el original francés no se pudo ver.
+
+Confirmado con Humboldt (Ross): fundación de Atures por Francisco González en 1748; 47 indios en 1800 y un solo matrimonio en 32 meses; lámpara de plata; 20-30 mil cabezas de ganado, Paso del Ganado, interregno de 18 años, desaparición del ganado desde 1795; cerca de 600 esqueletos; varios cráneos, un niño y dos adultos; cráneo en la obra de Blumenbach; naufragio con fray Juan González; tesoro: Audiencia de Caracas, gobernador en Angostura, 150 leguas, San Borja; tumbas de ≈ un siglo; comparación con los guanches.
+
+Correcciones:
+1. Gili 1767. Humboldt cita a Gili en una nota: en su tiempo no quedaban más de unos veinte atures en el raudal (tomo I, p. 334), y después los militares de la expedición de límites decían haber hallado otra tribu al este de La Esmeralda. NO dice que en 1767 existieran «las últimas familias». Corregido en Parte VI, Mitos y Línea de tiempo (ES+EN).
+2. Cifra de Solano (320). Las traducciones inglesas (Ross; Williams 1821; Enciclopedia Católica) dan 320; otras versiones en español dan 520 o 620. Se añadió el aviso en la nota de método. Falta el original francés.
+3. Retrato de Stieler: «a los 74 años» pasa a «73 o 74» (Humboldt nació el 14 de septiembre de 1769; el cuadro se fecha solo por el año).
+4. Tenerife: «diez meses antes» pasa a «casi un año antes» (junio de 1799 a fines de mayo de 1800).
+5. Gili/Gilij: se aclara que es Filippo Salvatore Gilij, el de la Crónica 5.
+
+Lecciones:
+- Una nota al pie citada no equivale a la frase que uno resume: copiar lo que dice la nota, no lo que sugiere.
+- Cuando dos traducciones dan cifras distintas, atribuir cada cifra a su edición y decir que falta el original.
+- Un retrato fechado solo por año no permite dar la edad exacta.
+
+Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localizado en el pasaje leído); «casi seguro Zea» (inferencia ya marcada); el mapa de Petermann (15-16 de abril, 31 de mayo); Riris 2017 («más de medio siglo», solo resumen); fecha de «hacia 1756».
