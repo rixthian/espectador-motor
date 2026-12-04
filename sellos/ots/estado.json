@@ -244,6 +244,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-12-03T17:25:35Z",
+   "feed": "https://web.archive.org/web/20261203172538/https://www.eedh.us/feeds/posts/default/5591854179139664505?alt=json",
    "h": "sha384-fYETvu6IlMbMN42ye/xWhzcmY+4BOrEQuMBZSEcGgx7RpaTmC60ggCodkian/Pt4",
    "url": "https://web.archive.org/web/20261203172535/https://www.eedh.us/2026/10/la-espada-de-oro-bolivar-y-catorce-anos_5.html"
   }
@@ -343,32 +344,42 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
  },
  "/2026/11/cronica-1-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:32Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-NCLfYKjyu/BSdmq2HQaS/36zoQdU4cez/bXIPJATXK7oC9FX8ERW3GrYTWx0ouXn",
   "id": "a713697139b21dd8102f3b2c",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:11Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pa713697139b21dd8102f3b2c",
    "n": 116
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-10-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:36Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-wD8qi1uP7DK2pVsh6TiITRmVOl5U2BRgOZDcEgknsMRtQKE1ZIOgbTYJmODKUdvc",
   "id": "4ce2984d9b06edbb5eb4ed6a",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:15Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p4ce2984d9b06edbb5eb4ed6a",
    "n": 114
   },
   "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6",
   "wayback": {
    "fecha": "2026-12-03T17:28:10Z",
    "h": "sha384-wD8qi1uP7DK2pVsh6TiITRmVOl5U2BRgOZDcEgknsMRtQKE1ZIOgbTYJmODKUdvc",
@@ -376,46 +387,66 @@
   }
  },
  "/2026/11/cronica-11-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:40Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-y6BUg6pgY31Wv9qa4sSe3MRatwZRWiq0wQduwT0vNpGapp8+1GgPqubKNY5PjPhI",
   "id": "90ff8e8049bb9da3c2b22125",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:19Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p90ff8e8049bb9da3c2b22125",
    "n": 118
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6",
+  "wayback": {
+   "fecha": "2026-12-04T09:51:23Z",
+   "h": "sha384-y6BUg6pgY31Wv9qa4sSe3MRatwZRWiq0wQduwT0vNpGapp8+1GgPqubKNY5PjPhI",
+   "url": "https://web.archive.org/web/20261204095123/https://www.eedh.us/2026/11/cronica-11-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-12-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:44Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-jHG6ixobbQsTbiuMWBb/iXr0YTFq26ZwH8UARHdTSaTjXt39nC+CsnK8ejZZKbKw",
   "id": "4392c234f18fb15e9d2ec6c9",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:22Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p4392c234f18fb15e9d2ec6c9",
    "n": 110
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-13-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:47Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-SuRXlKtGx+Vk90WsJXbZmAH4Md/qG4556zIBFs90izlNdJMrWFm+XzbVaBE98tH5",
   "id": "30da1ed7481292444d6489f2",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:29Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p30da1ed7481292444d6489f2",
    "n": 100
   },
   "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6",
   "wayback": {
    "fecha": "2026-12-03T17:31:22Z",
    "h": "sha384-SuRXlKtGx+Vk90WsJXbZmAH4Md/qG4556zIBFs90izlNdJMrWFm+XzbVaBE98tH5",
@@ -423,214 +454,284 @@
   }
  },
  "/2026/11/cronica-14-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:51Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-/7zMD7khuTTInx9babdCach5g5S9418hhFM20PuUVqn8UW1K+BWSz1YxXkZTyWmK",
   "id": "3872de7d47c3afe2a3e73038",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:36Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p3872de7d47c3afe2a3e73038",
    "n": 106
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-15-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:55Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-HXAmChDOnNeb71WOeoW27CzhK24K8X2uy7eMtP41ooOl7JsrtV7PDy9VXUgsFeVZ",
   "id": "771317663a0e03d5cd2f4287",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:39Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p771317663a0e03d5cd2f4287",
    "n": 102
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-16-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:21:59Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-nVVkxG7ELE33VRp9Xw6mpWpCpixqoHS+WbbvvKdKT326F+sYL3F0DvSpKoAzHY0p",
   "id": "70d29187d0a4fb2c7118003e",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:46Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p70d29187d0a4fb2c7118003e",
    "n": 98
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-17-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:03Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-FNnt8umsWi4c2cpG+PWU4uf0xb+LasP0NmjJQ1TExKIcPAfbH23UIUJsDepniz22",
   "id": "5ece93b36b22c9475be00ff0",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:50Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p5ece93b36b22c9475be00ff0",
    "n": 120
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-18-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:07Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-TKbHcgcfeZStb6Q320elqkJhd4Qfq5V6RQZtT1VR9pX1acpiega2bxFdJQX38SM1",
   "id": "8688d6b7c94b880e3d8dedd0",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:23:54Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p8688d6b7c94b880e3d8dedd0",
    "n": 136
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-19-el-orinoco-de-los-misioneros.html": {
-  "enviado": "2026-12-03T17:22:12Z",
+  "enviado": "2026-12-04T09:44:24Z",
   "estado": "pendiente",
-  "h": "sha384-wIxWRYOF2NlO2qunkZkUQCkFqLsQNcyMO04pG6ufvzTJK/4GU9L49LQuoW7ghwBb",
-  "id": "352b8faeebe384305ff771c1",
+  "h": "sha384-u6jenTMOfV06OnD0HJFS0Y8snYooqpS0Q9UP4NGNfxtmYeRQfYwnmLAoyx27BwuA",
+  "id": "6dfe00e128190575211f8e0b",
   "p": {
    "coincide": true,
-   "enviado": "2026-12-03T17:23:58Z",
+   "enviado": "2026-12-04T09:46:14Z",
    "estado": "pendiente",
-   "id": "p352b8faeebe384305ff771c1",
+   "id": "p6dfe00e128190575211f8e0b",
    "n": 154
   },
   "sello": "2026-12-03"
  },
  "/2026/11/cronica-2-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:17Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-NslXJ3+A7HbMb46y12UQdaYGgWwD6W2WUnV2OBXKHl4ChVFW0t5d0jUfH51S71yn",
   "id": "e688b5511c1b338258665bad",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:02Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pe688b5511c1b338258665bad",
    "n": 111
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-20-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:20Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-gDNJnWvFVVFmEEQ+gtEopA+n9fRcsSs3EQ7B3qQf8V1FgRVr1yaxkPGWIXUA46QP",
   "id": "9886dfe46bcf0e23696f9941",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:06Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p9886dfe46bcf0e23696f9941",
    "n": 154
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-3-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:24Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-XIibMQDB3OlNM3uFOdBgOCEyUlSLgCyy1+oK2oIs+PP9e4vwYFOe8t5g9bhgPsSF",
   "id": "dd5e53e80f63f7f74cf87f51",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:10Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pdd5e53e80f63f7f74cf87f51",
    "n": 124
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-4-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:27Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-hP8jjnktKzfVPNGtprukdZgqBLu4C08Dej/NFXi8Z/y83mjgo0GB5mwIiu/35BOZ",
   "id": "66d03eed861151b284c4f2d1",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:15Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p66d03eed861151b284c4f2d1",
    "n": 114
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-5-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:30Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-cCbb/PMkFEHS/2kHnPTO/3LZEF+3dmcEQvgjCo3mJfeAgstUh9fW2ufojLeJxThe",
   "id": "0ef6ea1982cf86069485a7c7",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:19Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p0ef6ea1982cf86069485a7c7",
    "n": 145
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-6-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:34Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-FZnQkHnjzEoO4YzX1UbA+XmtCGmUUhEuBjviPh/jjCxGysRlp81swwNbSGI99lrY",
   "id": "a50492b1b51ef9763c46b57a",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:22Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pa50492b1b51ef9763c46b57a",
    "n": 126
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/11/cronica-7-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:37Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-KP8LavFqn3EjyTuCIL0VZzwrJeowYWXfEBFDZvFgw/+lPT0qWlK29gzwJ0wAcFSD",
   "id": "ebf2755ef2780592e6a8137c",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:27Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pebf2755ef2780592e6a8137c",
    "n": 114
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-8-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:40Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-YGwCDeAuHfsDdlPi7KjHRAqcojTRvW7g/vEA/vAZElfLAMwDejr20qqy63orjPW6",
   "id": "e66c56339e5da33b8680b604",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:31Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pe66c56339e5da33b8680b604",
    "n": 122
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-9-el-orinoco-de-los-misioneros.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:45Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-EK9v8Jx56kJogOp6Zwc++jISoxUfgB8qQ74eQ9NHxPUaJx161+zEkoL0pZ25stKy",
   "id": "21408547061dfe5d90812756",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:36Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p21408547061dfe5d90812756",
    "n": 142
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/11/cronica-ii-pagar-mas-por-no-ser.html": {
   "bloque": 978119,
@@ -1032,23 +1133,18 @@
   "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7"
  },
  "/2026/11/quien-escribio-venezuela-cuatro-siglos.html": {
-  "bloque": 978121,
-  "enviado": "2026-11-29T21:54:33Z",
-  "estado": "bitcoin",
-  "fecha": "2026-11-29T22:25:27Z",
-  "h": "sha384-lL91n3zfVQkFMFAKQNyvkABVYSjXDriVIxd2YJhk7eoV9jAUnyhTa0dkh/SgdPZs",
-  "id": "04c7a78ff9e9441115b6d702",
+  "enviado": "2026-12-04T09:45:08Z",
+  "estado": "pendiente",
+  "h": "sha384-DchW4NARfNbH6I4jQGhPSjzkNetKr3p1adMU3OE6DZtuG8u4RPPrMfPEez4VCK+5",
+  "id": "a20b255fafa607d6349f7af7",
   "p": {
-   "bloque": 978216,
    "coincide": true,
-   "enviado": "2026-11-30T15:28:33Z",
-   "estado": "bitcoin",
-   "fecha": "2026-11-30T17:26:02Z",
-   "id": "p04c7a78ff9e9441115b6d702",
+   "enviado": "2026-12-04T09:46:57Z",
+   "estado": "pendiente",
+   "id": "pa20b255fafa607d6349f7af7",
    "n": 132
   },
-  "sello": "2026-11-28",
-  "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7"
+  "sello": "2026-12-03"
  },
  "/2026/11/sellos-de-un-pais-partido-el-vapor-la.html": {
   "bloque": 978121,
@@ -1127,87 +1223,117 @@
   "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
  },
  "/2026/12/el-dia-que-el-dueno-tomo-el-negocio-1.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:49Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-awyXBWFCa+i0qAExflTd5xSLfvuTz8o0ZsW40F+NznYMEUVKfqyPR+KYcwqbzpE+",
   "id": "2ee74a19aa88e355fc9788da",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:40Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p2ee74a19aa88e355fc9788da",
    "n": 192
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/12/entre-dos-golpes-el-primer-voto-de.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:52Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-N/bXASrLqjO8js0+4wnJWAfQDSDDDX/JgnhvZHBhsXIPFELwbfMMMZtSmGyq8YDm",
   "id": "1606bfcba1ad32caf20f585d",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:45Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p1606bfcba1ad32caf20f585d",
    "n": 178
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/12/hagan-ustedes-las-leyes-gomez-y-la.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:55Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-r5K9ApV1MK4LVUg6kdE2aPGa4Aec/zuLzqs5wVgsQn7bNi6fma4xhjIF2mHUUVvh",
   "id": "0227e80f4c3b063fab0d15d0",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:48Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p0227e80f4c3b063fab0d15d0",
    "n": 259
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/12/la-ley-que-nadie-retiro-la-ley-del.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:22:59Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-EwXgbfpzkT2NecO/D750o8pKD8iOxrl4eyERv1SyshrG1I8BdodI1DAF+1JzT9Bf",
   "id": "c62c89c30da8b1586d17af7d",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:52Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "pc62c89c30da8b1586d17af7d",
    "n": 147
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  },
  "/2026/12/sembrar-el-petroleo-cuarenta-anos-de.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:23:02Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-GS6xIzrMk5waBYgSJ5+qRL3Pu8fhf8BzavwGMAsH69HmlneECqY/MAkztYtwhQ/q",
   "id": "4f5137ee94d963048e893134",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:55Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p4f5137ee94d963048e893134",
    "n": 136
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
  },
  "/2026/12/tres-intentos-y-una-firma-1958-el-ano.html": {
+  "bloque": 978651,
   "enviado": "2026-12-03T17:23:07Z",
-  "estado": "pendiente",
+  "estado": "bitcoin",
+  "fecha": "2026-12-03T17:38:08Z",
   "h": "sha384-zJ1QAYrmMh22nXpJAJEskxNZBKiiNP//t4PlZ6vqZizLcyd0tsua1sDNUVi2/C7w",
   "id": "33bda511aad9674edbbf0639",
   "p": {
+   "bloque": 978651,
    "coincide": true,
    "enviado": "2026-12-03T17:24:59Z",
-   "estado": "pendiente",
+   "estado": "bitcoin",
+   "fecha": "2026-12-03T17:38:08Z",
    "id": "p33bda511aad9674edbbf0639",
    "n": 194
   },
-  "sello": "2026-12-03"
+  "sello": "2026-12-03",
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
  }
 }
