@@ -347,3 +347,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Lo visto: Wikipedia cita a Mercedes C. de Pardo, «Monedas venezolanas» (BCV, 1961) para 1879 y 1886. Es la fuente a buscar. onlinecoin.club repite el texto de la ley de 1887 y la de 1918 (24-jun-1918, 290,323 mg), pero es una página de catálogo, no el original.
 - No se encontró en esta sesión una fuente libre para 16-oct-1886 con día (solo Wikipedia/Pardo); La Patilla (Perozo Padua, 2022) confirma la inauguración por Guzmán Blanco, sin fecha visible en el fragmento.
 - Pendiente: Pardo (BCV), Gaceta Oficial de 1879 y 1887, historia del BCV.
+
+## Audit 25b: billetes de 2 reales en «Pena de muerte al falsificador»
+- El post decía «23 de noviembre» sin fuente. El texto del Standard Catalog (visto solo de segunda mano, vía Wikipedia «Venezuelan peso») y el blog tedejo2 dan el 27-nov-1811: suplemento que autorizaba 20.000 pesos en billetes pequeños de cartón de 2 reales.
+- Memorias de Venezuela no da fecha. Mondolfi Gudat (BANH 359, 2007) confirma 27-ago, 25-oct y 18-nov-1811 y no menciona los billetes de 2 reales.
+- Corregido en ES y EN: se muestra el 27 con su fuente y se marca el 23 como por confirmar. Wikipedia fuera de la lista de fuentes; el Standard Catalog queda como «no consultado directamente».
+- Pendiente: ver el Standard Catalog (Krause) o la Gaceta de Caracas de noviembre de 1811 para cerrar la fecha.
+- Aprendido: el post usa primera persona («Yo me quedo con esa cautela», «las fuentes que consulté»), contra la voz neutra; revisar en la fase de estilo.
+- Lista de control para próximas crónicas: ver CHECKLIST-ANTES-DE-PUBLICAR.md.
