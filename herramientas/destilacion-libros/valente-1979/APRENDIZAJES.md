@@ -960,3 +960,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - «p. 12» de Williams vol. V (320 vs 520 indios en Atures): no se pudo cotejar; los PDF encontrados eran otro volumen. Sigue como pendiente declarado en el texto.
 - La Guaira 4 u 8 de agosto de 1767: sigue siendo Rey Fajardo vs. registro del Archivo; no hay documento nuevo.
 - Lección: cuando una entrada de diccionario aparece solo en extracto, la versión completa suele resolver el «no pudimos resolverlo»; antes de dejar un pendiente, leer la entrada entera.
+
+## Auditoría 93 — Crónica 2 (raudales de Atures y Maipures)
+- Caulín leído en su propio texto (BNV, Colección Bicentenario, libro I cap. X): responde a Gumilla («ya nos ha hecho la experiencia vér lo contrario»), dice que hoy se pasan a la vela en verano, lo atribuye a la erosión, y piensa que las embarcaciones de Gumilla eran piraguas de indios. La frase de los nueve champanes NO apareció en los fragmentos leídos: la cifra sigue viniendo vía Humboldt.
+- Original francés de Humboldt (Voyage aux régions équinoxiales, t. II, 1819; OCR imperfecto): la nota lee «1~43» (1743 con el 7 dañado) y nueve grandes champanes. El 1743 es de Humboldt o de su imprenta, no de los traductores. El mismo texto da 1756 para Solano en otros pasajes. Página de Caulín ilegible en el OCR; se mantiene p. 72 de las traducciones.
+- Humboldt en francés confirma 320 indios en Atures en tiempos de Solano y un solo matrimonio en 32 meses (el «520» de Alvarado parece error de traducción). Pendiente: pequeña corrección en Cr9.
+- Lección: abrir la fuente primaria cambia "no vimos el original" por una frase comprobada; marcar siempre qué parte sigue sin verse.
+- Pendiente Cr2: frase exacta de los nueve champanes en Caulín; número de página.
