@@ -865,3 +865,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Viaje a Guayana: el RJB dice llegada a Santo Tomé el 29-abr-1755; el diccionario Polar dice salida por tierra el 23-abr y llegada «en mayo». No coinciden: anotado en el texto, sin resolver.
 - Muerte: 22-feb-1756, San Antonio del Caroní (RAH, Polar, BnF, SBL, Yacambú). Sin discrepancia.
 - Lección: cuando una bandera dice «9/10/11» y solo aparece una fecha, no se inventa el resto: se cierra la bandera diciendo qué fuentes se consultaron y que no hay otra.
+
+## Auditoría 80 — Crónica 2 (el 1743 de Humboldt/Caulín)
+- Hallazgo: la nota de Humboldt sobre Caulín dice «en 1743» el éxito de la expedición de Solano en la traducción inglesa de Williams (1821) Y en la española de Lisandro Alvarado (1942, tomo IV, libro VII, cap. XX, nota 34). Como dos traducciones independientes coinciden, no es un desliz de traductor: viene del texto francés que ambas siguieron (Humboldt o imprenta). No vimos el original francés.
+- Humboldt escribe 1756 en otros pasajes; los documentos de la expedición fechan el paso el 28-03-1756. Seguimos 1756.
+- Corregido en ES+EN: texto, mitos y verdades, y línea de fuentes (edición digital 1942, solo para el 1743 y las nueve embarcaciones).
+- Pendiente: ver el texto propio de Caulín (PDF Cenal, Colección Bicentenario Carabobo 134) y la edición francesa.
+- Lección: antes de culpar a «la traducción», comparar dos traducciones; si coinciden, el origen está en el original.
