@@ -808,3 +808,8 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 **Lecciones:** cuando una fuente (Treccani) y otra (RAH) discrepan en un día exacto, se atribuye cada una y no se elige en silencio; una traducción «de la obra» hay que precisar de qué tomos; una fecha de llegada a un lugar no es la fecha de un decreto.
 
 **Pendiente Cr5:** el año del hallazgo arawak (1782 el año del tomo, 1783 según Oxford y Wikipedia); página 208 y páginas 210-211 sin cotejar en el ejemplar; los cinco manuscritos según Hervás; Mooney 1912 (hacia 1840); fecha de salida de Cádiz (Zarco habla de abril de 1741 hacia Sevilla); Key (cita de 1997 vista vía Pérez, no en el original).
+
+## Auditoría 72 — Crónica 16 (Centurión)
+- Hallazgo: el texto decía «el capítulo 1» y «el capítulo anterior» para referirse a la Crónica 15. Ese «capítulo 1» es de la subserie Caura (Cr15 = «Caura, capítulo 1»; Cr16 = «Caura, capítulo 2»). Un lector puede confundirlo con la Crónica 1 (Gumilla, 1741).
+- Corrección (ES+EN, 8 cambios): ahora dice «la Crónica 15 (Caura, capítulo 1)» / «Chronicle 15 (Caura, chapter 1)» en las cuatro referencias. Comprobado en el feed: cada texto nuevo 1 vez, cada texto viejo 0, sl-pie 2, sl-v 2.
+- Lección: las referencias cruzadas se escriben con el número de la serie (Crónica N), nunca con el número de la subserie. Si hace falta, se añade la subserie entre paréntesis.
