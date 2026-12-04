@@ -834,3 +834,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Corrección en el blog (ES+EN): ficha, «En un minuto», nota de método y fuentes ahora muestran ambas cifras con su fuente; se mantiene 320 marcado como cifra de las traducciones inglesas.
 - Lección: ante una cifra de Humboldt, citar siempre la traducción usada; las traducciones difieren entre sí. No elegir una en silencio.
 - Pendiente: revisar la Crónica 9 por coherencia con 320/520; fechas de Petermann (15-16 abril, 31 mayo) y «hacia 1756» siguen como están, atribuidas a Humboldt/Petermann.
+
+## Auditoría 76 — Crónica 9 (coherencia 320/520)
+- La Cr9 decía «una fuente secundaria nos había dado 520, y la corregimos». Tras la Auditoría 75 eso era inexacto: 520 es la cifra de la traducción española de 1942 (BVC, tomo IV); 320 es la de las inglesas.
+- Corregido ES+EN: se dan las dos cifras con su traducción, se aclara que no vimos el francés, y «Ese 520 es de antes de la expulsión» pasa a «Esa cifra, sea 320 o 520».
+- Añadidas a Fuentes: Humboldt trad. Alvarado y Röhl (BVC 1942) y trad. Williams (1821, vol. V), solo para la cifra de Atures.
+- Lección: una corrección que decimos haber hecho hay que revisarla cuando aparece un dato nuevo; «corregimos» puede dejar de ser verdad.
+- Siguen abiertos en Cr9 (sin tocar): Concordia 1734/1736, 22 expulsados, desembarco en La Guaira (4 u 8 ago), Dominus ac Redemptor (21 jul 1773), Pombal 1755/1758, Cabruta 1774/1781, y la «p. 12» del tomo V inglés sin verificar.
