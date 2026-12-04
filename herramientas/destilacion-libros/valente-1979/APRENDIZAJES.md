@@ -239,3 +239,9 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - Datos que NO coinciden entre fuentes (dejados dichos en el texto): número de brillantes (Rojas 1.380; Landaeta 1.433); fecha del regalo (1, 3 y 19 de octubre de 1825 según la obra de Landaeta o la «razón» de O'Leary; el texto solo dice 1825); tomo de O'Leary (XXIII en Landaeta, 28 en Olano).
 - NO verificado: el tomo original de O'Leary (solo lo leímos citado); entrega por el coronel Salazar en Chuquisaca el 30-oct-1825 (aparece en la revista militar y en una nota de la UNELLEZ, no en el texto); no se puso en el artículo.
 - Corregido (ES+EN): lede, párrafo de descripción, pie de foto de la dedicatoria, atribución a Lima y a Chungapoma, Parte VII, pie de la placa, ficha «Documentado» y lista de fuentes (Rojas, Landaeta, Museo Nacional de Colombia, O'Leary vía Olano, BCV).
+
+## Audit 20: «El mapa que viajaba por correo» (sellos Apoteosis de Miranda, 1896)
+- Moneda: el bolívar se dividía en 100 céntimos desde 1880 (StampWorldHistory). En la imagen del sello de 50 se lee «CS» junto al valor: céntimos, no «centavos». Corregido en ES y EN (texto, pies de foto y alt).
+- Colores según Stanley Gibbons (SG 169-173, citado en The Stamp Forum, no visto de primera mano): 5 c verde amarillento, 10 c azul, 25 c amarillo anaranjado, 50 c rojo rosa, 1 B malva. El sitio filatelia.fi dice que el 25 c genuino también existe en naranja. El ejemplar de Commons del 50 c se ve rojizo anaranjado: el artículo ahora dice «de un tono rojizo anaranjado (SG: rojo rosa; el tono varía)».
+- NO verificado: catálogo Scott/ASOFILCA de primera mano; el nombre exacto del tono en Scott. 
+- Pendiente: «Wikipedia» sigue en la lista de fuentes de este artículo; reemplazar por fuentes primarias/académicas.
