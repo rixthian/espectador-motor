@@ -355,3 +355,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Pendiente: ver el Standard Catalog (Krause) o la Gaceta de Caracas de noviembre de 1811 para cerrar la fecha.
 - Aprendido: el post usa primera persona («Yo me quedo con esa cautela», «las fuentes que consulté»), contra la voz neutra; revisar en la fase de estilo.
 - Lista de control para próximas crónicas: ver CHECKLIST-ANTES-DE-PUBLICAR.md.
+
+## Audit 31: Crónica 14 (Esequibo), cifras atribuidas a Wikipedia
+- Error de atribución: el post decía que «la misma Wikipedia» daba el 94 % del laudo de 1899. La Wikipedia («Paris Arbitral Award») dice «casi el 90 %» y BBC Mundo dice 90 %. El 94 % viene de un estudio de país de EE. UU. reproducido en GlobalSecurity (que además dice decisión «3 a 2», mientras Wikipedia, BBC y Kaieteur dicen unánime). Corregido en ES+EN mostrando ambas cifras con su fuente.
+- 1814: lo firmado es el Convenio de Londres, 13-ago-1814 (Hansard, Cámara de los Comunes, 9-jun-1815). Wikipedia añade ratificación neerlandesa 20-nov-1815 (no verificada en fuente primaria). El post ahora dice «firmado el 13 de agosto de 1814».
+- Kyk-Over-Al: Wikipedia da a Joost van der Hooge; otras fuentes dan la iniciativa al capitán Groenewegen (primer gobernador 1616-24). Marcado en el texto. Pendiente: Hulsman o Netscher para resolverlo.
+- Aprendido: antes de escribir «según X», comprobar en X; una cifra vista en un sitio puede venir de otro.
+- Pendiente (serie «El Orinoco de los misioneros», crónicas 12-19): usan Wikipedia como fuente de datos (1744 Manuel Román; 1775-76 resistencia ye'kuana; Funes 1913; caudal del Caura). El post lo declara «fuente débil». Falta sustituir por estudios o documentos.
