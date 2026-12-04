@@ -418,3 +418,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Wikipedia añadida como fuente explícita «solo para señalar lo que dice», no autoridad.
 - Fechas de nacimiento: RAH diciembre 1671 (otras fuentes solo 1671). Sin cambio.
 - Pendiente: Parra León/Picón Febres de primera mano; Tesoro de noticias 1703 vs 1710; Yanes 1840 (ver otros).
+
+## Auditoría 39 (Crónica 8, «Un discípulo de Linneo en el Orinoco») — 4 dic 2026
+- Única mención de Wikipedia: la fuente «Pehr Löfling. Wikipedia (en inglés), para datos biográficos básicos». El párrafo de la Parte I copiaba su versión («el embajador de España pidió a Linneo un botánico»; «llegó a España en 1751 para aprender el idioma»; «febrero de 1754»).
+- Puig-Samper (CSIC, «La formación científica de Pehr Löfling», core.ac.uk): la iniciativa fue de Linneo; el embajador español en Suecia, Gerolamo Grimaldi, la transmitió a José de Carvajal; respuesta positiva en enero de 1751. Löfling llegó a Madrid el 20 oct 1751 (desembarcó antes en Oporto el 25 jul 1751); zarpó de Cádiz el 15 feb 1754; llegó a Cumaná el 11 abr 1754. Muerte: feb 1756 (el inventario da el 22) en San Antonio del Caroní.
+- Nacimiento: 31 ene 1729 (Puig-Samper, EcuRed, Wikipedia) frente a 20 ene 1729 (Dunér, Univ. de Lund; IK Foundation). Siempre 1729. Matrícula en Uppsala: 1745 (Puig-Samper, RAH) frente a 1743, llegada a Uppsala (Dunér).
+- Dunér/Lund (Svenska Linnésällskapets årsskrift 2006, resumen): muerte el 22 feb 1756 en San Antonio de Caroní, enterrado bajo un naranjo, 27 años. Confirma el texto.
+- Hecho: reescrita la frase en ES+EN con las fechas de Puig-Samper y la discrepancia con Wikipedia señalada; fuente sustituida; nota sobre 31 vs 20 enero. «Para aprender el idioma» se quitó: solo aparece en Wikipedia.
+- Pendiente: la entrada RAH (historia-hispanica.rah.es/biografias/26765) no se pudo leer con WebFetch; no se cita.
