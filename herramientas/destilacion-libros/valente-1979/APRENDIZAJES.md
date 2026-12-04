@@ -485,3 +485,14 @@ Corregido (ES+EN, verificado en el feed):
 Lección: un escepticismo exagerado también es un error. «Sus cifras no dicen su fuente» sonaba rigurosa, pero no se había leído el capítulo donde la dice. Antes de dudar de un autor, leer su método.
 
 Pendiente aquí: la desagregación de los 728.000 por grupos no se nombra en el artículo (no verificada grupo a grupo); «libro de 1807» (segundo libro de Depons) sin releer; los 40.000 de Caracas sin fuente primaria. Posts hermanos que citan a Depons y pueden heredar el error: «Quién escribió Venezuela» (2012842492863435305) y «Escribir América sin verla: la polémica de 1750» (8857037975167755567).
+
+## Auditoría 46 — «Crónica IV · El Dorado · Los Welser», pendientes del pie (2026-12-04)
+
+Post 7580724281788999277. Cierra los dos pendientes de la auditoría 33.
+- Fecha de llegada de Alfinger a Coro: 24 de febrero de 1529 en Wikipedia (inglés) y en sus copias (p. ej. Hispanopedia); 28 de febrero en la Fundación Polar («Welser»). Ninguna fuente primaria vista. El texto ya no dice «las fuentes dan el 24»: dice que unas fuentes, entre ellas Wikipedia, dan el 24 y la Polar el 28. La línea de tiempo añade «(el 28, según la Fundación Polar)».
+- Leyenda del cacique Mara: Wikipedia en español la presenta como mito y atribuye a Gustavo Ocando Yamarte (*Historia del Zulia*, Caracas, 1986) que esos hechos no constan en fuentes originales; sus fuentes para el relato son una web (Venezuela Tuya) y Rodríguez Díaz y Escamilla Vera (*500 años del nombre de Venezuela*, 1999). El texto pasa de «tradición que recoge Wikipedia» a «leyenda», con la advertencia atribuida. Ocando Yamarte no se ha visto: así consta en el pie.
+- Pie de fuentes: Wikipedia ya no aparece como fuente sin más. Queda marcada «solo como atribución» de la fecha del 24 y de la leyenda; «1519 imperial election» queda «solo para las cifras habituales de la elección». Los pies ES y EN comparten estas dos líneas en español (el pie EN ya estaba así de antes).
+
+Lección: una fecha que «dan las fuentes» y que solo se ve en Wikipedia y sus espejos es una sola fuente, no varias.
+
+Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häberlein/Friede para la fecha de llegada; ver a Ocando Yamarte; la cifra 850.000/543.000 de 1519 sin fuente fuera de Wikipedia (el texto ya la da como «cifras que suelen citarse»); el pie EN con líneas en español.
