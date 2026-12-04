@@ -780,3 +780,18 @@ Lecciones:
 - Un retrato fechado solo por año no permite dar la edad exacta.
 
 Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localizado en el pasaje leído); «casi seguro Zea» (inferencia ya marcada); el mapa de Petermann (15-16 de abril, 31 de mayo); Riris 2017 («más de medio siglo», solo resumen); fecha de «hacia 1756».
+
+## Auditoría 70 — Crónica 3 (Caulín)
+
+**Confirmado con fuentes:** muerte 19-nov-1802 y 83 años; llegada a Nueva Barcelona 1-sep-1742; elección de 1739; salida en dic-1741; cronista 1750; definidor 1753; hospicio hasta 1755; Surville/Muela/Ramos/Vázquez 1778; «dos veces provincial»; detalles de la fuga de 1757; cita de Gumilla y «desagraviar»; Román en 5 días; correo de 10 días frente a 50-60; laguna a 2°30′ con sus tres nombres; dieciséis pueblos; acusación de Rojas y respuesta de Parra León.
+
+**Correcciones (ES+EN):**
+1. Dek: «llegó al Orinoco a los veintitrés años» → llegó a **Venezuela** (a Nueva Barcelona en 1742; el Orinoco vino en 1754).
+2. Nacimiento: 16 o 17 de abril de 1719. Parra León cita la partida (nace 16, bautizo 20); la Real Academia de la Historia da el 17. Se atribuye cada dato a su fuente (infobox, Parte I, línea de tiempo).
+3. Muitácu: ya no se confunde con Guazaipáro. Muitácu es la casa fuerte «cerca de allí», abierta en 1752; Caulín la presenta como la primera fundación del Orinoco (no «primera franciscana»).
+4. «8 de mayo de 1656»: el día no está verificado → «mayo de 1656», «según cuenta él mismo en su obra» (se quitó «libro tercero»).
+5. Manuscrito: se quitó «se conserva en el Archivo de Indias» y la afirmación de «tres dibujos suyos». Ahora: no comprobamos dónde está el original; la Real Biblioteca guarda una copia de 1766 (II/1072); según Parra León, las tres láminas se prepararon durante la impresión.
+
+**Lecciones:** un dato de lugar (Archivo de Indias) no se afirma sin ver el catálogo; un día exacto copiado de memoria hay que verificarlo o quitarlo; «llegar a un lugar» y «llegar al río» son hechos distintos en una biografía de misionero.
+
+**Pendiente Cr3:** Civrieux / Ruiz Blanco cap. 4 (no visto en el original); «otro crítico» sin nombre; 4.500 pesos; día 8 de mayo de 1656 y libro exacto; paradero del manuscrito original.
