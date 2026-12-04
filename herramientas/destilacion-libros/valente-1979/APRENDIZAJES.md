@@ -880,3 +880,11 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Corregido ES+EN: texto, y fuente Schmidt/Pérez añadida. Wikipedia (que da 1782 y 1783 a la vez) no se usó como autoridad.
 - Pendiente: ver el tomo III original (p. 239) para confirmar el pasaje; Aikhenvald 1999 como origen probable del 1783.
 - Lección: si una cifra aparece como «hacia X» en una enciclopedia y como «X-1» en otra, buscar quién la cita primero antes de elegir.
+
+## Auditoría 82 — Crónica 3 (Caulín: 1656, 4.500 pesos, «otro crítico»)
+- Verificado en el texto propio de Caulín (edición Parra León, Colección Bicentenario Carabobo, BNV): libro III, cap. II, los ocho primeros misioneros embarcaron en Sevilla a principios de marzo de 1656 y llegaron a Cumaná el 8 de mayo de 1656 (día de la Aparición de San Miguel), gobernando Pedro de Brizuela. Dussel (Historia general de la Iglesia en América Latina, t. VII) da la misma fecha.
+- Libro III, cap. XXXI (epílogo): «los diez y seis más antiguos» contribuyen con «cuatro mil y quinientos pesos, poco más o menos» al año a la Real Hacienda, y más de doscientos al Protector. Es cifra de su época (c. 1755-59).
+- «Otro crítico» identificado: el P. Laín de Roxas, antiguo súbdito de Caulín en la provincia de Granada, citado por Fr. Atanasio López y recogido por Parra León: dudó de su cultura (pasó al Orinoco «de corista») y sugirió que la obra era del P. Borrego. Parra León responde: Borrego murió en 1758, y Laín puede ser «parte sospechosa». No vimos el texto de Laín.
+- Confirmado: Caulín cita a Ruiz Blanco una sola vez (libro II, cap. XV, p. 204, según Sarion); Civrieux lo llama paráfrasis del cap. IV de la Conversión de Píritu.
+- Pendiente: dónde está el manuscrito original de 1759; el artículo de Atanasio López.
+- Lección: «según cuenta él mismo» solo vale si lo hemos visto en su texto. Esta vez sí: libro III, cap. II.
