@@ -827,3 +827,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Galán: Perera (Procesos 41) lo llama cosmógrafo y da «noviembre de 1755» (sin día); el 28 de noviembre es de Haro. Un estudio de la Universidad Nacional de Colombia lo llama «geógrafo Juan Galán». Añadidos ambos datos y la fuente (solo fragmento visto).
 - Comprobado en el feed: cada texto nuevo 1 vez, sl-pie 2, sl-v 2. Editadas ES+EN (6 cambios).
 - Lección: una cifra de Humboldt puede aparecer dos veces con valores distintos en la misma obra; se citan ambas con su origen antes de elegir una. Los títulos de los expedicionarios varían de una fuente a otra: se atribuye cada uno.
+
+## Auditoría 75 — Crónica 10 (Ataruipe)
+- Hallazgo: la cifra de indios de Atures «en tiempo de Solano» difiere entre traducciones de Humboldt. Inglesas (Williams 1821; Ross) dicen 320; la traducción española de la Biblioteca Venezolana de Cultura (1942, tomo IV, Alvarado y Röhl; texto OCR de archive.org) dice 520. No vimos el original francés.
+- Esto explica el «520» que una fuente de segunda mano dio en la Crónica 9: coincide con la traducción española, no con las inglesas.
+- Corrección en el blog (ES+EN): ficha, «En un minuto», nota de método y fuentes ahora muestran ambas cifras con su fuente; se mantiene 320 marcado como cifra de las traducciones inglesas.
+- Lección: ante una cifra de Humboldt, citar siempre la traducción usada; las traducciones difieren entre sí. No elegir una en silencio.
+- Pendiente: revisar la Crónica 9 por coherencia con 320/520; fechas de Petermann (15-16 abril, 31 mayo) y «hacia 1756» siguen como están, atribuidas a Humboldt/Petermann.
