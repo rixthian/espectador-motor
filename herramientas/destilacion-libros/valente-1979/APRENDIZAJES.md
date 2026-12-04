@@ -896,3 +896,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Petermann: «Specialkarte von A. v. Humboldt's Reisen in Venezuela und am Orinoko-Strom», Petermanns Geographische Mitteilungen, 1869 (catálogo DIA, UPenn). Año correcto. Las fechas 15-16 abril y 31 mayo las leímos nosotros en el mapa.
 - Pendiente: censo de 1757 (278 indios, según Wikipedia; sin fuente primaria vista), original francés, Gilij I p. 334.
 - Lección: una frase «no pudimos cotejarlo» se revisa de nuevo cuando aparecen fuentes; y «hacia» se quita cuando hay fecha.
+
+## Auditoría 84 — Crónica 19 (fechas de Solano y el Casiquiare)
+- Error corregido: el texto decía que Solano «llegó a Atures en febrero de 1756» (atribuido a «un estudio académico») y que Humboldt lo lleva «ese año de 1756» al Guaviare. El estudio (Procesos 41, 2015, Dialnet 5764614) dice que salió de Ciudad Guayana en febrero de 1756 y venció el raudal de Atures el 28 de marzo, según el diario del propio Solano. La Fundación Polar dice que alcanzó los raudales en febrero y cruzó Atures un mes después. Humboldt (Williams, apéndice) dice que Solano pasó Atures y Maipures y no pasó de la boca del Guaviare, donde fundó San Fernando de Atabapo, sin fecha.
+- San Fernando de Atabapo: 1758 (U. Nacional de Colombia); ya existía el 1 de enero de 1759 (carta de Solano a Wall, en el mismo estudio). No es de 1756.
+- Casiquiare: el mismo estudio documenta como primera expedición al Casiquiare y Río Negro la del alférez Simón Santos López de la Puente, salida el 2 de agosto de 1759. Cuadra con la fecha de 1759 de la Sociedad Geográfica Española. La comisión «verificó» el canal en 1756 (Britannica 1911) sigue sin respaldo documental visto.
+- Pendiente: no vimos el diario de Solano ni el informe de la comisión; Trévoux 1748 original; Hernández González, Whitehead y Whitaker solo por extractos; Yépez Castillo.
+- Técnica: el REPL del navegador puede reiniciarse y perder `t2`, `edit` y los H. Reconstruir con: pestaña eedh.us (feed), pestaña editor Blogger con `.CodeMirror.CodeMirror` (getValue/setValue) y botón Update. Un `const P19` viejo oculta `globalThis.P19`: usar nombres nuevos.
