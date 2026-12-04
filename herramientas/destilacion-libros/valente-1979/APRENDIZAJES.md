@@ -362,3 +362,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Kyk-Over-Al: Wikipedia da a Joost van der Hooge; otras fuentes dan la iniciativa al capitán Groenewegen (primer gobernador 1616-24). Marcado en el texto. Pendiente: Hulsman o Netscher para resolverlo.
 - Aprendido: antes de escribir «según X», comprobar en X; una cifra vista en un sitio puede venir de otro.
 - Pendiente (serie «El Orinoco de los misioneros», crónicas 12-19): usan Wikipedia como fuente de datos (1744 Manuel Román; 1775-76 resistencia ye'kuana; Funes 1913; caudal del Caura). El post lo declara «fuente débil». Falta sustituir por estudios o documentos.
+
+## Audit 32: Crónica 15 (Caura), datos que venían solo de Wikipedia
+- Población ye'kuana: el post presentaba 6.250 (Wikipedia, «censo 2001») y 7.997 (Silva Monterrey) como «cuentas que cambian». Error de planteamiento: 7.997 es del censo INE de 2011 (Silva Monterrey 2018, Anuário Antropológico 43(2), cita «Resultados Población Indígena, XIV Censo 2011»). Además la propia Wikipedia da dos cifras para 2001: 6.250 (pueblo) y 6.523 (página de la lengua). Dato INE de 2001 no visto. Corregido ES+EN.
+- 1744, Manuel Román: confirmado por un extracto académico de Project MUSE (libro no identificado en el extracto; Wikipedia cita a Guss 1990, p. 5). Dice además que Román los llamó «makiritare» en informes y mapas. Corregido.
+- Longitud/caudal del Caura: 723 km, 52.000 km², 3.544 m³/s son de Wikipedia; EcuRed y Hispanopedia las copian (no independientes). Una enciclopedia lituana (VLE) da 745 km, 52.000 km², ~2.700 m³/s. Añadido como contraste.
+- Quedan sin verificar: Salto Pará 64 m y 5.608 m de ancho (World Waterfall Database vía Wikipedia; sospechoso); caudal del Orinoco 32.760 m³/s; la imagen «cifras-del-caura» mezcla 6.250 (2001) con 7.997 (2011) en una sola tarjeta («6.250 a 7.997»): rehacer con años.
+- Aprendido: dos números distintos pueden ser dos años y no dos fuentes discrepantes; mirar la fecha antes de llamarlo discrepancia.
