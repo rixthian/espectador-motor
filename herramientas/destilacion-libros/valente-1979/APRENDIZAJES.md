@@ -245,3 +245,32 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - Colores según Stanley Gibbons (SG 169-173, citado en The Stamp Forum, no visto de primera mano): 5 c verde amarillento, 10 c azul, 25 c amarillo anaranjado, 50 c rojo rosa, 1 B malva. El sitio filatelia.fi dice que el 25 c genuino también existe en naranja. El ejemplar de Commons del 50 c se ve rojizo anaranjado: el artículo ahora dice «de un tono rojizo anaranjado (SG: rojo rosa; el tono varía)».
 - NO verificado: catálogo Scott/ASOFILCA de primera mano; el nombre exacto del tono en Scott. 
 - Pendiente: «Wikipedia» sigue en la lista de fuentes de este artículo; reemplazar por fuentes primarias/académicas.
+
+## Auditoría 23: «Un caballo que cambió de rumbo» (sellos OFICIAL, 1898-1912)
+
+Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
+
+**Qué estaba mal**
+- Decía que los sellos OFICIAL «sirvieron para el correo del propio Estado». La fuente primaria dice otra cosa: el decreto de Crespo del 20 de enero de 1898 los crea para franquear la correspondencia oficial dirigida al exterior. La correspondencia oficial interior iba libre de porte (Ley de Correos, Recopilación, tomo de 1911).
+- Afirmaba «no he hallado documentado» el motivo de las emisiones. Los decretos sí explican las renovaciones (cambio de gobierno, fraude, agotamiento de existencias).
+- Voz en primera persona («mi álbum»): pasada a voz neutra («el álbum del autor»).
+- Fuente única (StampWorld + álbum): añadidos Recopilación de Leyes y Decretos de Venezuela y Will Castillo.
+
+**Fuentes primarias leídas** (CIDEP, tomos en https://www.cidep.online/files/recopilacion/tomo-NN-YYYY.pdf)
+- Decreto 20-ene-1898 (tomo XXI): sello 28 x 24 mm, escudo, «oficial» en negro, 5 c verde oscuro, 10 rojo, 25 azul, 50 amarillo, 1 B violáceo.
+- Decreto 26-ene-1900 y resolución 27-ene-1900 (tomo XXIII): nueva emisión; oficiales encargadas a la American Bank Note Co.
+- Decreto 21-ago-1903 y resoluciones 21/22-ago-1903 (tomo XXVI): nueva emisión, cambios visibles de grabado y color contra el fraude.
+- Decreto 23-nov-1910 (tomo XXXIII): nueva emisión «en la forma actual», colores nuevos.
+- Resolución 12-ene-1911 (tomo XXXIV): clichés y vigilancia de la impresión en la Lit. y Tip. del Comercio; Ley de Correos.
+- Will Castillo, «Enteros Postales Siglo XX: Cantidades Emitidas hasta 1912» (willcastillo.com): Fomento ya encargaba tarjetas a esa litografía en 1907-1908.
+
+**Discrepancias y dudas (no resueltas, no inventadas)**
+- Decreto de enero de 1898: el encabezado dice una fecha y el índice otra (10 vs 20 de enero). Se usó el 20 por el cuerpo del decreto; verificar en el original si se puede.
+- Decreto de 1910: 23 de noviembre en una lectura y 29 de noviembre en otra. Se dejó el 23.
+- OCR ruidoso de 1903: colores del 50 c y del 1 B (magenta) y la cifra «500.000» no son seguros. El texto lo dice («la copia digitalizada es difícil de leer»).
+- El cambio de dirección del caballo (derecha en 1898/1904, izquierda en 1912) NO está documentado: el decreto de 1910 pide mantener la forma en uso.
+- La sobrecarga a mano de 1899 y la sobrecarga «1900» (según catálogos) no las explica ningún decreto leído. Sí consta una anulación de la emisión sin resellar por decreto de 13-dic-1899 (citada en una resolución de 1900, no leída en origen).
+- Las fechas de 1904 y 1912 son fechas de catálogo (StampWorld); las órdenes son los decretos de 1903 y 1910.
+- Pendiente: Wikipedia sigue en las imágenes (escudos, ABN), solo para crédito de dominio público; no es fuente de datos.
+
+**Cómo se verificó:** feed JSON del post tras editar; textos nuevos = 1 en ES y EN, viejos = 0, «sl-pie» = 2.
