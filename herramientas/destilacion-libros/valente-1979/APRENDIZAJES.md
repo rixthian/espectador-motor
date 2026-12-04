@@ -320,3 +320,15 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Número real: no hallado. El 18.893 (29-feb-1936) es del decreto que crea la Oficina Nacional del Trabajo, NO de la ley. No mezclar.
 - Nota rvlj.com.ve cita «16-06-36»: probable errata de 16-07-36; sin confirmar, no usada.
 - Pendiente: ver la Gaceta original o una reproducción para fijar número y fecha.
+
+## Audit 29b: fundación del Banco de Carabobo (4-dic-2026)
+- Post «Un nombre para el dinero» (3157914765545746198) decía «fundado en Valencia en diciembre de 1883».
+- Las fuentes vistas no coinciden:
+  - 25-jun-1883: Víctor Torrealba (monedasdevenezuela.com) y Noticias 24 Carabobo. Capital 800.000 Bs; fundador Domingo Antonio Olavarría.
+  - 11-ago-1883: actualidad-24 (resumen de banca; fuente débil).
+  - Diciembre de 1883: Catálogo Numismático de Venezuela y Banknote Book (Greysheet).
+  - «1883» sin día: Diccionario de Historia de Venezuela (BiblioFEP) y Memorias de Venezuela (inicio de operaciones).
+- Señal de choque: el propio Catálogo Numismático da producción de billetes en agosto de 1883 (American Bank Note Co.), así que «diciembre» no puede ser la fundación. Puede ser otro hito (apertura, inscripción): sin documento.
+- Aplicado en ES y EN: «fundado en Valencia en 1883 (las fuentes dan fechas distintas: 25 de junio, 11 de agosto o diciembre)». Verificado por feed.
+- Hallazgo nuevo: la lista de fuentes de este post es solo Wikipedia («Currency of Venezuela», «Venezuelan bolívar»). Pendiente reemplazarla por fuentes primarias/académicas (BCV, Catálogo Numismático, Gaceta de la ley de 1879).
+- Pendiente: «Banco de Maracaibo emitió desde 1883» sin fuente vista; acta/Gaceta de fundación del Carabobo.
