@@ -216,3 +216,13 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - Matiz del propio artículo (no puesto en el texto): los Sanema se enfrentaron a los Ye'kwana desde fines del s. XIX hasta mediados del XX; jefe ye'kwana Kalomera (Gheerbrant 1948). Silva Monterrey 2018 (Anuário Antropológico 43-2, p. 35): los ye'kwana vencen a los sanema hacia fines de los años 1950. Fecha «principios del siglo XX» se mantiene como la da el resumen; posible matiz futuro en la Crónica del caucho.
 - Rango de páginas: el artículo impreso dice 73-95 (PIB lo da 73-96): se mantiene 73-95.
 - Aprendizaje: aquí sí se pudo leer la fuente original (PDF en biblat); la nota del pie «solo resumen e introducción» sigue siendo honesta, aunque ahora leímos más (pp. de la guerra Ye'kwana-Sanema).
+
+## Audit 44: Crónica 4 «El Casiquiare» (cifras de longitud y caudal)
+- Problema: la crónica decía «unos 345 km (medición reciente)» y «entre 1/8 y poco menos de 1/4» del Orinoco, sin fuente. Ninguna de las dos cifras aparece en la literatura que sí citamos.
+- Verificado (2026-12-04):
+  - Laraque et al. 2019, Water 11(10), 2068 (doi:10.3390/w11102068; medición de campo de septiembre de 2000): canal de 356,4 km; toma entre el 20 % y el 30 % del caudal del alto Orinoco (varía con la época).
+  - Stokes et al. 2018, Geophysical Research Letters (doi:10.1029/2018GL078129): río de unos 355 km; desvía cerca del 25 % del caudal, a partir de mediciones del Cuerpo de Ingenieros de EE. UU. de 1943.
+  - Enciclopedia Banrepcultural (Alvarado 1990): ≈326 km y ≈25 % (21,9-24,5 % según el Cuerpo de Ingenieros). Otra entrada de esa misma enciclopedia dice 10-20 %. Las fuentes no coinciden entre sí: lo dejamos dicho en el texto («según el estudio y la época»).
+- Corregido (ES+EN): ficha (356 km; 20-30 % del alto Orinoco), párrafo de la Parte IV, «Mitos y verdades» y fuentes (Laraque y Stokes con autores, año y doi).
+- Juicio sobre Caulín: antes «en el porcentaje exageró»; ahora «se pasó algo» (su 1/3 queda por encima del rango 20-30 %, no muy lejos). Sus 50 leguas castellanas (≈5,6 km c/u, cuenta nuestra, marcada así en el texto) dan ≈280 km frente a 356: «se quedó corto, aunque no descaminado». Se quitó el «no andan lejos».
+- NO verificado: la equivalencia exacta de la legua que usaba Caulín (la legua castellana es una suposición razonable, no una cita).
