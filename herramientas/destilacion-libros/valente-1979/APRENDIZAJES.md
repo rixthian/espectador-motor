@@ -627,3 +627,24 @@ Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häber
 **Pendientes (no vistos):** relación de Duarte Level (sobre la que se apoya el detalle del 7 de mayo); Carrocera III, p. 325 (carta de Arens); autor de la obra capuchina; cartas originales de 1750-1758 y los capítulos de De Gruyter (no re-verificados en esta auditoría); cifra de 21.246 indios de 1816; mapa de 1779 y «doce años de residencia» (nota de Strickland).
 
 **Lección:** una frase «las fuentes no coinciden» hay que comprobarla con una fuente de la propia orden: en este caso la obra capuchina y la carta del superviviente sí daban cifras claras y coherentes entre sí. Y toda línea de la cronología debe poder rastrearse al cuerpo del texto o a una fuente.
+
+## Auditoría 60 — Crónica 8 (Löfling y la Expedición de Límites)
+
+Fecha: 2026-12-04. Post 7583538716998263889 (ES + EN, verificado en el feed: 20 cambios, ninguno pendiente).
+
+Errores encontrados y corregidos:
+- «Llegada a Santo Tomé: 22 de junio de 1755» estaba mal leído. Perera solo dice «el 22», después de la muerte de Haller en junio. Haro Cuesta (UCV, 2017) y la Cronología de la Fundación Polar dan el 22 de julio de 1755. El diccionario de la Fundación Polar dice «abril de 1755», que no cuadra con la salida de Iturriaga de Cumaná el 22 de abril. Corregido a 22 de julio, con las tres versiones dichas en el texto.
+- El convoy del 6 de agosto de 1754 (15 embarcaciones) llevaba a tres comisarios (Alvarado, Urrutia, Solano), no a Iturriaga, que salió de Cumaná el 22 de abril de 1755 (Perera). La ficha y la línea de tiempo decían «la expedición zarpa». Corregido.
+- Referencia cruzada heredada de la Crónica 6: «Taricura la destruyó en 1735». Ya no se sostiene (auditoría 59). Quitada; en su lugar, itinerario de Löfling según el Real Jardín Botánico (Santo Tomé 29 de abril de 1755; misiones de Guayana desde comienzos de mayo; fiebre en septiembre).
+- Urrutia y Guillén: «fechas que el artículo no precisa». Perera sí las sitúa entre enero y febrero de 1755; Haro da el 13 de enero de 1755 para Urrutia y Atehortúa (Univ. de Antioquia) para los dos. Añadido.
+- «Fue el principio de un ciclo de muertes» era falso en el orden (Urrutia murió antes). Cambiado a «Hubo un ciclo de muertes».
+
+Verificado sin cambios: Iturriaga nació en Azpeitia el 23 de diciembre de 1699 y murió en Pampatar el 14 de diciembre de 1767 (RAH); Löfling murió el 22 de febrero de 1756 en San Antonio de Caroní (RAH, SBL, RJB, Lund); salida de Cádiz el 15 de febrero de 1754; Moitaco en abril de 1755 (Lund, RJB); Haller murió en junio de 1755 (Perera); Sánchez Galán en noviembre de 1755 (Perera, Haro).
+
+Discrepancias que se dejan dichas, no resueltas:
+- Llegada de Löfling a Cumaná: 11 de abril de 1754 (Puig-Samper, Dunér/Lund); 9 de abril en un artículo de Dialnet n.º 5576264; 10 de abril en Wikipedia (no es autoridad).
+- Nacimiento de Löfling: 31 de enero (Puig-Samper, RAH) o 20 de enero de 1729 (Dunér, SBL). Podrían ser el mismo día en dos calendarios (once días de diferencia entre juliano y gregoriano). Es una conjetura nuestra, no está en las fuentes; no se escribió en el artículo.
+- Dónde murió Haller: una carta de Bruno Salvador Carmona (citada en el artículo «Pedro Virgili y Pehr Löfling», revista.raha.es) dice que en Trinidad. No se añadió; falta verificar la carta.
+- La misión del Caroní: el resumen de Lund menciona las ruinas de la Purísima Concepción del Caroní cerca de Ciudad Guayana; todas las fuentes sobre la muerte dicen San Antonio de Caroní. No se tocó.
+
+Lección: una fecha que una fuente da solo por el día («el 22») no se completa con el mes del párrafo anterior. Se contrasta con una segunda fuente o se dice que falta el mes. Y cuando se corrige una crónica, hay que buscar las referencias cruzadas a ese dato en las demás.
