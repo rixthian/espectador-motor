@@ -507,3 +507,11 @@ Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häber
   2. Las cifras de la tarjeta deben llevar año y fuente exactamente como el texto; la imagen no puede ocultar una disputa que el texto declara.
   3. Revisar texto alternativo y pie de foto cada vez que cambia la imagen.
 - Pendiente en esta crónica: Salto Pará (64 m de altura, 5.608 m de ancho, 257 km de la desembocadura) y caudal del Orinoco sin contrastar con fuente primaria.
+
+## Auditoría 48 — Crónica 15, Salto Pará y caudal del Orinoco
+
+- Orinoco en Ciudad Bolívar: 32.760 m³/s (Wikipedia en inglés, período 1926–2011) y unos 32.700 m³/s de promedio anual (documento del IRD, Francia, sobre el bajo Orinoco; autor no identificado). Coinciden. El Caura (3.544 m³/s) queda en algo más de una décima parte; el cálculo sigue marcado como nuestro. La Wikipedia da al Caroní el 15,5 % del caudal del Orinoco, coherente con ser el primer afluente.
+- Salto Pará: 64 m de altura total y 5.608 m de ancho medio (Wikipedia en inglés, que cita el World Waterfall Database); una página de turismo repite los 5.608 m y habla de siete saltos. El ancho es la suma de brazos alrededor de una isla (entre 7 y 9 millas de largo, según un explorador de The Geographical Journal citado en esa Wikipedia), no una sola pared. Antes decíamos que «merece un segundo vistazo»; ahora el texto explica por qué.
+- Discrepancias que declaramos sin resolver: distancia a la desembocadura 210 km (Wikipedia en inglés) frente a 257 km (páginas de turismo y enciclopedias en español); altura 64 m frente a un desnivel de 168 m en 7 km entre rápidos y salto, según Pablo Vila (no visto; citado por esas páginas).
+- Lecciones: (1) una cifra rara a veces tiene explicación en la definición (ancho total frente a pared única); averiguarla antes de poner «cuidado». (2) Dos páginas que repiten una cifra pueden copiarse entre sí; no cuentan como dos fuentes. (3) Si una fuente cita a un autor, anotarlo como «no visto».
+- Pendiente: ver la obra de Pablo Vila o una medición oficial (INE, Ministerio del Ambiente) del Salto Pará.
