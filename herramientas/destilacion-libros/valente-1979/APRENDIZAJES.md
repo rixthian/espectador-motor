@@ -332,3 +332,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Aplicado en ES y EN: «fundado en Valencia en 1883 (las fuentes dan fechas distintas: 25 de junio, 11 de agosto o diciembre)». Verificado por feed.
 - Hallazgo nuevo: la lista de fuentes de este post es solo Wikipedia («Currency of Venezuela», «Venezuelan bolívar»). Pendiente reemplazarla por fuentes primarias/académicas (BCV, Catálogo Numismático, Gaceta de la ley de 1879).
 - Pendiente: «Banco de Maracaibo emitió desde 1883» sin fuente vista; acta/Gaceta de fundación del Carabobo.
+
+## Audit 29c: «Banco de Maracaibo emitió billetes desde 1883» (4-dic-2026)
+- Post «Un nombre para el dinero» (3157914765545746198). La frase no tenía fuente vista.
+- Catálogo Numismático de Venezuela (numismatica.info.ve): banco fundado en 1882 con capital de Bs. 160.000; producción de billetes el 29-sep-1882 (5.500 de 20 Bs y 660 de 100 Bs, American Bank Note Co.); un solo billete con fecha registrado, de 20 Bs, «Enero 01 1883» (un ejemplar conocido, ficha en revisión). Numisquare cataloga los de 50 y 100 Bs como 1882.
+- Conclusión: «desde 1883» era impreciso. Producción en 1882; primer billete fechado visto, 1-ene-1883. No hay documento que diga cuándo salió a circulación.
+- Aplicado en ES y EN, atribuido al Catálogo Numismático. Verificado por feed.
+- Pendiente: fuente primaria o académica del inicio de emisión (Gaceta, memoria del banco, Rajao); lista de fuentes del post (solo Wikipedia).
