@@ -888,3 +888,11 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Confirmado: Caulín cita a Ruiz Blanco una sola vez (libro II, cap. XV, p. 204, según Sarion); Civrieux lo llama paráfrasis del cap. IV de la Conversión de Píritu.
 - Pendiente: dónde está el manuscrito original de 1759; el artículo de Atanasio López.
 - Lección: «según cuenta él mismo» solo vale si lo hemos visto en su texto. Esta vez sí: libro III, cap. II.
+
+## Auditoría 83 — Crónica 10 (Atures: 1756, 1748, el «blanco» y Petermann)
+- «Hacia 1756» (expedición de Solano): confirmado. Humboldt lo da en un apéndice (Williams, vol. VI: Solano pasó solo los raudales; comisarios de vuelta de Santa Fe en 1756). Fundación Polar (Diccionario de Historia de Venezuela): salió de Guayana en febrero y cruzó Atures en marzo de 1756 (28.3.1756 en la entrada «Solano y Bote»). Ahora el texto dice 1756, no «hacia».
+- 1748 y Francisco González: ya no es «solo de Humboldt». Lo repiten la Catholic Encyclopedia (Mooney, 1913) y Gómez (1978) citado por la U. Nacional de Colombia, que añade fundaciones de 1682 (Ignacio Fiol) y 1734 (Olmo). Pueden depender de Humboldt; no vimos documentos jesuitas. Wikipedia da 1684 para Fiol: no la usamos.
+- «Un blanco entre el Meta y el Apure» y «ciento cincuenta leguas»: correctos (Humboldt, trad. Williams, cap. XXI; trad. Ross, cap. XXI). El hablante es «el misionero» que sigue a la mención del padre Zea; dejamos «casi seguro Zea».
+- Petermann: «Specialkarte von A. v. Humboldt's Reisen in Venezuela und am Orinoko-Strom», Petermanns Geographische Mitteilungen, 1869 (catálogo DIA, UPenn). Año correcto. Las fechas 15-16 abril y 31 mayo las leímos nosotros en el mapa.
+- Pendiente: censo de 1757 (278 indios, según Wikipedia; sin fuente primaria vista), original francés, Gilij I p. 334.
+- Lección: una frase «no pudimos cotejarlo» se revisa de nuevo cuando aparecen fuentes; y «hacia» se quita cuando hay fecha.
