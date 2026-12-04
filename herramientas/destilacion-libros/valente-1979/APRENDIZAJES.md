@@ -385,3 +385,16 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - González del Campo (Boletín ANH vol. 76 n.º 303, 1993; americanistas.es 05-019, p. 297): en 1768 Centurión envía informe a la Corona con los primeros resultados de la expedición de Díaz de la Fuente y PROPONE fundar un pueblo llamado Esmeralda con un hato; el rey aprueba 6.000 pesos de la caja de Cumaná (San Ildefonso, 5-oct-1768, nota 3). Confirma la orden que antes solo estaba en la cronología de Américo Fernández. Tensión: en 1768 aparece como proyecto aprobado, no como pueblo ya fundado en 1767 (Estraño). No se resuelve. Dice además que el Consejo de Indias encargó la exploración en 1762 (no usado en el texto).
 - Quinta fecha: 1758 (ficha de la Wikipedia en inglés; elbibliote.com atribuye primera fundación al sargento Francisco Fernández de Bobadilla). Sin fuente primaria; anotada como tal.
 - Pendiente: Lucena Giraldo 1993, Arellano 1982/1986, Civrieux 1970 en origen; Haro 2017 y el estudio de la UNIA ya estaban citados.
+
+## Audit 35: Crónica 13 (El lago que no estaba)
+- Post 6160994579860285803, ES+EN, verificado por feed.
+- Fuentes nuevas leídas: Amodio 1995 (Revista de Indias LV n.º 203, «El Dorado ilustrado», CSIC), Porro 2013 (Biblio 3W n.º 1032, UB), Keymis 1596 (texto en eada.lib.umd.edu), Humboldt Personal Narrative vol. III (trad. 1852, pp. 34-35).
+- CONFIRMADO: Keymis (1596) nombra Parime (los caribes) / Roponowini (los iaos) y supone que Manoa está junto al lago. Horstman 1739: Esequibo, Rupununi, Amucu, río Branco (Porro; Humboldt cita su diario por copia de D'Anville). Humboldt recogió informes de portugueses en San Carlos; no visitó Amucu. Cruz Cano 1775 dibuja el lago enorme y el Amucu aparece como «Amaca» (Porro).
+- ERRORES/DISCREPANCIAS CORREGIDAS:
+  - «Pinkerton 1818, de los últimos mapas»: solo es-/en-wiki. Porro da Pinkerton 1810, Arrowsmith 1812, Carey 1814, Thomson 1817 como últimos con el lago; los primeros sin él, 1827-1830. Ahora el post da las dos versiones.
+  - Expedición de Martínez «unos cuatro meses» (es-wiki): Porro dice salida en enero de 1772 y regreso en septiembre; Amodio también septiembre.
+  - Santos: Amodio no lo nombra; habla de una 3.ª expedición (1775) del cadete Antonio López y capturas portuguesas en 1775 (Cada Cada, boca del Mao). Polar dice «hacia 1776». Posible identidad Santos = López: CONJETURA, marcada.
+  - Levantamiento de 1777 (Polar): Amodio cuenta uno en Guirior hacia abril-mayo de 1776, con declaración de fray Félix de Villanueva de julio de 1777. No se sabe si es el mismo hecho. Tratado de San Ildefonso, 1-oct-1777, dejó fuera la reclamación española del Parime (Amodio).
+  - Schomburgk «1840»: estuvo en el Amucu a fines de 1835 (primera expedición). El 1840 puede ser su obra posterior; no se vio el pasaje de flooding en Waterton ni Schomburgk. Porro atribuye la idea de inundaciones a Humboldt.
+  - Fechas de expediciones: Amodio da 1772, 1773, 1775; Pouyllau 1771-1775. Sin resolver.
+- Pendiente: camino La Esmeralda-Caura (solo Polar; Amodio no lo trata); Pouyllau sobre «ferviente doradista»; Waterton 1812 en su texto; infobox/timeline todavía dicen «1812 y 1840».
