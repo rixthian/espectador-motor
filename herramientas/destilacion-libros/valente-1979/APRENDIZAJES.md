@@ -202,3 +202,10 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - Además: la lista estaba desordenada y decía «ese mismo 1829» tras «1826». Reordenada cronológicamente; carta a Campbell (Guayaquil, 5-ago-1829, Archivo del Libertador doc. 2083) y decreto de minas (Quito, 24-oct-1829) confirmados → «ese mismo año».
 - Sin cambios: referencias a la Constitución de Bolivia de 1826 (correctas).
 - Pendiente anotado: referencia «Carrera Damas, El culto a Bolívar, 1969» en el pie (otras fuentes dan 1970; ver audit 40).
+
+## Audit 51: Crónica 11 «Andalucía en el Orinoco» (4 dic 2026)
+- Texto decía «un historiador del siglo XIX» (sin nombre) para la cita del hato de Centurión. Es Bartolomé Tavera Acosta (1865-1931; catálogo Internet Archive/LCCN), historiador venezolano y gobernador de Amazonas a inicios del siglo XX (Haro 2017).
+- Cita verificada en Haro 2017 (UCV, nota 419): «Anales de Guayana», p. 160, y Haro cita la edición de Caracas, 1954. La cita textual (hato en Atures y Esmeralda, 1770, Alférez Manuel Astor) coincide.
+- NO verificado: la auditoría pedía «guayanés» y «1905; 2.ª ed. 1913-1914». Solo Wikipedia da 1905 para el tomo I; no lo usé. Haro no da edición de 1905. Pendiente: confirmar año de primera edición con ficha de biblioteca (BNV/Harvard) antes de afirmarlo.
+- Corregido ES+EN; la nota de método (pie) ya decía que la cita llega solo vía Haro: sin cambios.
+- Aprendizaje: las ediciones modernas de Tavera Acosta tienen otra paginación que la de 1905; citar siempre con la edición.
