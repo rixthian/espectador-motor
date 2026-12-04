@@ -924,3 +924,9 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Cr13 decía «1738 y 1739» en resumen, cronología y cuerpo; ahora «desde fines de 1739» y «1739 y 1740», con cada fecha atribuida. Añadidas dos fuentes y nota de método.
 - Lección: una fecha que solo viene de Wikipedia no se repite como hecho; se cruza con carta o artículo y se atribuye.
 - Pendiente Cr13: Watkins et al. (no aparece en el texto), Harris y Villiers 2017, original de Amodio 1995, resto de la Description de Schomburgk.
+
+## Auditoría 88 — Crónica 8 (Löfling y la expedición de límites)
+- Haller (jesuita, astrónomo): Perera/Procesos 41 y Medina/UdeA dicen «junio de 1755», fiebres. Una monografía digitalizada por el RJB-CSIC (autor y título sin confirmar en el extracto) da el 24 de junio por carta de Iturriaga del 28 de junio, en el capítulo sobre la estancia en Trinidad: muerte probable en Trinidad o cerca; ninguna fuente dice el lugar con esas palabras. Añadido con esa cautela.
+- Perera (Dialnet 5764614) confirma: Iturriaga y Solano llegaron a Santo Tomé el 22 (julio) tras la muerte de Haller; Urrutia y Guillén murieron en el Caroní el 13 de enero de 1755 según UdeA (Perera dice enero-febrero).
+- Pendiente Cr8: Puig-Samper vs. Wikipedia sobre quién pidió al botánico (documento original), inventario original de manuscritos.
+- Lección: un «murió en junio» se afina buscando la carta del comisario, pero el lugar no se infiere del capítulo donde aparece.
