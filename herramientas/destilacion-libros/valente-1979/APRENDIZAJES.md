@@ -912,3 +912,9 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - «Fundación y reedificación» (27 oct 1570): lo cita un artículo de Diario de los Andes tomándolo de «Vargas, citado por Medina Machado (2019)» → tercera mano; documento no visto.
 - Pendiente (no resuelto): probanza de Ortega; AGN informaciones de Fernández Escorcha / Angulo de Villegas; libro de Canilleros; discurso 1984 (solo vemos la ficha del Boletín n.º 270); fecha 1570 vs 1572 (Alfaro-Pareja).
 - Técnica: 18 pares ES+EN, todos con ancla única (conteo previo), edit2 sin abortar, feed verificado (sl-pie 2, sl-v 2).
+
+## Auditoría 86 — Crónica 17 (Oviedo y Baños)
+- Picón Febres: año de muerte 1918 (Biografías y Vidas, Treccani); día y lugar (6 jun., Curazao) solo vía Wikipedia, que cita a Cejador 1919 y López Bohórquez 2011, no vistos. El número 1 del Boletín del Archivo del Estado Mérida (dic. 1935) salió más de 17 años después de su muerte: la fecha de escritura del artículo sigue desconocida.
+- Bibliografía RAH (Picón 1935; Sanabria, Crónica de Caracas X, 55-57, 1963, pp. 413-418) confirmada tal cual en la ficha de la RAH; ninguno de los dos artículos leído.
+- Edición Ayacucho: la nota 6 dice que cierta narración corresponde «casi textualmente» a Simón (ed. ANH 1963) y que los cronistas se copiaban con libertad; añadido en la defensa. Varner (4 libros apoyados en cronistas, 3 originales) ya estaba.
+- Pendiente: Picón 1906 («autenticidad de sus noticias», segunda parte quemada; solo extracto), artículo de 1935, artículo de Sanabria, manuscrito del Tesoro, el 1710 de Lemmo.
