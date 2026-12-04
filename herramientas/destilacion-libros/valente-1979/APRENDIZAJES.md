@@ -945,3 +945,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Humboldt 1800: 80 habitantes (Estraño citando a Humboldt 1985) frente a «12 a 15 familias» (Montalbán); posiblemente compatibles; texto original no visto. Estraño ve error aparente en que Humboldt atribuya la fundación a Solano.
 - Lección: el título de un documento en un índice basta para plantear una hipótesis, no para afirmar un hecho; se marca como lectura posible.
 - Pendiente Cr12: oficio de 1768 y de 1774 en el AGN, Arellano 1982, Ramos 2016.
+
+## Auditoría 91 — Crónica 1 (Gumilla; El Orinoco ilustrado)
+- Cuándo supo Gumilla del error del Casiquiare: Gilij, que lo visitó en San Ignacio de Betoyes, cuenta que en enero de 1749 Gumilla le leyó una adición en la que retractaba su error y describía el hallazgo de Román (Del Rey Fajardo, «Misiones jesuíticas de la Orinoquia: entre la Ilustración y la Modernidad», Estudios Eclesiásticos 79, 2004, pp. 97-128). Es un tope: a más tardar enero de 1749. Polar (Del Rey Fajardo) dice que esas adiciones de 1749 no se conservan.
+- Lugar de muerte: Polar = San Ignacio de Betoyes; RAH = Llanos del Orinoco; la visita de Gilij apoya que vivía en Betoyes, pero no hay documento que fije el lugar exacto. Día 16 de julio de 1750 (RAH, Polar). Wikipedia francesa dice 15 de julio: no es autoridad, no se usa.
+- Román: salida de Carichana el 4 feb y regreso a Pararuma el 15 oct 1744 (Polar; Humboldt dice «siete meses»; UNAL dice que salió de Cabruta). Polar añade carta de Román a Felipe V en 1742 sobre el brazo que comunica con el río Negro; relación y mapa de 1744 sin paradero conocido. Un artículo (INTI 2025) pone la salida en 1743: fuente secundaria, atípica, no se usa.
+- Lección: antes de dejar un «pendiente» en la prosa, buscar testimonio contemporáneo indirecto (Gilij) que fije un tope; un tope no zanja la fecha pero acota la duda.
+- Pendiente: UAB (Cartagena 1744) vs. Gilij; relación original de Román; carta de 1742; informe de 1749.
