@@ -293,3 +293,23 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Fechas de Bueno (1785, 9 y 18 años, diario 1800-1804): secundarias; falta cotejar con la introducción de Lejarza (sin copia abierta).
 
 **Cómo se verificó:** feed JSON; textos nuevos = 1 en ES y EN, «2008» = 0, «Wikipedia» = 0, «sl-pie» = 2.
+
+## Auditoría · Disolución de la CTV, post «Entre dos golpes» (4-dic-2026)
+
+**Qué estaba mal (error NUESTRO, no del libro):** la crónica decía que «no hallamos que la CTV se disolviera en 1949» y que «las fuentes apuntan a 1950». Era falso: el libro guía acierta en 1949. Habíamos confundido dos hechos distintos.
+
+**Qué dicen las fuentes:**
+- CTV disuelta el 25-feb-1949: revista Gaceta Laboral (Univ. del Zulia), vol. 21 n.º 1, 2015, p. 54. Yáñez Andrade (Anuario IHA, 17(1), e036) la sitúa a fines de feb-1949, con la acusación de «actividades políticas no autorizadas». Resumen semanal de la CIA del 1-mar-1949 (OCR defectuoso) ya menciona la acción de la Junta al disolver la CTV. Cronología de la Fundación Polar la ubica en 1949.
+- 1950 es OTRO hecho: tras la huelga petrolera de mayo de 1950, la Junta disolvió la federación comunista de petroleros, 20 de sus sindicatos y 24 sindicatos de AD (FRUS 1950 vol. II / 1951 vol. II); decreto del 13-may-1950 disolvió el PCV.
+- Paro petrolero AD del 17-ene-1949 en el este del lago de Maracaibo: informe CIA del 14-mar-1949. El golpe fue el 24-nov-1948 (el libro lo fecha en 1949: ese sí es error del libro).
+
+**Sin verificar / pendiente:**
+- Texto del decreto en la Gaceta Oficial. El «decreto n.º 56 de 25-feb-1949» y las «24 federaciones regionales» solo aparecen en Wikipedia y copias (rocml.org): no se usan como dato. La cifra 24 aparece con dos fechas distintas según la fuente; cautela.
+- Gaceta Laboral y Yáñez Andrade no dan número de decreto ni de Gaceta.
+- Ojo: una reseña de Wiki Culturalia habla de una resolución del 24 de marzo que disolvió la CVT y 91 sindicatos; es de otra época (CVT de 1936), no mezclar.
+
+**Qué se cambió:** ES y EN. Infobox, «En un minuto», Parte VIII, «Mitos y verdades», línea de tiempo, «Puertas por abrir» y lista de fuentes.
+
+**Lección:** cuando una fuente secundaria dice «disolvió federaciones» sin fecha clara, no fechar por la huelga más famosa; buscar la fecha en una fuente que cite el día. Un error de «el libro se equivoca» debe probarse, no suponerse.
+
+**Cómo se verificó:** feed JSON; textos nuevos = 1 en ES y EN, textos viejos = 0, «sl-pie» = 2.
