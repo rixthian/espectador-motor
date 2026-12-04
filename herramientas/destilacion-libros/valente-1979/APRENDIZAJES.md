@@ -554,3 +554,10 @@ Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häber
 - Humboldt como autor de la idea de inundación: solo lo dice Porro; se mantiene «según la fuente».
 - Lecciones: (1) una atribución de Wikipedia («X propuso Y en el año Z») puede mezclar año de viaje, año de publicación y obra distinta; leer la obra o decir que no la vimos. (2) Distinguir conjetura de tesis: Waterton lo dice como conjetura. (3) Cuando el autor propone otra explicación (antiguo lago), no pegarle la etiqueta de la Wikipedia.
 - Pendiente: ver «Description of British Guiana» p. 6 (Cambridge University Press, 2010, reimpresión de 1840) y confirmar si propone la inundación; año de publicación de Wanderings; camino La Esmeralda–Caura (Polar vs Haro: 19 vs 20 puestos) y levantamiento de 1777 siguen con una sola fuente cada uno, ya marcados en el texto.
+
+## Auditoría 53 — Crónica 17 (Oviedo y Baños, *Tesoro de noticias*)
+- Fecha del *Tesoro de noticias*: el título completo de la obra, según la ficha de la Real Academia de la Historia (DBE) y el catálogo de la edición de 1967, dice «el año de 1703». La Fundación Tavera (LANIC) dice que el original está en el Archivo Municipal de Caracas y llega hasta 1703; la continuación posterior sería del regidor Juan Luis de Escalona.
+- Lemmo (siguiendo a Parra León) dice 1710. Se mantiene atribuida a ellos. Que 1710 sea otra cosa (Oviedo fue alcalde ese año) es conjetura nuestra y está marcada como tal en el texto.
+- Picón Febres: título del artículo no confirmado por búsqueda; se deja «no lo hemos leído, no sabemos su fecha».
+- Editado ES+EN: párrafo del Tesoro, dos fuentes nuevas (DBE y Fundación Tavera/LANIC) y nota de método. Verificado en el feed (nuevos 1, viejos 0 salvo prefijos, sl-pie 2, sl-v 2).
+- Pendiente: leer el manuscrito/edición de 1971 para confirmar el título; fecha del artículo de Picón Febres; Spanish Wikipedia dice regidor perpetuo 1722 (Polar: 1703), se usa Polar.
