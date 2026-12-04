@@ -858,3 +858,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Duración: del 4-feb al 15-oct son ocho meses y once días; Humboldt y otras fuentes dicen siete meses; el texto de la UNAL dice ocho meses en dominios portugueses; una traducción de un documento portugués (Wright 1991) habla de tres meses en el arrayal del Río Negro. Cifras de estancia distintas no son contradicción del viaje total: medir siempre «qué mide cada fuente».
 - Alerta de atribución: un artículo divulgativo (El Ucabista, 2024) atribuye el hallazgo del Casiquiare a Bernardo Rotella en 1744; Rey Fajardo 2014 lo atribuye a Román. Rotella hizo el mapa de 1747. No usar esa atribución.
 - Lección: el título de un documento fija sus propias fechas y su lugar de origen; una paráfrasis posterior puede cambiar uno y otro.
+
+## Auditoría 79 — Crónica 8 (Löfling: nacimiento, llegada a Cumaná, viaje a Guayana)
+- Llegada a Cumaná: 11-abr-1754 la dan Puig-Samper (CSIC), el Diccionario Polar y un artículo de la Universidad Yacambú (2023, que añade un paso previo por Araya). El Svenskt biografiskt lexikon solo dice «principios de abril». No apareció ninguna fuente con 9 o 10: bandera cerrada.
+- Nacimiento: 31-ene-1729 (Puig-Samper, RAH, Polar, BnF, Yacambú); 20-ene-1729 (Dunér y Svenskt biografiskt lexikon). Dos grupos, mismo año; se anotan los dos en fuentes.
+- Viaje a Guayana: el RJB dice llegada a Santo Tomé el 29-abr-1755; el diccionario Polar dice salida por tierra el 23-abr y llegada «en mayo». No coinciden: anotado en el texto, sin resolver.
+- Muerte: 22-feb-1756, San Antonio del Caroní (RAH, Polar, BnF, SBL, Yacambú). Sin discrepancia.
+- Lección: cuando una bandera dice «9/10/11» y solo aparece una fecha, no se inventa el resto: se cierra la bandera diciendo qué fuentes se consultaron y que no hay otra.
