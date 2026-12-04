@@ -398,3 +398,9 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
   - Schomburgk «1840»: estuvo en el Amucu a fines de 1835 (primera expedición). El 1840 puede ser su obra posterior; no se vio el pasaje de flooding en Waterton ni Schomburgk. Porro atribuye la idea de inundaciones a Humboldt.
   - Fechas de expediciones: Amodio da 1772, 1773, 1775; Pouyllau 1771-1775. Sin resolver.
 - Pendiente: camino La Esmeralda-Caura (solo Polar; Amodio no lo trata); Pouyllau sobre «ferviente doradista»; Waterton 1812 en su texto; infobox/timeline todavía dicen «1812 y 1840».
+
+## Auditoría 36: Crónica 18 (Oviedo y Baños: las ciudades que caminaron) — 2026-12-04
+- Trujillo: Briceño Perozo (Boletín ANH vol. 68 n.º 270, 1985, biblat.unam.mx) sigue dando el 9-oct-1557. Columnas de prensa regional (Diario de los Andes) dicen que la fecha se fijó para el cuatricentenario y que un libro sobre García de Paredes (conde de Canilleros) concluye principios de 1558. Son opinión; libro NO visto.
+- Documento de asentamiento del 27-oct-1570 («fundación y reedificación»): solo por cita de prensa regional; favorece 1570 (Briceño). No visto.
+- Rebelión de Miguel: Ramos Guédez (AGN, Encomiendas; informaciones de Francisco Fernández Escorcha y Juan Angulo de Villegas) atribuye la muerte a Diego de Escorcha; cinco capitanes Diego; 1553 año clave; rebelión dic 1552–inicios 1553. Documentos NO vistos. Wikipedia/Ortega→García de Paredes queda como versión discrepante; probanza de Ortega no vista (en-wiki la liga a la entrada RAH, dbe.rah.es/biografias/21231, sin abrir).
+- Pendiente: Ramos Guédez (el texto visto no indica revista ni año); Wikipedia sigue en 12 menciones (fuentes/cuerpo) en esta crónica.
