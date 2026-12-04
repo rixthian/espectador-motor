@@ -820,3 +820,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Corrección (ES+EN, 8 cambios): 1756 queda como llegada de Solano a la zona, no como fecha firme de la comprobación. Ficha: «comisión de límites, desde 1756». Línea de tiempo reescrita. Añadidas dos fuentes (Humboldt, SGE). Comprobado en el feed: cada texto nuevo 1 vez, sl-pie 2, sl-v 2.
 - Dato por vigilar (no está en el texto): desde dónde salió Román. Humboldt dice Carichana; un texto de la Univ. Nacional de Colombia dice Cabruta. Salida: 4 de febrero de 1744 (Humboldt, Haro Cuesta); otro estudio da 14 de enero como decisión. Regreso: 15 de octubre de 1744.
 - Lección: una fecha de «verificación» heredada de una enciclopedia antigua se contrasta con el testigo principal (Humboldt) y con estudios recientes; si difieren, se distingue «llegada» de «comprobación».
+
+## Auditoría 74 — Crónica 2 (Atures)
+- Latitud: Humboldt da DOS valores para Atures en el mismo Viaje (traducción de Williams, vol. V): 5° 37′ 34″ en el pasaje sobre el error de Gumilla (dice que Gumilla se equivocó «en más de 5° 10′», creyendo estar en 1° 4′), y 5° 38′ 4″ en la nota sobre la posición de la misión (alturas meridianas de Canopo y la Cruz del Sur). Gumilla situaba la misión en 1° 30′ y Gilij en 3° 50′. El texto solo traía el primer valor; ahora anota ambos y explica cuál usa (diferencia de unos 30″).
+- Caulín p. 72: la nota de Humboldt dice que la expedición de Solano subió nueve champanes «en 1743». Ya estaba tratado en el texto (8 champanes según Perera; 1756 según los documentos). Nada que corregir.
+- Galán: Perera (Procesos 41) lo llama cosmógrafo y da «noviembre de 1755» (sin día); el 28 de noviembre es de Haro. Un estudio de la Universidad Nacional de Colombia lo llama «geógrafo Juan Galán». Añadidos ambos datos y la fuente (solo fragmento visto).
+- Comprobado en el feed: cada texto nuevo 1 vez, sl-pie 2, sl-v 2. Editadas ES+EN (6 cambios).
+- Lección: una cifra de Humboldt puede aparecer dos veces con valores distintos en la misma obra; se citan ambas con su origen antes de elegir una. Los títulos de los expedicionarios varían de una fuente a otra: se atribuye cada uno.
