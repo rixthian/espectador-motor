@@ -441,3 +441,13 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Fuente Wikipedia sustituida por nota de contraste con Perera. «Wikipedia no se usa como autoridad.»
 - Pendiente no verificado en esta crónica: Caulín (nueve champanes) y la nota de 1743 de la traducción inglesa de Humboldt ya estaban tratadas antes; no se tocaron. La entrada «Fundación Empresas Polar» no se pudo abrir (bibliofep bloqueado).
 - Lección técnica: en el REPL, `load(id, '2')` sobrescribe la variable global `t2` (la pestaña de eedh.us). Usar claves 'c2', 'c1', etc. y no '2'. Se recreó con `browser.tabs.create('https://www.eedh.us/', {active:false})`.
+
+## Auditoría 42 — Crónica 1 (Gumilla), 4 dic 2026
+- Única mención de Wikipedia: la fuente «fechas de nacimiento, cargos y muerte». Reemplazada por Cervantes Virtual, Donís Ríos (BANH 69, n.º 273, 1986) y el artículo de la Sociedad Geográfica de Colombia; la nota dice que Wikipedia no se usa como autoridad.
+- Nacimiento 3 mayo 1686 (Donís Ríos); el texto sogeocol deduce 1687 o 1688 del registro de embarque de 1705 (18 años). Edad en 1705: «dieciocho o diecinueve, según la fuente». Quitado «a los 29 años» (cuenta hecha desde 1686) y «a los veintinueve años» del cuerpo.
+- Noviciado: 1702 (Cervantes Virtual, Biografías y Vidas) vs 13-jun-1704 (Diccionario de Historia de Venezuela). Dicho en el texto.
+- Rector: Cartagena (Biografías y Vidas, manresa-sj.org) vs Tunja (texto sogeocol, según la portada del libro). Dicho en cuerpo e infobox; no se decide.
+- Muerte: 1750 en Los Llanos (Cervantes Virtual). El «16 de julio» solo aparece en Hispanopedia/Lecturalia (derivados de Wikipedia): quitado de cuerpo, infobox y línea de tiempo; nota «el día exacto no se ha podido confirmar».
+- Procurador 1738-1743 se mantiene (1738: Biografías y Vidas, manresa; regreso 1743: sogeocol). Superior 1724-1730 no estaba en el texto y no se añade (solo Hispanopedia).
+- Incoherencia interna corregida: el dek decía «treinta años» en los Llanos y el cuerpo «veintitrés»; ahora «más de veinte años».
+- Lección REPL: si `edit` falla con «tab is not fronted», cerrar pestañas viejas de Blogger (`browser.tabs.close`) y reintentar; comprobar siempre el feed, no la captura.
