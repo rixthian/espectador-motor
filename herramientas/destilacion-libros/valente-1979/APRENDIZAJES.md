@@ -592,3 +592,23 @@ Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häber
 - «Fiebres desde septiembre de 1754» (Crónica 2): se sostiene. RJB-CSIC y Puig-Samper recogen fiebres y recaídas en Cumaná en el último trimestre de 1754; hubo otro episodio en septiembre-octubre de 1755 en Guayana/Caroní. La Crónica 2 no se cambia.
 - Crónica 8 corregida (ES+EN): origen de la misión (Wikipedia y JSTOR lo cuentan como petición del lado español, Puig-Samper como propuesta de Linneo; documento original pendiente); retirado «el mejor y el más amado» (solo consta «más amado», SBL); retirado «gracias a sus dos ayudantes» (no hallado en fuentes; consta que los manuscritos están en el Real Jardín Botánico y Linneo recibió copias de Madrid); añadidas tres fuentes (SBL, JSTOR, RJB).
 - Pendientes: Dunér/Lund llama «Purísima Concepción del Caroní» a las ruinas de la misión (nombre posterior según Populär Historia); Medina Rubio y RJB difieren en la llegada a Guayana (3 mayo / 29 abril); inventario de bienes original; confirmar con Puig-Samper (core.ac.uk dio 403) el pasaje del origen de la misión; RAH sin consultar.
+
+## Auditoría 58 — Crónica 1 (Gumilla)
+
+**Qué se corrigió en la Crónica 1 (ES+EN, verificado en el feed):**
+- Inicio de las misiones: «hacia 1715 o 1716 según la fuente» y fin «1737 o 1738»; años en la Orinoquía: «entre 21 y 23», ya no «unos 23».
+- Procurador: 1738-1743 (Illes i Imperis, SVHM, Del Cairo) frente a 1739-1743 (Fundación Polar); ambas cifras en la ficha.
+- Cuándo supo Gumilla de la conexión hallada por Román: ya no se afirma «1743» como hecho. Se muestran las versiones (Castro Roldán/Backer: 1743, y el hallazgo en 1740; tesis UAB: 1744 en Cartagena; viaje documentado de Román: 4 feb-15 oct 1744, Haro Cuesta). Las fechas no encajan; documento original pendiente.
+- Muerte: la frase «el día exacto no se ha podido confirmar en fuentes académicas» era falsa. La RAH (Diccionario Biográfico) y la Fundación Polar (DHV) dan el 16 de julio de 1750. Lugar distinto: RAH, Llanos del Orinoco; Polar, San Ignacio de Betoyes.
+- Fuentes: se quitó la afirmación de que 16 de julio de 1750 y los cargos «solo aparecen en sitios derivados de Wikipedia» (desmentida). Se añadieron RAH, Polar, Illes i Imperis, SVHM, Haro Cuesta y la tesis UAB 2024.
+
+**Discrepancias entre fuentes (cada cifra atribuida, ninguna zanjada por nuestra cuenta):**
+- Inicio de misión 1715 (Sogeocol, RAH, Illes i Imperis, biografiasyvidas) / 1716 (Polar, Gumilla.org–Rey Fajardo). Fin 1737 (RAH, Polar, Illes) / 1738 (Sogeocol).
+- Rector: Cartagena 1737-1738 (Polar, SVHM) / Tunja (portada, edición Sogeocol).
+- Regreso: Cádiz feb 1743 con ocho religiosos (Sogeocol) / «siete jesuitas más» (derivados de Wikipedia, SVHM).
+- Descubrimiento del Casiquiare: 1740 (Castro Roldán/Backer) / 1744 (Haro Cuesta, ULA-Röhl); un artículo de Rey Fajardo lo atribuye a Bernardo Rotella (choca con Román).
+- Sogeocol: «treinta y seis años en Indias y veintiséis en misiones» al ser procurador (≈1741): cifra que no cuadra con las demás.
+
+**Pendientes (documentos primarios no vistos):** Informe del P. Román 1749 (ANH, Caracas); relación «Descubrimiento de la comunicación…» 1744 (ANB, Reales Cédulas t. 14); título completo de la tesis UAB; lugar exacto de la muerte.
+
+**Lección:** una frase del tipo «solo aparece en sitios derivados de Wikipedia» es una afirmación negativa muy fuerte; hay que buscar en diccionarios biográficos institucionales (RAH, Polar) antes de escribirla. Y ante fechas que no encajan, mostrar las versiones con su fuente en vez de elegir una.
