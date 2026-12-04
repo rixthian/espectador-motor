@@ -851,3 +851,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Cabruta: fragmento de «Misión de los capuchinos en los llanos de Caracas» (Fuentes para la historia colonial de Venezuela) habla de una casa capuchina con misioneros enfermos 1767-1771; solo vimos el fragmento (añadido a fuentes).
 - Sin confirmar: que «Guayana y el gobernador Centurión: 1766-1776» (ANH, 1984) sea la misma obra que la tesis de 1984.
 - Lección: cuando dos fuentes serias dan fechas distintas, no elegir en silencio: atribuir cada una y decirlo en la cronología también, no solo en el cuerpo.
+
+## Auditoría 78 — Román 1744: punto de partida y duración (Cr1 y Cr19)
+- El título de la relación de Román, tal como lo cita Rey Fajardo (2014, nota 86): «viaje de Carichana al Río Negro: desde el 4 de febrero hasta el 15 de octubre de 1744». Por eso Cr1 y Cr19 decían «de Carichana».
+- Un texto de la Universidad Nacional de Colombia (2012) dice que salió de Cabruta el 4 de febrero. Humboldt sitúa su misión de Pararuma cerca de Carichana. No se resuelve: se anotan las dos versiones en ambas crónicas.
+- Duración: del 4-feb al 15-oct son ocho meses y once días; Humboldt y otras fuentes dicen siete meses; el texto de la UNAL dice ocho meses en dominios portugueses; una traducción de un documento portugués (Wright 1991) habla de tres meses en el arrayal del Río Negro. Cifras de estancia distintas no son contradicción del viaje total: medir siempre «qué mide cada fuente».
+- Alerta de atribución: un artículo divulgativo (El Ucabista, 2024) atribuye el hallazgo del Casiquiare a Bernardo Rotella en 1744; Rey Fajardo 2014 lo atribuye a Román. Rotella hizo el mapa de 1747. No usar esa atribución.
+- Lección: el título de un documento fija sus propias fechas y su lugar de origen; una paráfrasis posterior puede cambiar uno y otro.
