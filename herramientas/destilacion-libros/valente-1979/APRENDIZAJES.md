@@ -678,3 +678,10 @@ Pendiente (no escrito):
 - Origen de la cifra 1767 en Arellano (1982) y Ramos (2016 [1946]) sin consultar.
 
 Lección: cuando un artículo dice "no resolvemos la diferencia" entre dos fuentes, volver a leer la fuente: a veces la diferencia es de nombre (oficio/orden) y desaparece al leer el texto completo.
+
+## Auditoría 63 — Crónica 13 (El lago que no estaba)
+- Leída la página 6 de Schomburgk, *A Description of British Guiana* (Londres, 1840), en Google Books. Contiene dos cosas: (1) la idea de un antiguo lago interior ("inland sea") y la pregunta de si de ahí viene la fábula del Parime y El Dorado; (2) que el lago Amucu, en lluvias, inunda las tierras bajas vecinas y sus aguas van en parte al Rupununi y en parte al Rio Branco. NO presenta la inundación como origen del mito del Parime.
+- La Wikipedia en inglés ("Lake Parime") apoya la cita del lago antiguo en la p. 6 (nota 46), pero la idea de "sabana inundada = origen del mito" va en otra nota (nota 45, Watkins y otros, que no vimos). Su "Schomburgk 1840" es año de publicación, no de visita (estuvo en Amucu a fines de 1835).
+- Artículo corregido (ES+EN): ya no dice que no vimos la *Description*; dice que se leyó la p. 6, qué contiene y que la atribución de la Wikipedia no se pudo confirmar en esa página. Fuente nueva añadida; cronología y nota de método ajustadas ("no el libro entero").
+- Pendiente: Watkins y otros (nota 45 de la Wikipedia), Harris y Villiers (2017) para Horstman, Amodio 1995 en el original; el resto de la *Description* (solo se vio la p. 6).
+- Lección: cuando el artículo dice "no vimos" una fuente, volver a intentarla; muchas veces está libre en Google Books y la corrección resulta distinta de lo que decía la Wikipedia.
