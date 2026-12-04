@@ -411,3 +411,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Gumilla: 3 mayo 1686 (Donís Ríos, Boletín ANH n.º 273, 1986). Discrepancia: texto de la Academia de Ciencias Geográficas de Colombia (sogeocol.edu.co, sin autor visible) dice «1687 o 1688» y cita el registro de embarque de 1705 con 18 años. Anotada sin decidir. Ingreso en la Compañía 1702 (Biografías y Vidas, Cervantes Virtual) vs 13-jun-1704 (Polar, Polígrafos): ya anotado. Muerte 1750; día 16 julio solo en Lecturalia/Hispanopedia.
 - Aviso: una fuente portuguesa (dl.uc.pt «quem notificou para a Europa») fecha el viaje de Román en «1643» (probable errata de 1743/44); no usada.
 - Pendiente: Wikipedia sigue citada para Casiquiare (Román 1744, Humboldt ~1800) y biografías; Humboldt 1799 vs 1800; sub-fuente de la bio «Biografías y Vidas, Lecturalia y Wikipedia».
+
+## Auditoría 38: Crónica 17 (Oviedo y Baños, el hombre) — 2026-12-04
+- Solo 2 menciones de Wikipedia (ES) y ambas eran sobre Salamanca. RAH (dbe.rah.es/biografias/7661): nació en Santafé de Bogotá, educado en Lima y Caracas con su tío el obispo, «no una formación universitaria»; murió el 20-nov-1738 (el encabezado de la RAH dice 22; ya anotado).
+- es-wiki HOY dice «fue profesor de Derecho Canónico en la Universidad de Salamanca» y «educado en Lima» (atribuye al hijo la carrera del padre, salmantino y doctor en cánones según RAH). en-wiki no menciona educación. El texto decía «la ficha de Wikipedia lo muestra como educado en Salamanca»: no pudimos releer la ficha hoy (WebFetch no ve infobox). Reescrito a lo verificado + aviso de que una consulta anterior de la ficha lo mostraba así.
+- Wikipedia añadida como fuente explícita «solo para señalar lo que dice», no autoridad.
+- Fechas de nacimiento: RAH diciembre 1671 (otras fuentes solo 1671). Sin cambio.
+- Pendiente: Parra León/Picón Febres de primera mano; Tesoro de noticias 1703 vs 1710; Yanes 1840 (ver otros).
