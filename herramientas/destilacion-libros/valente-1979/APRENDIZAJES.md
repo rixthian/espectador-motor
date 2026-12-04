@@ -612,3 +612,18 @@ Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häber
 **Pendientes (documentos primarios no vistos):** Informe del P. Román 1749 (ANH, Caracas); relación «Descubrimiento de la comunicación…» 1744 (ANB, Reales Cédulas t. 14); título completo de la tesis UAB; lugar exacto de la muerte.
 
 **Lección:** una frase del tipo «solo aparece en sitios derivados de Wikipedia» es una afirmación negativa muy fuerte; hay que buscar en diccionarios biográficos institucionales (RAH, Polar) antes de escribirla. Y ante fechas que no encajan, mostrar las versiones con su fuente en vez de elegir una.
+
+## Auditoría 59 — Crónica 6 (capuchinos catalanes en Guayana)
+
+**Qué se corrigió (ES+EN, verificado en el feed: 14 cambios, todo nuevo=1, antiguo=0):**
+- Caruachi 1817: la crónica decía «las fuentes no coinciden en cuántos». Había cifras. Una obra capuchina (Los franciscanos capuchinos en Venezuela, t. II, Misión de Cumaná; bidicap.org, registro BCCCAP…504; autor NO visible en la copia) da: 34 religiosos presos y llevados a Caruachi; 14 muertos de viruela y privaciones; 20 ejecutados el 7 de mayo de 1817 (18 misioneros y 2 enfermeros) por los indios de la guarnición; 7 huyeron y 2 de ellos murieron en el viaje. Serafín de Arens (superviviente, carta desde Martinica, vía Osorio-Bortolussi 2021 que cita Carrocera III, p. 325): 41 misioneros vivos a fines de febrero, 34 muertos, 20 a lanza y machete en Caruachi. Cuadra: 41 = 34 presos + 7 huidos.
+- Responsables (versiones, ninguna zanjada): Obando 1828 culpa a Bolívar; obispo de Popayán lo defiende y señala a Piar, Lara y Monzón; el vicario Blanco no nombra culpable; Piar desaprobó el hecho y lo atribuyó a Bolívar; rumor de Baralt y Díaz sobre una frase de Bolívar; Torrente culpa a Piar (22 muertos); la biografía de Piar de la BNV niega premeditación; J. D. Díaz dice que Piar actuó por instrucciones de Bolívar; el diario de Piar no menciona el hecho (Osorio-Bortolussi); leyenda de Peraza (orden de «despachar» mal entendida) tratada como leyenda y no usada.
+- Reparto de territorios entre las tres órdenes: la crónica daba solo 1732 (Reja y Fistel). Del Cairo y Rozo (2006) y Donís Ríos (Montalbán, UCAB) hablan de convenio/concordia de 1734, aprobada luego por el rey. Un artículo de prensa local da el 20 de marzo de 1734 en Santo Tomé (no usado: fuente débil). Ahora: «1734 (o 1732)», sin decidir si fue uno o dos actos.
+- Línea de tiempo: se quitó «1735 Taricura destruye San Antonio de Caroní», sin respaldo. Un artículo de prensa local (Primicia, 2025) dice lo contrario: en 1735 Taricura atacó Mamo y, al llegar a San Antonio del Caroní, los caribes huyeron. Se dejó 1733 (informe que dice que Taricura recibió ayuda de algunos holandeses), que sí sostiene el cuerpo del texto.
+- Fuentes añadidas: obra capuchina, Osorio-Bortolussi 2021, biografías de Piar (BNV), Donís Ríos, Del Cairo y Rozo.
+
+**Discrepancia menor:** fecha de la matanza 7 de mayo (obra capuchina, El Debate 2026) frente al 6 de mayo (columna de El Nacional, que además cuenta 20 más 2 enfermeros indígenas). Se usó el 7.
+
+**Pendientes (no vistos):** relación de Duarte Level (sobre la que se apoya el detalle del 7 de mayo); Carrocera III, p. 325 (carta de Arens); autor de la obra capuchina; cartas originales de 1750-1758 y los capítulos de De Gruyter (no re-verificados en esta auditoría); cifra de 21.246 indios de 1816; mapa de 1779 y «doce años de residencia» (nota de Strickland).
+
+**Lección:** una frase «las fuentes no coinciden» hay que comprobarla con una fuente de la propia orden: en este caso la obra capuchina y la carta del superviviente sí daban cifras claras y coherentes entre sí. Y toda línea de la cronología debe poder rastrearse al cuerpo del texto o a una fuente.
