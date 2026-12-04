@@ -209,3 +209,10 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - NO verificado: la auditoría pedía «guayanés» y «1905; 2.ª ed. 1913-1914». Solo Wikipedia da 1905 para el tomo I; no lo usé. Haro no da edición de 1905. Pendiente: confirmar año de primera edición con ficha de biblioteca (BNV/Harvard) antes de afirmarlo.
 - Corregido ES+EN; la nota de método (pie) ya decía que la cita llega solo vía Haro: sin cambios.
 - Aprendizaje: las ediciones modernas de Tavera Acosta tienen otra paginación que la de 1905; citar siempre con la edición.
+
+## Audit 55: Crónica 15 «Medewadi» (4 dic 2026)
+- Error: «el último conflicto, entre los propios ye'kwana». Fuente primaria leída (biblat.unam.mx, Antropológica 99-100, 2003, pp. 73-95, resumen e introducción): «el último conflicto bélico en la región, el cual ocurre entre los Ye'kwana y los Sanema». Abstract en inglés igual.
+- Corregido ES+EN → «último conflicto bélico, entre los ye'kwana y los sanema».
+- Matiz del propio artículo (no puesto en el texto): los Sanema se enfrentaron a los Ye'kwana desde fines del s. XIX hasta mediados del XX; jefe ye'kwana Kalomera (Gheerbrant 1948). Silva Monterrey 2018 (Anuário Antropológico 43-2, p. 35): los ye'kwana vencen a los sanema hacia fines de los años 1950. Fecha «principios del siglo XX» se mantiene como la da el resumen; posible matiz futuro en la Crónica del caucho.
+- Rango de páginas: el artículo impreso dice 73-95 (PIB lo da 73-96): se mantiene 73-95.
+- Aprendizaje: aquí sí se pudo leer la fuente original (PDF en biblat); la nota del pie «solo resumen e introducción» sigue siendo honesta, aunque ahora leímos más (pp. de la guerra Ye'kwana-Sanema).
