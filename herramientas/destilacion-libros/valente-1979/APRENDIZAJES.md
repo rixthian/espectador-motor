@@ -369,3 +369,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Longitud/caudal del Caura: 723 km, 52.000 km², 3.544 m³/s son de Wikipedia; EcuRed y Hispanopedia las copian (no independientes). Una enciclopedia lituana (VLE) da 745 km, 52.000 km², ~2.700 m³/s. Añadido como contraste.
 - Quedan sin verificar: Salto Pará 64 m y 5.608 m de ancho (World Waterfall Database vía Wikipedia; sospechoso); caudal del Orinoco 32.760 m³/s; la imagen «cifras-del-caura» mezcla 6.250 (2001) con 7.997 (2011) en una sola tarjeta («6.250 a 7.997»): rehacer con años.
 - Aprendido: dos números distintos pueden ser dos años y no dos fuentes discrepantes; mirar la fecha antes de llamarlo discrepancia.
+
+## Audit 33: Crónica 16 (Centurión y la noche de 1775)
+- Post 8118680676344141077, ES+EN, verificado por feed.
+- 1744 vs 1759 (primera mención ye'kwana): 1744 queda respaldado fuera de la Wikipedia por un extracto de un libro de University of California Press en Project MUSE (muse.jhu.edu/books/9780520910638, cap. "The People"): el informe del jesuita Manuel Román, 1744. 1759 es lo que lee Silva Monterrey (cita a Coppens). Conjetura anotada: son dos cosas distintas (informe misionero vs crónicas de la Expedición de Límites). No vimos a Coppens. Autor del extracto no identificado.
+- Funes: la Wikipedia (Night of the Machetes) da el 8 de mayo de 1913; un agregador (time.graphics) da "24 de abril" y "460 muertos": no se usa. Cifras de la noche según la Wikipedia: Alcalde 65, Rivera >100 (novela La vorágine), Tavera Acosta 130, González Gómez >400, "480 en los registros de Funes". Libros no vistos.
+- Captura/fusilamiento: Botello, Oldman, "Los movimientos antigomecistas en el llano venezolano (1914-1921)", Boletín ANH vol. 80 n.º 317, 1997, pp. 207-215 (biblat.unam.mx): Arévalo Cedeño cruza el 31-dic-1920 y toma Atabapo; Funes acusado de >400 supuestos crímenes; el artículo da 1921 como muerte de Funes sin reconciliarlo con dic-1920.
+- "Unos 2.000 makiritare muertos": la Wikipedia lo atribuye a Bernucci (estudio sobre La vorágine), no a un estudio etnohistórico. No hay respaldo histórico visto. Pendiente: Tavera Acosta (Río Negro) y González Gómez en origen.
+- Pendiente Crónica 16: Civrieux 1970 y Barandiarán 1979 en origen; AGI partes de Centurión 1775-76; "y 1776" sigue sin estudio.
