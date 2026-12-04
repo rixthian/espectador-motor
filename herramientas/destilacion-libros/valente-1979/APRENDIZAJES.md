@@ -433,3 +433,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Hecho: frase ES+EN con febrero de 1817 y Upata; fuente Wikipedia sustituida. El texto ya trataba el número de muertos y la responsabilidad como no resueltos; no se tocó.
 - Discrepancia anotada: Wikipedia (San Félix) dice que las misiones fueron base de los realistas y luego de los revolucionarios; coincide en lo esencial. La fecha 17 feb (Fitzgerald vencido) y 6 feb (Upata) vienen de Hispanopedia/Wikipedia, no usadas.
 - Pendiente: el artículo de Redalyc no abrió con WebFetch; se leyó la copia de Dialnet.
+
+## Auditoría 41 (Crónica 2, «El raudal que no se dejaba pasar») — 4 dic 2026
+- Mención de Wikipedia: fuente «Wikipedia en español. «Expedición de Límites del Orinoco»». Los datos que podían venir de ahí están en la Parte IV (convoy de Solano, cifras, fechas).
+- Perera, «La expedición de límites de 1750 en la Guayana española» (Dialnet 5764614) los confirma: Solano salió en febrero de 1756 de «Ciudad Guayana» (así lo escribe Perera; no se interpreta); 8 champanes de carga, 1 piragua de cocina, 3 falúas, 3 piraguas, 3 curiaras; 126 indígenas y 13 soldados; 28 de marzo de 1756, «decantado imposible», tres días y medio; Maipures a ~60 km; jefe guaipunabi «Cuseru (Crucero)». Sánchez Galán murió en noviembre de 1755 en Atures. Barcos frente a Cumaná el 8 abr 1754; Iturriaga escribe desde Cumaná el 28 abr 1754.
+- Dos retoques: (1) Löfling «murió de fiebres» pasa a «murió en febrero de 1756, después de estar con fiebres desde septiembre de 1754» (Perera no da causa explícita de la muerte). (2) El jefe es Cuseru en Perera y Cruzero en Frechione (Crónica 8): añadido «Crucero o Cruzero, según la fuente».
+- Fuente Wikipedia sustituida por nota de contraste con Perera. «Wikipedia no se usa como autoridad.»
+- Pendiente no verificado en esta crónica: Caulín (nueve champanes) y la nota de 1743 de la traducción inglesa de Humboldt ya estaban tratadas antes; no se tocaron. La entrada «Fundación Empresas Polar» no se pudo abrir (bibliofep bloqueado).
+- Lección técnica: en el REPL, `load(id, '2')` sobrescribe la variable global `t2` (la pestaña de eedh.us). Usar claves 'c2', 'c1', etc. y no '2'. Se recreó con `browser.tabs.create('https://www.eedh.us/', {active:false})`.
