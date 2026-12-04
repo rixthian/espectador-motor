@@ -841,3 +841,13 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Añadidas a Fuentes: Humboldt trad. Alvarado y Röhl (BVC 1942) y trad. Williams (1821, vol. V), solo para la cifra de Atures.
 - Lección: una corrección que decimos haber hecho hay que revisarla cuando aparece un dato nuevo; «corregimos» puede dejar de ser verdad.
 - Siguen abiertos en Cr9 (sin tocar): Concordia 1734/1736, 22 expulsados, desembarco en La Guaira (4 u 8 ago), Dominus ac Redemptor (21 jul 1773), Pombal 1755/1758, Cabruta 1774/1781, y la «p. 12» del tomo V inglés sin verificar.
+
+## Auditoría 77 — Crónica 9 (Concordia, expulsados, Centurión, Cabruta)
+- Concordia de Guayana: firmada en Santo Tomé el 20-03-1734 ante el gobernador Carlos Sucre; Real Cédula de aprobación 16-09-1736. Un artículo de 2022 la sitúa en Caracas el 28-11-1736 y Haro menciona una de 1732: se anota la discrepancia y se sigue a Rey Fajardo y Haro (citan el AGI).
+- Barco de 1768: Rey Fajardo recoge que el padre Velasco habla de la fragata «La Caraqueña» y los documentos oficiales del navío «San Pedro y San Pablo».
+- Los 22 expulsados según Rey Fajardo = 9 de Casanare + 5 del Meta + 8 del Orinoco (los ocho de la crónica). La «nota de cautela» pasa a explicación atribuida.
+- Cifra de 8.621 (Haro, 1771) = informe de Centurión del 20-04-1771, misma obra de González del Campo (p. 136); sigue pareciendo dígito invertido frente a 8.261.
+- Fechas de Centurión: diccionario Polar (posesión 25-11-1766; teniente 1-1-1767) frente a Haro (25-12-1766; comunicación de Iturriaga 2-1-1767). Se dan las del diccionario y se anota Haro, en texto y en cronología.
+- Cabruta: fragmento de «Misión de los capuchinos en los llanos de Caracas» (Fuentes para la historia colonial de Venezuela) habla de una casa capuchina con misioneros enfermos 1767-1771; solo vimos el fragmento (añadido a fuentes).
+- Sin confirmar: que «Guayana y el gobernador Centurión: 1766-1776» (ANH, 1984) sea la misma obra que la tesis de 1984.
+- Lección: cuando dos fuentes serias dan fechas distintas, no elegir en silencio: atribuir cada una y decirlo en la cronología también, no solo en el cuerpo.
