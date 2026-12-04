@@ -648,3 +648,18 @@ Discrepancias que se dejan dichas, no resueltas:
 - La misión del Caroní: el resumen de Lund menciona las ruinas de la Purísima Concepción del Caroní cerca de Ciudad Guayana; todas las fuentes sobre la muerte dicen San Antonio de Caroní. No se tocó.
 
 Lección: una fecha que una fuente da solo por el día («el 22») no se completa con el mes del párrafo anterior. Se contrasta con una segunda fuente o se dice que falta el mes. Y cuando se corrige una crónica, hay que buscar las referencias cruzadas a ese dato en las demás.
+
+## Auditoría 61 — Crónica 2 (El raudal que no se dejaba pasar)
+
+Verificado contra Williams (1821), tomo V (traducción de Humboldt):
+- Latitud de Atures 5° 37′ 34″ N: confirmada. Humboldt dice que Gumilla se equivocó en "más de 5° 10′"; el artículo decía solo "más de cinco grados". Corregido a "cinco grados y diez minutos".
+- Nota sobre Caulín (Historia corográfica, p. 72, nueve champanes): confirmada en la nota de Williams. El artículo ya señalaba, en la Parte VI y en «Mitos y verdades», que la misma nota fecha en 1743 la expedición de Solano; no se repitió.
+- Ni Gumilla, ni Gilij, ni Caulín pasaron el raudal de Maipures: confirmado.
+- Sánchez Galán: murió en Atures el 28 de noviembre de 1755 (Haro). Añadido el día con atribución.
+
+Pendiente (no escrito en el artículo):
+- Humboldt da otra latitud de Atures en el cap. XX (5° 38′ 4″, por alturas de estrellas): no verificada en el texto, sin añadir.
+- Carmona (carta citada en «Pedro Virgili y Pehr Löfling») describe a Galán como teniente coronel de Artillería; Perera y Haro lo llaman cosmógrafo. Discrepancia sin resolver.
+- Texto propio de Caulín (p. 72) no consultado; el artículo sigue citándolo vía Humboldt.
+
+Lección: antes de añadir una aclaración, buscar si el artículo ya la hace en otra sección (casi duplico la nota del 1743).
