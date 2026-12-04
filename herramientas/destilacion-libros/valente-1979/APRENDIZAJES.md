@@ -795,3 +795,16 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 **Lecciones:** un dato de lugar (Archivo de Indias) no se afirma sin ver el catálogo; un día exacto copiado de memoria hay que verificarlo o quitarlo; «llegar a un lugar» y «llegar al río» son hechos distintos en una biografía de misionero.
 
 **Pendiente Cr3:** Civrieux / Ruiz Blanco cap. 4 (no visto en el original); «otro crítico» sin nombre; 4.500 pesos; día 8 de mayo de 1656 y libro exacto; paradero del manuscrito original.
+
+## Auditoría 71 — Crónica 5 (Gilij)
+
+**Confirmado con fuentes (Treccani DBI vol. 54, RAH, Tovar/Pérez en BRAE, Hoff 1955, Del Rey Fajardo):** nace en Legogne en 1721 (Treccani 26-jul, RAH 27-jul; el post solo da el año); entra en la Compañía en 1740; sale de Cádiz en 1743 con Gumilla (amistad estrechísima); teología en Bogotá y tres años de retórica; ordenado en 1748; llega a La Encaramada el 1-mar-1749; 18 años de misión; superior 1761-1765; La Guaira 4-ago-1767 a marzo de 1768 (Tovar); rector en Montesanto y Orvieto; Azara le abre fuentes en Roma; nueve lenguas matrices con sus nombres; treinta y nueve lenguas (Hoff); veinte variedades caribes y siete maipures más el moxo; libro de las lenguas en el tomo III, pp. 135-213; Jones 1786.
+
+**Correcciones (ES+EN):**
+1. Muerte: la RAH y Hervás dan el 10-mar-1789, pero Treccani dice que día y mes no están atestiguados (otra web dice el 19). Ahora el infobox atribuye la fecha a la RAH, la línea de tiempo a Hervás y la Parte VI añade la reserva de Treccani.
+2. Traducción: Tovar tradujo los tomos I a III (Caracas, 1965). El tomo IV lo tradujeron Romero y Bruscantini en Bogotá, 1955. Antes se decía solo «Tovar, 1965» como si fuera toda la obra.
+3. La Guaira: la línea de tiempo decía «agosto de 1767: expulsión». Lo documentado es que llega a La Guaira el 4 de agosto y pasa siete meses; se escribe «1767» y se separa cada hecho.
+
+**Lecciones:** cuando una fuente (Treccani) y otra (RAH) discrepan en un día exacto, se atribuye cada una y no se elige en silencio; una traducción «de la obra» hay que precisar de qué tomos; una fecha de llegada a un lugar no es la fecha de un decreto.
+
+**Pendiente Cr5:** el año del hallazgo arawak (1782 el año del tomo, 1783 según Oxford y Wikipedia); página 208 y páginas 210-211 sin cotejar en el ejemplar; los cinco manuscritos según Hervás; Mooney 1912 (hacia 1840); fecha de salida de Cádiz (Zarco habla de abril de 1741 hacia Sevilla); Key (cita de 1997 vista vía Pérez, no en el original).
