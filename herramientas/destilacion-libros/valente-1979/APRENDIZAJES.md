@@ -743,3 +743,20 @@ Hallazgos que quedan abiertos en otras crónicas:
 - Crónica 16: «el capítulo 1 nombraba [a Funes]» es ambiguo; Funes se nombra en la Crónica 15.
 - Crónica 2: la ficha cita «Madrid, 1741; ed. ampliada 1745» sin decir cuál edición se leyó; la Crónica 19 dice que solo se leyó la de 1745.
 - Pendiente de fuente primaria: Humboldt, relato personal, tomo V p. 12 (cifra de 320 en Atures), no visto en el original.
+
+## Auditoría 68 — Crónica 9 («Ocho jesuitas y un pliego sellado»)
+Fecha: 2026-12-04. Post 4421621182648982843. 17 correcciones ES+EN, verificadas en el feed (longitud final 67757).
+
+Correcciones:
+1. Entradilla: decía «pliego guardado sin abrir más de un mes». Contradecía la Parte I. Ahora: recibido el 30 de mayo; abierto el 14 de junio según la cronología de Rey Fajardo.
+2. Decreto de expulsión: el texto impreso de 1767 (Colección del Real Decreto, Imprenta Real de la Gazeta; edición digital Cervantes Virtual) dice «En el Pardo a veinte y siete de Febrero». Rey Fajardo (Estudios Eclesiásticos 79, 2004, p. 101) da el 20. Burgoa (Anuario Brigantino 26, 2003) anota que el 20 la Junta elevó la propuesta al rey y que el decreto se firmó el 27: posible origen de la diferencia. Se actualizaron ficha, Parte I y «Mitos y hechos». Se quitó «otras tres fuentes dan el 27», que no podíamos sostener.
+3. Casanare: el texto decía «reunió a los misioneros en Cravo el 6 de noviembre, ciento catorce días después». Del 21 de agosto al 6 de noviembre son 77 días, no 114. Rey Fajardo dice que gastó 114 días en cumplir la orden, y que informó el 6 de noviembre. Ahora se dan los dos datos y se avisa que no coinciden.
+4. Centurión: «veinte pueblos más» no figura en la entrada de Polar. La entrada dice: pueblos de españoles +4, 44 pueblos de indios fundados, 9.000 indígenas reducidos, según su relación de abril de 1776.
+5. Fuentes: se añadieron el decreto impreso y Burgoa. Mansutti: título tomado del índice de IRD; el índice dice siglos XVI y XVII, pero la crónica cita de ese capítulo fases de 1738 a 1788. Capítulo no abierto; páginas 69-100 sin verificar. Se dejó el aviso en la fuente.
+
+Lecciones:
+- Una cifra «X días después» hay que comprobarla con la resta de las fechas que la rodean.
+- Cuando un diccionario da cifras, copiarlas tal cual; «veinte» no estaba en la fuente.
+- Si dos fechas chocan, buscar el texto primario impreso (aquí, el decreto de 1767 en biblioteca digital) antes de escribir «no hay explicación».
+
+Pendientes (Cr9): Humboldt (47 indios, un matrimonio en 32 meses, interregno de 18 años, franciscanos desde 1785) sigue atribuido y sin ver el original; Concordia de 1734/1736, los 22 expulsados y el 4/8 de agosto en La Guaira vienen de Rey Fajardo, sin archivo propio; Dominus ac Redemptor 21 de julio de 1773 no se recontrastó; Pombal 1755/1758 queda como tesis de Rey Fajardo; Cabruta 1774/1781 solo de Polar.
