@@ -426,3 +426,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Dunér/Lund (Svenska Linnésällskapets årsskrift 2006, resumen): muerte el 22 feb 1756 en San Antonio de Caroní, enterrado bajo un naranjo, 27 años. Confirma el texto.
 - Hecho: reescrita la frase en ES+EN con las fechas de Puig-Samper y la discrepancia con Wikipedia señalada; fuente sustituida; nota sobre 31 vs 20 enero. «Para aprender el idioma» se quitó: solo aparece en Wikipedia.
 - Pendiente: la entrada RAH (historia-hispanica.rah.es/biografias/26765) no se pudo leer con WebFetch; no se cita.
+
+## Auditoría 40 (Crónica 6, «Los capuchinos catalanes en Guayana») — 4 dic 2026
+- Única mención de Wikipedia: fuente «Battle of San Félix (1817). Wikipedia, para la toma de las misiones del Caroní por Piar». El texto decía «a comienzos de 1817» y «base de abastecimiento».
+- Osorio-Bortolussi, J. A., «La Guayana venezolana como escenario geoestratégico en la guerra de Independencia (1810-1819)», Anuario de Historia Regional y de las Fronteras, vol. 29, n.º 1, 2024, pp. 65-86, DOI 10.18273/revanu.v29n1-2024004 (Dialnet 9284281): Piar, tras sitiar Guayana y Angostura en enero, tomó las misiones del Caroní en febrero de 1817 y puso cuartel en Upata; sacó reclutas, carne, caballos, mulas y armas; las misiones habían sostenido a la Corona y luego financiaron al ejército patriota. No vincula Caruachi con los frailes; dice que los capuchinos «habían sido asesinados por las fuerzas independentistas» y que fray Serafín de Arens sobrevivió y lo relató desde Martinica.
+- Hecho: frase ES+EN con febrero de 1817 y Upata; fuente Wikipedia sustituida. El texto ya trataba el número de muertos y la responsabilidad como no resueltos; no se tocó.
+- Discrepancia anotada: Wikipedia (San Félix) dice que las misiones fueron base de los realistas y luego de los revolucionarios; coincide en lo esencial. La fecha 17 feb (Fitzgerald vencido) y 6 feb (Upata) vienen de Hispanopedia/Wikipedia, no usadas.
+- Pendiente: el artículo de Redalyc no abrió con WebFetch; se leyó la copia de Dialnet.
