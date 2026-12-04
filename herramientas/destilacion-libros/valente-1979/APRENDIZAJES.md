@@ -725,3 +725,21 @@ Fecha: 2026-12-04. Post 2506322595562496973. 38 sustituciones (ES+EN), verificad
 - Regreso a América: Polar dice 1743 (misiones de los Llanos, San Ignacio de Betoyes); Biografías y Vidas y una tesis de la UAB, 1743; el resumen de la Biblioteca Virtual de Polígrafos lo pone tras la edición de 1745; Centro Gumilla, 1744-1750. Castro Roldán: en agosto de 1743 acababa de llegar a Santafé. Queda sin resolver cómo la edición de 1745 es «aumentada por su mismo Autor» si ya estaba en América. No se afirmó nada en el artículo.
 - Pistas no vistas: Ramos Pérez, «Las ideas geográficas del P. Gumilla…», Estudios Geográficos (Madrid) n.º 5 (1944), pp. 179-199; Román decidió el viaje el 14-I-1744 (Del Rey Fajardo, Dialnet 5576264); carta de Román a Gumilla, Cabruta, 11-VI-1741 (AGI Santo Domingo 634).
 - Informe original de la comisión de límites, Trévoux original, Hernández González (identificar el estudio), Whitehead y Whitaker (detalle) siguen sin verse.
+
+## Auditoría 67 — Crónica 20 (cierre de la serie, «Lo que callan las fuentes»)
+
+Método: se cargó el texto de las 20 crónicas vivas y se cotejó cada cifra, fecha y atribución del cierre contra las crónicas 1 a 19 ya corregidas. Fuera de las crónicas, solo se verificó fuera Funes (1913-1921: Wikipedia es/en, Noche de los machetes, fuentes locales coinciden en 8 de mayo de 1913 y fusilamiento en enero de 1921) y la cifra de Atures (la Catholic Encyclopedia también da 320 en tiempo de Solano y 47 en 1800).
+
+Corregido en la Crónica 20 (ES+EN, 24 cambios):
+- La Esmeralda: el cierre decía «1759, 1760, 1767 o 1768»; la Crónica 12 da 1758, 1760, 1767 y 1768 (1759-1760 es el viaje de exploración, no una fecha de fundación). Ahora dice quién da cada una (1758: Wikipedia en inglés, que Estraño/Arellano leen como exploración).
+- Arresto de 1767: se quitó «un pliego guardado más de un mes sin abrir». Según Rey Fajardo (Crónica 9), Centurión recibió el pliego el 30 de mayo, lo abrió el 14 de junio y llegó a Carichana el 2 de julio. Los «ocho misioneros» quedan atribuidos a Rey Fajardo.
+- Gumilla: la parte VI decía que solo se leyó el prólogo y unas páginas; la Crónica 19 leyó los dos tomos de 1745 (atención especial al prólogo y a pp. 40-44, 368 del t. I y 85-86 del t. II). Se añadió la reseña de Trévoux de 1748, conocida de segunda mano por Gomes dos Santos, y se aclara que no sería una retractación escrita por él. La línea de tiempo de 1750 recoge la muerte el 16 de julio (Polar y RAH).
+- Atures: 320 queda atribuido a la traducción inglesa de 1821 (Crónica 9); los atures no llegan «solo por un visitante» sino por misioneros y por Humboldt; el cementerio de Ataruipe es descripción de Humboldt; se quitó «lo único que quedó de ellos» (sobreafirmaba).
+- Funes: ya no «el primer capítulo del Caura» sino «la Crónica 15»; actuó desde 1913.
+- Expediciones de Centurión al Parime (1771-1775): atribuidas a Pouyllau (Crónica 13). La Esmeralda en 1800: «unos ochenta» habitantes.
+
+Hallazgos que quedan abiertos en otras crónicas:
+- Crónica 9: el resumen dice «pliego guardado sin abrir más de un mes», pero su propio cuerpo da recibo el 30 de mayo y apertura el 14 de junio. Corregir en la auditoría de la Crónica 9.
+- Crónica 16: «el capítulo 1 nombraba [a Funes]» es ambiguo; Funes se nombra en la Crónica 15.
+- Crónica 2: la ficha cita «Madrid, 1741; ed. ampliada 1745» sin decir cuál edición se leyó; la Crónica 19 dice que solo se leyó la de 1745.
+- Pendiente de fuente primaria: Humboldt, relato personal, tomo V p. 12 (cifra de 320 en Atures), no visto en el original.
