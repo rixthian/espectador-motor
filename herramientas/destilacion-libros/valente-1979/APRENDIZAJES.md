@@ -930,3 +930,11 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Perera (Dialnet 5764614) confirma: Iturriaga y Solano llegaron a Santo Tomé el 22 (julio) tras la muerte de Haller; Urrutia y Guillén murieron en el Caroní el 13 de enero de 1755 según UdeA (Perera dice enero-febrero).
 - Pendiente Cr8: Puig-Samper vs. Wikipedia sobre quién pidió al botánico (documento original), inventario original de manuscritos.
 - Lección: un «murió en junio» se afina buscando la carta del comisario, pero el lugar no se infiere del capítulo donde aparece.
+
+## Auditoría 89 — Crónica 6 (capuchinos catalanes, Caruachi 1817)
+- Cifras de Caruachi confirmadas por dos fuentes capuchinas independientes de Cr6: Pena González 2020 (Duarte Level) y diccionario Polar «Capuchinos»: 41 misioneros, 7 huidos (2 murieron), 34 presos, 14 muertos presos, 20 asesinados el 7 de mayo de 1817; Bolívar: «locos y desalmados» (Polar).
+- Carta de Serafín de Arenys (Arens en Cr6): isla de Martinica, 26 nov. 1817, recibida el 5 mayo 1818 (Sol de los Andes cita el archivo de Sarrià); Carrocera, Misión de los Capuchinos en Guayana, ANH 1979, tomo III, p. 325 (nota 50 del Anuario de Historia Regional y de las Fronteras 29:1). Citado, no leído.
+- Tercera versión: Libro de defunciones de la provincia capuchina de Cataluña (vía Valentí Serra, en Pena González): «24 religiosos», Bolívar hace matar con flechas a cuatro y luego a sablazos y flechas. Un solo texto, sin ver; no cuadra con 20. Añadida con esa cautela.
+- Fecha: 7 de mayo en casi todas; El Nacional (2026) dice 6 de mayo; España en la historia escribe «17 de mayo» (errata evidente). Se anota solo la variante del 6, atribuida.
+- No se pudo comprobar la estadística de 1816 (21.246): sigue «citada por Carrocera».
+- Pendiente Cr6: Duarte Level original, autor de la obra capuchina, cartas originales, mapa de 1779.
