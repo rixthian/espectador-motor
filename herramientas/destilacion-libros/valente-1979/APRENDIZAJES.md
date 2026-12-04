@@ -938,3 +938,10 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Fecha: 7 de mayo en casi todas; El Nacional (2026) dice 6 de mayo; España en la historia escribe «17 de mayo» (errata evidente). Se anota solo la variante del 6, atribuida.
 - No se pudo comprobar la estadística de 1816 (21.246): sigue «citada por Carrocera».
 - Pendiente Cr6: Duarte Level original, autor de la obra capuchina, cartas originales, mapa de 1779.
+
+## Auditoría 90 — Crónica 12 (La Esmeralda)
+- Fundación: sigue sin acta única vista. Nuevas pistas: Montalbán/UCAB — primer viaje de Diez de la Fuente 3 dic. 1759 a principios de feb. 1760, informe del 26 abr. 1760, segundo viaje 17 mar.–18 abr. 1760; relato de la expedición franco-venezolana 1951 (Sogeocol) — pueblo trazado el 9 nov. 1760 y orden de volver a España el 14; Haro (UCV 2017, doc. n.º 7, solo título del índice): oficio del comandante general, Guayana, 24 sept. 1774, da cuenta de haberse verificado la fundación de la villa y hato «conforme a la orden de 5 de octubre de 1768». Lectura posible (marcada como no afirmada): 1768 proyecto aprobado, 1774 noticia de que se hizo.
+- Otras fechas vistas: 17 mar. 1767 (Wikipedia ES, municipio Alto Orinoco, sin fuente a la vista; 60 españoles y 3000 indígenas); «1760» en SGE (divulgación); 1758 solo Bobadilla explorando (Arellano 1982 vía Estraño).
+- Humboldt 1800: 80 habitantes (Estraño citando a Humboldt 1985) frente a «12 a 15 familias» (Montalbán); posiblemente compatibles; texto original no visto. Estraño ve error aparente en que Humboldt atribuya la fundación a Solano.
+- Lección: el título de un documento en un índice basta para plantear una hipótesis, no para afirmar un hecho; se marca como lectura posible.
+- Pendiente Cr12: oficio de 1768 y de 1774 en el AGN, Arellano 1982, Ramos 2016.
