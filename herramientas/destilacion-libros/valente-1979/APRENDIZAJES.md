@@ -918,3 +918,9 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Bibliografía RAH (Picón 1935; Sanabria, Crónica de Caracas X, 55-57, 1963, pp. 413-418) confirmada tal cual en la ficha de la RAH; ninguno de los dos artículos leído.
 - Edición Ayacucho: la nota 6 dice que cierta narración corresponde «casi textualmente» a Simón (ed. ANH 1963) y que los cronistas se copiaban con libertad; añadido en la defensa. Varner (4 libros apoyados en cronistas, 3 originales) ya estaba.
 - Pendiente: Picón 1906 («autenticidad de sus noticias», segunda parte quemada; solo extracto), artículo de 1935, artículo de Sanabria, manuscrito del Tesoro, el 1710 de Lemmo.
+
+## Auditoría 87 — Crónica 13 (lago Parime)
+- Horstman (Horstmann en otras fuentes): las fechas no coinciden. Wikipedia ES (cita a Harris y Villiers 2017, no visto): contratado 1738, viaje 1739. Carta n.º 54 de Storm van 's Gravesande (vía artículo de la UFR de Roraima, solo extracto): salió el 3 nov. 1739. HAHR 70:2 «How Brazil Acquired Roraima» (extracto): salida a fines de 1739, lago Amucu en mayo de 1740. Humboldt: 1739. Dialnet: 1740. El título del diario dice 1739 (memoria brasileña de límites).
+- Cr13 decía «1738 y 1739» en resumen, cronología y cuerpo; ahora «desde fines de 1739» y «1739 y 1740», con cada fecha atribuida. Añadidas dos fuentes y nota de método.
+- Lección: una fecha que solo viene de Wikipedia no se repite como hecho; se cruza con carta o artículo y se atribuye.
+- Pendiente Cr13: Watkins et al. (no aparece en el texto), Harris y Villiers 2017, original de Amodio 1995, resto de la Description de Schomburgk.
