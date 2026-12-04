@@ -496,3 +496,14 @@ Post 7580724281788999277. Cierra los dos pendientes de la auditoría 33.
 Lección: una fecha que «dan las fuentes» y que solo se ve en Wikipedia y sus espejos es una sola fuente, no varias.
 
 Pendiente aquí: reemplazar Wikipedia por la capitulación/probanza o por Häberlein/Friede para la fecha de llegada; ver a Ocando Yamarte; la cifra 850.000/543.000 de 1519 sin fuente fuera de Wikipedia (el texto ya la da como «cifras que suelen citarse»); el pie EN con líneas en español.
+
+## Auditoría 47 — Crónica 15, imagen «cifras del Caura»
+
+- Fallo: la imagen con texto incrustado estaba solo en español y se usaba también en la mitad en inglés. La tarjeta 4 mezclaba años y fuentes («censo de 2001 y estudio de 2018») y la tarjeta del caudal daba un solo valor (3.544 m³/s) aunque el texto declara la disputa con ~2.700 m³/s.
+- Corrección: dos imágenes nuevas (`cifras-del-caura-v2.webp` en español y `cifras-del-caura-en.webp` en inglés), con cada cifra con su año y su fuente tal como en el texto: 6.250 en 2001 (Wikipedia) y 7.997 en el censo de 2011 (Silva Monterrey 2018); caudal con la cifra alternativa (2.700, Visuotinė lietuvių enciklopedija); longitud 580 a 723 km (745 en una tercera fuente). Textos alternativos actualizados en ambas mitades.
+- Verificado en el feed: ruta nueva ES 1, EN 1, ruta vieja 0, pie 2, bloque de lectura 2.
+- Lecciones:
+  1. Una imagen con texto incrustado necesita una versión por idioma.
+  2. Las cifras de la tarjeta deben llevar año y fuente exactamente como el texto; la imagen no puede ocultar una disputa que el texto declara.
+  3. Revisar texto alternativo y pie de foto cada vez que cambia la imagen.
+- Pendiente en esta crónica: Salto Pará (64 m de altura, 5.608 m de ancho, 257 km de la desembocadura) y caudal del Orinoco sin contrastar con fuente primaria.
