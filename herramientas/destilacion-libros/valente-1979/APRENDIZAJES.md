@@ -274,3 +274,22 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Pendiente: Wikipedia sigue en las imágenes (escudos, ABN), solo para crédito de dominio público; no es fuente de datos.
 
 **Cómo se verificó:** feed JSON del post tras editar; textos nuevos = 1 en ES y EN, viejos = 0, «sl-pie» = 2.
+
+## Auditoría 47 · Crónica 7 «Los franciscanos de Píritu en el Caura» (4-dic-2026)
+
+**Qué estaba mal:** la crónica decía «un capítulo de 2008» (el libro es de 2003), solo había visto un extracto de búsqueda del capítulo del IRD, y la biografía de Bueno se apoyaba en Wikipedia.
+
+**Fuentes leídas:**
+- Mansutti Rodríguez, «Enfermedades y despoblamiento», en Alès y Chiappino (dir.), *Caminos cruzados*, IRD Éditions / Universidad de los Andes, 2003, p. 53 párr. 48: «todos menos uno murieron (Bueno 1965: 134)». Leído en el PDF abierto del IRD.
+- Morey, Antropológica n.º 52 (1979), p. 92: da 1788, Aripao y más de 30 arenacotos; la causa epidémica es lectura de Morey, Bueno no la da.
+- Humboldt: San Francisco de Aripao existía hacia 1800.
+- Pedralbes (Univ. de Barcelona): confirma el 20-mar-1734 (1734 ya tiene dos fuentes; 1732 sigue con una).
+
+**Qué se cambió:** ES y EN. Atribución a Mansutti y Morey, 2003 en vez de 2008, causa atribuida a quien la infiere, biografía de Bueno sin Wikipedia (catálogo Banrep + dos textos de segunda mano, marcados por confirmar), lista de fuentes actualizada.
+
+**Sigue sin resolverse:**
+- Bueno (1965) sigue sin leerse: Mansutti y Morey citan la misma página, así que es UNA fuente primaria, no dos.
+- Detalle del «niño sobreviviente» (Morey): sin verificar, no se usa.
+- Fechas de Bueno (1785, 9 y 18 años, diario 1800-1804): secundarias; falta cotejar con la introducción de Lejarza (sin copia abierta).
+
+**Cómo se verificó:** feed JSON; textos nuevos = 1 en ES y EN, «2008» = 0, «Wikipedia» = 0, «sl-pie» = 2.
