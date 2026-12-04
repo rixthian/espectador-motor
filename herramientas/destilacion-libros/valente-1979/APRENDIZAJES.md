@@ -872,3 +872,11 @@ Pendiente en Cr10: «un blanco que vivía entre el Meta y el Apure» (no localiz
 - Corregido en ES+EN: texto, mitos y verdades, y línea de fuentes (edición digital 1942, solo para el 1743 y las nueve embarcaciones).
 - Pendiente: ver el texto propio de Caulín (PDF Cenal, Colección Bicentenario Carabobo 134) y la edición francesa.
 - Lección: antes de culpar a «la traducción», comparar dos traducciones; si coinciden, el origen está en el original.
+
+## Auditoría 81 — Crónica 5 (Gilij y el año del hallazgo arawak)
+- Fuentes en conflicto: la Oxford Research Encyclopedia of Linguistics («Morphology in Arawak Languages») dice «as early as 1783». Hoff (1955) y la tesis de Facundes (2001, citando a Noble 1965 y Payne 1991) dicen 1782. Schmidt (1926, citado en «Los jesuitas y el lenguaje») cita el tomo III del Saggio, Roma 1782, p. 239, donde Gilij nombra «maipure» a la familia.
+- El tomo III es de 1782 (Treccani). No encontramos de dónde sale el 1783.
+- La comparación «tres años antes de Jones» solo vale con 1783; con 1782 son cuatro (Jones, 1786). Anotado en el texto.
+- Corregido ES+EN: texto, y fuente Schmidt/Pérez añadida. Wikipedia (que da 1782 y 1783 a la vez) no se usó como autoridad.
+- Pendiente: ver el tomo III original (p. 239) para confirmar el pasaje; Aikhenvald 1999 como origen probable del 1783.
+- Lección: si una cifra aparece como «hacia X» en una enciclopedia y como «X-1» en otra, buscar quién la cita primero antes de elegir.
