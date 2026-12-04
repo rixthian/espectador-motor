@@ -451,3 +451,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Procurador 1738-1743 se mantiene (1738: Biografías y Vidas, manresa; regreso 1743: sogeocol). Superior 1724-1730 no estaba en el texto y no se añade (solo Hispanopedia).
 - Incoherencia interna corregida: el dek decía «treinta años» en los Llanos y el cuerpo «veintitrés»; ahora «más de veinte años».
 - Lección REPL: si `edit` falla con «tab is not fronted», cerrar pestañas viejas de Blogger (`browser.tabs.close`) y reintentar; comprobar siempre el feed, no la captura.
+
+## Auditoría 43 — Crónica 18 (Oviedo, ciudades), 4 dic 2026
+- Las 12 menciones de Wikipedia (6 ES + 6 EN) ya eran atribuciones abiertas («Wikipedia da…», «no vimos la probanza de Ortega»), no datos sin fuente. Se mantienen: la versión existe y hay que decirla; no se presenta como hecho.
+- Ajuste: la atribución del golpe a García de Paredes (testimonio de Ortega) aparece en el artículo de Wikipedia sobre García de Paredes; ahora se dice así. «Fernández de Serpa» → «Diego Hernández de Serpa» (forma de Ramos Guédez y BlackPast).
+- Fuente: añadido «Wikipedia no se usa como autoridad; solo se deja constancia de lo que sostiene».
+- Reverificado: Ramos Guédez (UNAM, Archipiélago) rebelión dic 1552 – primeros meses de 1553, sin fecha de muerte; las probanzas que cita (Fernández Escorcha, Angulo de Villegas) atribuyen la muerte a Diego de Escorcha; no menciona probanza de Ortega. Oviedo (índice cap. VIII): Losada «lo vence y mata en una batalla». BlackPast: 1555, Losada.
+- Aviso: un resumen automático de WebFetch dijo que Oviedo «no narra la muerte de Miguel»; es falso según el índice del cap. VIII. Los resúmenes de WebFetch no valen como lectura del texto.
+- Pendiente: «en 628» (Nirgua) copia la abreviatura de Oviedo (1628); valorar aclararlo.
