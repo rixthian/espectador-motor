@@ -663,3 +663,18 @@ Pendiente (no escrito en el artículo):
 - Texto propio de Caulín (p. 72) no consultado; el artículo sigue citándolo vía Humboldt.
 
 Lección: antes de añadir una aclaración, buscar si el artículo ya la hace en otra sección (casi duplico la nota del 1743).
+
+## Auditoría 62 — Crónica 12 (¿Quién fundó La Esmeralda?)
+
+Verificado:
+- González del Campo (Boletín ANH 303, 1993; copia en biblat.unam.mx): la nota 3 es "Oficio a Centurión, aprobando la expedición de A. Díaz de la Fuente", San Ildefonso, 5-10-1768, AGN Caracas, Papeles de Centurión n.º 19. En el texto, el rey aprueba el proyecto de fundar Esmeralda y ordena 6.000 pesos de las cajas reales de Cumaná. Por tanto la "diferencia" oficio/orden real que el artículo decía no resolver NO existía: coincide con la cronología de Fernández. Corregido en el cuerpo, la línea de tiempo, las fuentes y la nota de método.
+- Página: la copia de americanistas.es se citaba como p. 297; la de Biblat tiene otra numeración. Se quitó el número de página y se cita la copia vista.
+- Lucena Giraldo 1993: la Wikipedia en español cita el capítulo «La supervivencia del proyecto expedicionario…» (pp. 294-302) de Laboratorio tropical (Monte Ávila y CSIC, 1993); Estraño lista el libro. El capítulo no se vio.
+- 1758 (Bobadilla): según Estraño (cita a Arellano 1982) fue una exploración (cacao, yekuanas, sitio para puesto en el Casiquiare), no una fundación.
+- Fundación Polar (lámina 161, Guayana: paisaje humanizado) da 1767 y nombra como fundadores a Díaz de la Fuente y al capuchino andaluz José Antonio de Jerez. Añadido con atribución.
+
+Pendiente (no escrito):
+- Texto de Estraño sobre el capítulo de Lucena y el documento original de 1768 en el AGN: no vistos.
+- Origen de la cifra 1767 en Arellano (1982) y Ramos (2016 [1946]) sin consultar.
+
+Lección: cuando un artículo dice "no resolvemos la diferencia" entre dos fuentes, volver a leer la fuente: a veces la diferencia es de nombre (oficio/orden) y desaparece al leer el texto completo.
