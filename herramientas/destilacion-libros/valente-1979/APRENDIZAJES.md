@@ -313,3 +313,10 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 **Lección:** cuando una fuente secundaria dice «disolvió federaciones» sin fecha clara, no fechar por la huelga más famosa; buscar la fecha en una fuente que cite el día. Un error de «el libro se equivoca» debe probarse, no suponerse.
 
 **Cómo se verificó:** feed JSON; textos nuevos = 1 en ES y EN, textos viejos = 0, «sl-pie» = 2.
+
+## Auditoría · Gaceta de la Ley del Trabajo de 1936 (post «La ley que nadie retiró»)
+- Resultado: no había error. El post nunca afirmó un número de Gaceta; ya declaraba la Gaceta del 16-jul-1936 como «no consultada».
+- Dato añadido (atribuido, no verificado en el original): una cronología de la Fundación Polar dice que salió en Gaceta extraordinaria «sin número». Solo se vio en un fragmento de búsqueda (la página bloquea WebFetch). Se redactó como «según…».
+- Número real: no hallado. El 18.893 (29-feb-1936) es del decreto que crea la Oficina Nacional del Trabajo, NO de la ley. No mezclar.
+- Nota rvlj.com.ve cita «16-06-36»: probable errata de 16-07-36; sin confirmar, no usada.
+- Pendiente: ver la Gaceta original o una reproducción para fijar número y fecha.
