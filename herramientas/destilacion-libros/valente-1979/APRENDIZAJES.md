@@ -339,3 +339,11 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Conclusión: «desde 1883» era impreciso. Producción en 1882; primer billete fechado visto, 1-ene-1883. No hay documento que diga cuándo salió a circulación.
 - Aplicado en ES y EN, atribuido al Catálogo Numismático. Verificado por feed.
 - Pendiente: fuente primaria o académica del inicio de emisión (Gaceta, memoria del banco, Rajao); lista de fuentes del post (solo Wikipedia).
+
+## Audit 29d: lista de fuentes de «Un nombre para el dinero» (4-dic-2026)
+- La lista era solo Wikipedia («Currency of Venezuela», «Venezuelan bolívar»). Reemplazada en ES y EN; verificado por feed.
+- Ahora cita lo realmente consultado: Catálogo Numismático de Venezuela (Maracaibo, Carabobo), Greysheet Banknote Book (Carabobo, Comercial), Torrealba (Monedas de Venezuela), Archipiélago UNAM «Carabobo, Bolívar y el bolívar» (31-mar-1879). Wikipedia queda como «punto de partida, no autoridad».
+- Por confirmar (declarado en el post): casa de moneda 16-oct-1886; ley 2-jun-1887 con 290,322 mg de oro, 5,18 por dólar y 25,22 por libra; ley 24-jun-1918; billetes de bancos privados posteriores a 1890; ley 22-jul-1941.
+- Lo visto: Wikipedia cita a Mercedes C. de Pardo, «Monedas venezolanas» (BCV, 1961) para 1879 y 1886. Es la fuente a buscar. onlinecoin.club repite el texto de la ley de 1887 y la de 1918 (24-jun-1918, 290,323 mg), pero es una página de catálogo, no el original.
+- No se encontró en esta sesión una fuente libre para 16-oct-1886 con día (solo Wikipedia/Pardo); La Patilla (Perozo Padua, 2022) confirma la inauguración por Guzmán Blanco, sin fecha visible en el fragmento.
+- Pendiente: Pardo (BCV), Gaceta Oficial de 1879 y 1887, historia del BCV.
