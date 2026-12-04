@@ -226,3 +226,16 @@ Post 7580724281788999277. Verificado el 2026-12-04. Fuentes: Fundación Polar (�
 - Corregido (ES+EN): ficha (356 km; 20-30 % del alto Orinoco), párrafo de la Parte IV, «Mitos y verdades» y fuentes (Laraque y Stokes con autores, año y doi).
 - Juicio sobre Caulín: antes «en el porcentaje exageró»; ahora «se pasó algo» (su 1/3 queda por encima del rango 20-30 %, no muy lejos). Sus 50 leguas castellanas (≈5,6 km c/u, cuenta nuestra, marcada así en el texto) dan ≈280 km frente a 356: «se quedó corto, aunque no descaminado». Se quitó el «no andan lejos».
 - NO verificado: la equivalencia exacta de la legua que usaba Caulín (la legua castellana es una suposición razonable, no una cita).
+
+## Audit 10: «La espada de oro» (descripción de la Espada del Perú)
+- Problemas encontrados en el texto:
+  - Decía que la espada la dio «el Perú / la nación peruana»; el donante fue la Municipalidad de Lima (O'Leary, citado por Landaeta Rosales 1908 y por Olano García; Rojas 1892; Museo Nacional de Colombia). La dedicatoria sí dice «El Perú a su Libertador».
+  - «Mide 83,5 cm»: sin fuente. Coincide con una vara castellana (≈83,6 cm). La «razón» de Lima que copia O'Leary dice «una vara y siete pulgadas» (casi 1 m con medidas castellanas: cuenta nuestra; otra fuente militar da 109 cm, probablemente con pulgada inglesa; no lo afirmamos).
+  - La placa «C. Freyre, Comisionado, Año 1825» está en la VAINA, junto a la boca (Rojas 1892), no en «una placa del cinturón». Freyre = Cayetano Freyre, intendente de Lima (Museo Nacional de Colombia).
+  - El pomo: Rojas describe un busto de oro, el Genio de la Libertad, con gorro frigio de brillantes (155 piedras) y corona de laurel de diamantes. El Museo Nacional de Colombia describe una cabeza indígena con corona de plumas. El texto decía «cabeza... como un emperador inca»: era una interpretación sin fuente. Ahora se citan las dos descripciones.
+  - «Nada en ella es casual» y la lectura de que las figuras indígenas «recuerdan a los pueblos de la última campaña»: interpretación sin fuente; quitada. Las fuentes describen símbolos, ninguna explica la intención del orfebre.
+  - «Óvalo de diamantes» alrededor de la dedicatoria: Rojas habla de una cinta de treinta brillantes. Se cambió por «cinta».
+  - La placa de la Parte VII se llamaba «la firma»; la firma real del orfebre es «Chungapoma me fecit en Lima», en la hoja (Rojas).
+- Datos que NO coinciden entre fuentes (dejados dichos en el texto): número de brillantes (Rojas 1.380; Landaeta 1.433); fecha del regalo (1, 3 y 19 de octubre de 1825 según la obra de Landaeta o la «razón» de O'Leary; el texto solo dice 1825); tomo de O'Leary (XXIII en Landaeta, 28 en Olano).
+- NO verificado: el tomo original de O'Leary (solo lo leímos citado); entrega por el coronel Salazar en Chuquisaca el 30-oct-1825 (aparece en la revista militar y en una nota de la UNELLEZ, no en el texto); no se puso en el artículo.
+- Corregido (ES+EN): lede, párrafo de descripción, pie de foto de la dedicatoria, atribución a Lima y a Chungapoma, Parte VII, pie de la placa, ficha «Documentado» y lista de fuentes (Rojas, Landaeta, Museo Nacional de Colombia, O'Leary vía Olano, BCV).
