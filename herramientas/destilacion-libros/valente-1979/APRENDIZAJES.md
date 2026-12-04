@@ -468,3 +468,20 @@ Post 1193308063359546323. Corregido en ES y EN el 2026-12-04.
 - Gumilla (armonizado con Crónica 1): ingreso 1702 (Cervantes Virtual, Biografías y Vidas) o 13 de junio de 1704 (Diccionario de Historia de Venezuela); el día de la muerte («16 de julio») no está en fuentes académicas, se quita «varias fuentes»; Wikipedia fuera de la fuente de biografías.
 - ERROR PROPIO corregido en la misma sesión: puse que «provincial» no se podía confirmar, pero la portada de 1745 (leída en la propia crónica) dice «provincial que fue del Nuevo Reino de Granada». Lección: antes de marcar un dato como no confirmado, buscarlo en el texto del propio artículo.
 - Pendiente: Gomes dos Santos fue leído por resumen de WebFetch (no el PDF completo); el título exacto del estudio no consta; Church 1911 no leído; informe de la comisión de límites no visto.
+
+## Auditoría 45 — «Los ojos de Francia: Depons y Dauxion Lavaysse» (2026-12-04)
+
+Texto primario leído (parcial, vía WebFetch con paginación): Depons, *Voyage à la partie orientale de la Terre-Ferme* (París, 1806), tomo 1 (introducción y cap. III) y tomo 2, en Manioc. El shell no alcanza manioc.univ-antilles.fr; WebFetch resume, así que las citas de página son orientativas y el artículo dice «lectura parcial».
+
+Corregido (ES+EN, verificado en el feed):
+- «Hacia 1790 vivía en Saint-Domingue… cuando la isla se rebeló, se fue»: era solo Wikipedia en inglés. Lo comprobado por la BnF: en 1790 firma como «M. de Pons» unas *Observations sur la situation politique de Saint-Domingue*. Lo de vivir allí y huir de la revuelta queda marcado como no confirmado. La portada del libro lo llama «ex-agent du gouvernement françois à Caracas».
+- «Terminó el libro en 1805»: lo que consta es el mapa fechado en 1805 y la obra publicada en 1806, en tres tomos.
+- Caracas 40.000: atribuido a Wikipedia en inglés (cita una página de divulgación); no aparece en los capítulos leídos.
+- «Plata de México» → «dinero acuñado».
+- Cacao «no era más que una cuarta parte» → «no llegaba a la cuarta parte».
+- Error de fondo: el artículo decía «no hay censo exacto… un hombre que suma lo que le dicen, lo que ve y lo que le sirve» y «sus cifras no dicen cuál fue su fuente». Falso para la población: Depons declara su fuente (secretaría del obispado, 1800-1801, registros anuales de confesión y comunión), da el desglose 500.000 + 100.000 + 80.000 + 34.000 + 14.000 = 728.000 y avisa de que el conteo se queda corto en una cuarta o quinta parte. Reescrito en esas tres frases (cuerpo, Parte V, mitos y verdades) y en la línea de tiempo.
+- Fuentes: Wikipedia deja de ser autoridad; entra el texto primario (tomo 1 y 2, Manioc).
+
+Lección: un escepticismo exagerado también es un error. «Sus cifras no dicen su fuente» sonaba rigurosa, pero no se había leído el capítulo donde la dice. Antes de dudar de un autor, leer su método.
+
+Pendiente aquí: la desagregación de los 728.000 por grupos no se nombra en el artículo (no verificada grupo a grupo); «libro de 1807» (segundo libro de Depons) sin releer; los 40.000 de Caracas sin fuente primaria. Posts hermanos que citan a Depons y pueden heredar el error: «Quién escribió Venezuela» (2012842492863435305) y «Escribir América sin verla: la polémica de 1750» (8857037975167755567).
