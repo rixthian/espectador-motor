@@ -458,7 +458,12 @@
    "n": 118
   },
   "sello": "2026-12-04",
-  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d"
+  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
+  "wayback": {
+   "fecha": "2026-12-05T12:14:01Z",
+   "h": "sha384-VpGVy/53WLcwlXsZl52NdfoMWOKqZu1JuwB8U3s0JiVLiBMfj98MuOjde3ngwru/",
+   "url": "https://web.archive.org/web/20261205121401/https://www.eedh.us/2026/11/cronica-13-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-14-el-orinoco-de-los-misioneros.html": {
   "bloque": 978798,
