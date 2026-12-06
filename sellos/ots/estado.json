@@ -391,7 +391,12 @@
    "n": 122
   },
   "sello": "2026-12-04",
-  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d"
+  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
+  "wayback": {
+   "fecha": "2026-12-06T12:06:32Z",
+   "h": "sha384-+Zn+9zwnbSeD4uXc/2U5vY107rkQ+DhfDI/LpVomk3Oi+2hYMBYPf1osA2jQQrYk",
+   "url": "https://web.archive.org/web/20261206120632/https://www.eedh.us/2026/11/cronica-10-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-11-el-orinoco-de-los-misioneros.html": {
   "bloque": 978798,
@@ -530,6 +535,7 @@
   "tx": "6ff1d1dc0340088947166d7944aeb3c5f1a3cafbba0f0e0101b1f28aad7bfdb2",
   "wayback": {
    "fecha": "2026-12-05T12:16:05Z",
+   "feed": "https://web.archive.org/web/20261205121608/https://www.eedh.us/feeds/posts/default/8118680676344141077?alt=json",
    "h": "sha384-cDA0vhm6Z5ygyuWX83dZv9BgYUsaq4J49B/HmUrx851ZJk/q+VfJSGmD3jzm6dr4",
    "url": "https://web.archive.org/web/20261205121605/https://www.eedh.us/2026/11/cronica-16-el-orinoco-de-los-misioneros.html"
   }
