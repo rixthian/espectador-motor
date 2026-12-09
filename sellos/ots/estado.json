@@ -619,6 +619,7 @@
   "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
   "wayback": {
    "fecha": "2026-12-09T05:53:41Z",
+   "feed": "https://web.archive.org/web/20261209055343/https://www.eedh.us/feeds/posts/default/2506322595562496973?alt=json",
    "h": "sha384-nZxuTlFvLd9HSG5DvYhqaSsVPCM18oLSkuDZwpEavEt5QquI72u5yf63ZZR2iiZA",
    "url": "https://web.archive.org/web/20261209055341/https://www.eedh.us/2026/11/cronica-19-el-orinoco-de-los-misioneros.html"
   }
@@ -802,7 +803,12 @@
    "n": 140
   },
   "sello": "2026-12-04",
-  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d"
+  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
+  "wayback": {
+   "fecha": "2026-12-09T21:18:40Z",
+   "h": "sha384-FQ4yZ1POBUUTh8bjQXJlLgQHOtgg6swPMEVamQmGEzQ2LjUt/tG8nnODoRYqj+kd",
+   "url": "https://web.archive.org/web/20261209211840/https://www.eedh.us/2026/11/cronica-8-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-9-el-orinoco-de-los-misioneros.html": {
   "bloque": 978834,
@@ -859,7 +865,12 @@
    "n": 179
   },
   "sello": "2026-11-28",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-09T21:21:12Z",
+   "h": "sha384-ovDeaxF+XWbz/LuxK6Dh7/woI8PPDAgT5NEOqOyQuaRr2ZmjJOlp4hNoJ1Ijm9Dp",
+   "url": "https://web.archive.org/web/20261209212112/https://www.eedh.us/2026/11/cronica-vi-el-dorado-sebastian-de.html"
+  }
  },
  "/2026/11/cuarenta-anos-buscando-una-moneda-de-la.html": {
   "bloque": 978119,
