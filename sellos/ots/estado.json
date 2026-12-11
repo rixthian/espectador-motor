@@ -944,6 +944,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-12-11T06:03:02Z",
+   "feed": "https://web.archive.org/web/20261211060303/https://www.eedh.us/feeds/posts/default/4621630212924382480?alt=json",
    "h": "sha384-Lu58An0Er7iFPaPHsSKelL8bIImjDbFcG6ijotQD83XcVd+PSGH6TtshJ2GltFdz",
    "url": "https://web.archive.org/web/20261211060302/https://www.eedh.us/2026/11/el-bolivar-que-valia-del-banco-central.html"
   }
@@ -1047,7 +1048,12 @@
    "n": 199
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-11T23:43:18Z",
+   "h": "sha384-P7TCVLEnsn+2iI5n/cft6AS0k4Q9g+KCAe0Lhc4KVriKkiISikcp4EcZkYuGyAgk",
+   "url": "https://web.archive.org/web/20261211234318/https://www.eedh.us/2026/11/el-dorado-v-nicolas-federman-el-aleman.html"
+  }
  },
  "/2026/11/el-estado-que-se-estampo-su-propia.html": {
   "bloque": 978119,
