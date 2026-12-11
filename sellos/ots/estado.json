@@ -669,6 +669,7 @@
   "tx": "6ff1d1dc0340088947166d7944aeb3c5f1a3cafbba0f0e0101b1f28aad7bfdb2",
   "wayback": {
    "fecha": "2026-12-10T09:48:40Z",
+   "feed": "https://web.archive.org/web/20261210094842/https://www.eedh.us/feeds/posts/default/7010562604218101708?alt=json",
    "h": "sha384-lmvDB4FpFyoauaiMsmQ/NmeN+ZeawbjuamLfaaLiKIvEswnBUgAFprMh8Hkm+spI",
    "url": "https://web.archive.org/web/20261210094840/https://www.eedh.us/2026/11/cronica-20-el-orinoco-de-los-misioneros.html"
   }
@@ -740,7 +741,13 @@
    "n": 149
   },
   "sello": "2026-12-04",
-  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d"
+  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
+  "wayback": {
+   "fecha": "2026-12-11T05:57:43Z",
+   "feed": "https://web.archive.org/web/20261211055745/https://www.eedh.us/feeds/posts/default/3919236209308570800?alt=json",
+   "h": "sha384-Qh9gKO5cS2AV4xuu71bBv/7XV6zNBYLY1A5MwdnyjBytNeLzcdj9Vfbp7Foih5+x",
+   "url": "https://web.archive.org/web/20261211055743/https://www.eedh.us/2026/11/cronica-5-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-6-el-orinoco-de-los-misioneros.html": {
   "bloque": 978834,
@@ -812,6 +819,7 @@
   "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
   "wayback": {
    "fecha": "2026-12-09T21:18:40Z",
+   "feed": "https://web.archive.org/web/20261209211842/https://www.eedh.us/feeds/posts/default/7583538716998263889?alt=json",
    "h": "sha384-FQ4yZ1POBUUTh8bjQXJlLgQHOtgg6swPMEVamQmGEzQ2LjUt/tG8nnODoRYqj+kd",
    "url": "https://web.archive.org/web/20261209211840/https://www.eedh.us/2026/11/cronica-8-el-orinoco-de-los-misioneros.html"
   }
@@ -833,7 +841,13 @@
    "n": 156
   },
   "sello": "2026-12-04",
-  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d"
+  "tx": "8b1637bc3e7988af933851473dffe0906919986696afb27f43428cb22ada6b6d",
+  "wayback": {
+   "fecha": "2026-12-11T06:00:06Z",
+   "feed": "https://web.archive.org/web/20261211060007/https://www.eedh.us/feeds/posts/default/4421621182648982843?alt=json",
+   "h": "sha384-AW28fmOzHXeMN0WABxv4a1RJpe4ZJE3FYOVakWuxnMfPs3hKllE+zK0nFV9F9kwL",
+   "url": "https://web.archive.org/web/20261211060006/https://www.eedh.us/2026/11/cronica-9-el-orinoco-de-los-misioneros.html"
+  }
  },
  "/2026/11/cronica-ii-pagar-mas-por-no-ser.html": {
   "bloque": 978119,
@@ -855,6 +869,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-12-10T10:03:49Z",
+   "feed": "https://web.archive.org/web/20261210100350/https://www.eedh.us/feeds/posts/default/4266756529017516856?alt=json",
    "h": "sha384-bIoZGzlkjBA5WvHwO3dVBN9TS49Ln1+qGSYC0jO8VG9LULQKoc8aRaB7sDulvwLU",
    "url": "https://web.archive.org/web/20261210100349/https://www.eedh.us/2026/11/cronica-ii-pagar-mas-por-no-ser.html"
   }
@@ -901,7 +916,13 @@
    "n": 62
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-11T06:01:55Z",
+   "feed": "https://web.archive.org/web/20261211060157/https://www.eedh.us/feeds/posts/default/4925920734193588377?alt=json",
+   "h": "sha384-mha7TBUCmQK8KcbVT9o13tPofoZNqqOo2vF6JpCcjx7UQ5X2RwEyovA6vpEvzdk8",
+   "url": "https://web.archive.org/web/20261211060155/https://www.eedh.us/2026/11/cuarenta-anos-buscando-una-moneda-de-la.html"
+  }
  },
  "/2026/11/el-bolivar-que-valia-del-banco-central.html": {
   "bloque": 978119,
@@ -920,7 +941,12 @@
    "n": 60
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-11T06:03:02Z",
+   "h": "sha384-Lu58An0Er7iFPaPHsSKelL8bIImjDbFcG6ijotQD83XcVd+PSGH6TtshJ2GltFdz",
+   "url": "https://web.archive.org/web/20261211060302/https://www.eedh.us/2026/11/el-bolivar-que-valia-del-banco-central.html"
+  }
  },
  "/2026/11/el-dorado-i-el-hombre-que-se-banaba-en.html": {
   "bloque": 978119,
@@ -939,7 +965,13 @@
    "n": 188
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-11T06:05:18Z",
+   "feed": "https://web.archive.org/web/20261211060521/https://www.eedh.us/feeds/posts/default/6715739546961099367?alt=json",
+   "h": "sha384-JvukbP4lA6Rk1eeup7KYA4iAOtHHDfQxoLnevdehrhcUSvmAQti0CmtZoJ3Mkhi+",
+   "url": "https://web.archive.org/web/20261211060518/https://www.eedh.us/2026/11/el-dorado-i-el-hombre-que-se-banaba-en.html"
+  }
  },
  "/2026/11/el-dorado-ii-los-que-se.html": {
   "bloque": 978119,
