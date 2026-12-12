@@ -1,0 +1,50 @@
+/* Diseño «Archivo» · paletas Claro y Beige · papel, azul de las carátulas y latón. Oscuro queda como estaba. */
+html[data-tema=light]{--paper:#fbfaf7;--paper2:#f3f1ea;--ink:#141a26;--navy:#14224a;--brass:#a9812f;--slate:#586070;--rule:#e2dfd5;--card:#fff}
+html[data-tema=beige]{--paper:#f6efdc;--paper2:#ece2c8;--ink:#1f1a12;--navy:#14224a;--brass:#8a5f12;--slate:#645741;--rule:#d6c7a2;--card:#faf3e1}
+html:is([data-tema=light],[data-tema=beige]),html:is([data-tema=light],[data-tema=beige]) body{background:var(--paper)!important;color:var(--ink)}
+html:is([data-tema=light],[data-tema=beige]) .cab{background:var(--paper)!important;border-bottom:1px solid var(--rule)!important;box-shadow:none!important}
+html:is([data-tema=light],[data-tema=beige]) .piso1{min-height:72px!important}
+
+/* Marca: monograma H + nombre en letra de imprenta (sustituye la imagen de pergamino) */
+html:is([data-tema=light],[data-tema=beige]) a.logo{background:none!important;background-image:none!important;box-shadow:none!important;border:0!important;width:auto!important;height:auto!important;display:inline-flex!important;align-items:center;gap:12px;font-size:0!important;color:transparent!important}
+html:is([data-tema=light],[data-tema=beige]):root body header#cab a.logo::before{content:"H"!important;display:grid!important;place-items:center;width:42px!important;height:42px!important;background:var(--navy)!important;color:var(--brass)!important;font:700 25px/1 'Libre Caslon Text','Playfair Display',serif!important;box-shadow:inset 0 0 0 2px var(--brass),inset 0 0 0 4px var(--navy);position:static!important;transform:none!important;border-radius:0!important}
+html:is([data-tema=light],[data-tema=beige]):root body header#cab a.logo::after{content:"El Espectador de historias"!important;display:block!important;font:600 24px/1 'Source Serif 4',Georgia,serif!important;letter-spacing:-.01em;color:var(--navy)!important;position:static!important}
+
+/* Navegación: texto limpio con raya de latón en la sección activa (sin barra granate) */
+html:is([data-tema=light],[data-tema=beige]) .piso3{background:var(--paper)!important;border-bottom:1px solid var(--rule);height:auto!important;min-height:0!important}
+html:is([data-tema=light],[data-tema=beige]) #p-cats{min-height:0!important;height:auto!important}
+html:is([data-tema=light],[data-tema=beige]) #p-cats a{background:transparent!important;color:var(--slate)!important;font:600 14px/1 'Inter',system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;border:0!important;box-shadow:none!important;padding:20px 14px 18px!important;border-bottom:3px solid transparent!important}
+html:is([data-tema=light],[data-tema=beige]) #p-cats a:hover{color:var(--navy)!important}
+html:is([data-tema=light],[data-tema=beige]) #p-cats a.on{color:var(--navy)!important;border-bottom-color:var(--brass)!important}
+
+/* Franja de mercados y calendarios: más baja */
+html:is([data-tema=light],[data-tema=beige]) #eh-mercados{background:var(--navy)!important}
+html:is([data-tema=light],[data-tema=beige]) #eh-mercados .ehm-rel{padding:6px 0!important}
+
+/* Secciones */
+html:is([data-tema=light],[data-tema=beige]) main#eh-home section.gris{background:var(--paper2)!important}
+html:is([data-tema=light],[data-tema=beige]) h2.sec{border-left:0!important;padding-left:0!important;font:600 clamp(28px,3vw,40px)/1.1 'Source Serif 4',Georgia,serif!important;letter-spacing:-.02em!important;color:var(--navy)!important}
+html:is([data-tema=light],[data-tema=beige]) .titsec>a{color:var(--navy)!important;font:600 14px 'Inter',sans-serif!important;text-transform:none!important;letter-spacing:0!important;border-bottom:1px solid var(--brass)}
+html:is([data-tema=light],[data-tema=beige]) .rotulo{color:var(--brass)!important;font:600 13px/1.2 'Inter',sans-serif!important;text-transform:none!important;letter-spacing:.01em!important;background:transparent!important;padding:0!important;border-radius:0!important}
+
+/* Tarjetas de portada: sin cajas, título grande */
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .grande{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .grande .tx{padding:18px 0 0!important}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .grande h3{font:600 clamp(26px,2.5vw,34px)/1.15 'Source Serif 4',Georgia,serif!important;letter-spacing:-.015em;color:var(--ink)!important}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .grande p{color:var(--slate)!important;font:400 17px/1.55 'Source Serif 4',Georgia,serif}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .grande .im img{border-radius:2px!important}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .lista a{border-color:var(--rule)!important}
+html:is([data-tema=light],[data-tema=beige]) #p-racimo .lista b{font:600 19px/1.25 'Source Serif 4',Georgia,serif!important;color:var(--ink)}
+
+/* Ajustes: marca con aire, botones en azul, etiquetas de la rejilla */
+html:is([data-tema=light],[data-tema=beige]) a.logo{gap:14px!important;white-space:nowrap}
+html:is([data-tema=light],[data-tema=beige]):root body header#cab a.logo::before{margin-right:14px!important;flex:none}
+@media (max-width:640px){html:is([data-tema=light],[data-tema=beige]):root body header#cab a.logo::after{font-size:18px!important}html:is([data-tema=light],[data-tema=beige]):root body header#cab a.logo::before{width:34px!important;height:34px!important;font-size:20px!important;margin-right:8px!important}}
+html:is([data-tema=light],[data-tema=beige]) .temas3 button[aria-pressed=true]{background:var(--navy)!important;color:#fff!important}
+html:is([data-tema=light],[data-tema=beige]) .temas3{border-color:var(--rule)!important;background:var(--card)!important;box-shadow:none!important}
+html:is([data-tema=light],[data-tema=beige]) .titsec button{font:600 14px 'Inter',sans-serif!important;border-radius:999px!important;border:1px solid var(--rule)!important;background:var(--card)!important;color:var(--slate)!important;box-shadow:none!important;text-transform:none!important;letter-spacing:0!important}
+html:is([data-tema=light],[data-tema=beige]) .titsec button[aria-pressed=true],html:is([data-tema=light],[data-tema=beige]) .titsec button.on,html:is([data-tema=light],[data-tema=beige]) .titsec button.act{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
+html:is([data-tema=light],[data-tema=beige]) a.mini .etq,html:is([data-tema=light],[data-tema=beige]) a.mini .etq span{font:600 13px/1.2 'Inter',sans-serif!important;text-transform:none!important;letter-spacing:.01em!important;color:var(--brass)!important}
+html:is([data-tema=light],[data-tema=beige]) a.mini .etq .audio{color:var(--slate)!important}
+html:is([data-tema=light],[data-tema=beige]) a.mini h3{font:600 20px/1.25 'Source Serif 4',Georgia,serif!important;letter-spacing:-.01em;color:var(--ink)!important}
+html:is([data-tema=light],[data-tema=beige]) a.mini .im img{border-radius:2px!important}
