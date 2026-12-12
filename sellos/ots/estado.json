@@ -991,7 +991,13 @@
    "n": 196
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T14:55:36Z",
+   "feed": "https://web.archive.org/web/20261212145537/https://www.eedh.us/feeds/posts/default/3002858467818693791?alt=json",
+   "h": "sha384-99+NCz3BmoCkoNQUqTNd8q6lvmH7Lm4xf7sNqXKWcu+Ny+23ugkLAfCoe5jnC7OQ",
+   "url": "https://web.archive.org/web/20261212145536/https://www.eedh.us/2026/11/el-dorado-ii-los-que-se.html"
+  }
  },
  "/2026/11/el-dorado-iii-juan-de-castellanos-el.html": {
   "bloque": 978119,
@@ -1010,7 +1016,13 @@
    "n": 197
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T14:56:41Z",
+   "feed": "https://web.archive.org/web/20261212145642/https://www.eedh.us/feeds/posts/default/4382994477086099666?alt=json",
+   "h": "sha384-+ahMfYFHpmv5MhmJd4ixaNsy1tdcHwGEL0JerJfBIzJLFv8hrmd9HhPfzU4vj2/l",
+   "url": "https://web.archive.org/web/20261212145641/https://www.eedh.us/2026/11/el-dorado-iii-juan-de-castellanos-el.html"
+  }
  },
  "/2026/11/el-dorado-iv-los-welser-cuando.html": {
   "bloque": 978119,
@@ -1029,7 +1041,13 @@
    "n": 182
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T14:57:49Z",
+   "feed": "https://web.archive.org/web/20261212145750/https://www.eedh.us/feeds/posts/default/7580724281788999277?alt=json",
+   "h": "sha384-hJnObcM1aIICKNSQto3g5xk52pRTALCc4OrRyG7GOhL/TprHJj7UJ0KXFaO5+W2Z",
+   "url": "https://web.archive.org/web/20261212145749/https://www.eedh.us/2026/11/el-dorado-iv-los-welser-cuando.html"
+  }
  },
  "/2026/11/el-dorado-v-nicolas-federman-el-aleman.html": {
   "bloque": 978119,
@@ -1051,6 +1069,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-12-11T23:43:18Z",
+   "feed": "https://web.archive.org/web/20261211234320/https://www.eedh.us/feeds/posts/default/4338713048616988657?alt=json",
    "h": "sha384-P7TCVLEnsn+2iI5n/cft6AS0k4Q9g+KCAe0Lhc4KVriKkiISikcp4EcZkYuGyAgk",
    "url": "https://web.archive.org/web/20261211234318/https://www.eedh.us/2026/11/el-dorado-v-nicolas-federman-el-aleman.html"
   }
@@ -1072,7 +1091,13 @@
    "n": 60
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T15:00:10Z",
+   "feed": "https://web.archive.org/web/20261212150011/https://www.eedh.us/feeds/posts/default/7906774399369659646?alt=json",
+   "h": "sha384-tl3eQXWyWJvfwBQN5MJ9If8zY22m/IVDpPFmuvnFcQ48YPb+4mv2Ouylnh0885y4",
+   "url": "https://web.archive.org/web/20261212150010/https://www.eedh.us/2026/11/el-estado-que-se-estampo-su-propia.html"
+  }
  },
  "/2026/11/el-hombre-que-pagaba-el-correo-como.html": {
   "bloque": 978119,
@@ -1091,7 +1116,13 @@
    "n": 50
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T15:01:19Z",
+   "feed": "https://web.archive.org/web/20261212150120/https://www.eedh.us/feeds/posts/default/2435483653166242961?alt=json",
+   "h": "sha384-NR8tvwOVTMY17rBoRgxA41nVfaD1XFwXCbVG2QjagIE+WcMv393wJzAVpBxQmYr+",
+   "url": "https://web.archive.org/web/20261212150119/https://www.eedh.us/2026/11/el-hombre-que-pagaba-el-correo-como.html"
+  }
  },
  "/2026/11/el-mapa-que-viajaba-por-correo-los.html": {
   "bloque": 978119,
@@ -1110,7 +1141,12 @@
    "n": 52
   },
   "sello": "2026-11-27",
-  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e"
+  "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
+  "wayback": {
+   "fecha": "2026-12-12T15:02:29Z",
+   "h": "sha384-ZIK/IOcl+ZcMT+H5lofChcF8OKi+swunNVxjOjAYa0MLCAUFSKQM/jIIxJ1DacCK",
+   "url": "https://web.archive.org/web/20261212150229/https://www.eedh.us/2026/11/el-mapa-que-viajaba-por-correo-los.html"
+  }
  },
  "/2026/11/el-primer-vicerrector-pedro-luengo-y-el.html": {
   "bloque": 978121,
@@ -1129,7 +1165,13 @@
    "n": 170
   },
   "sello": "2026-11-29",
-  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
+  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
+  "wayback": {
+   "fecha": "2026-12-12T15:06:04Z",
+   "feed": "https://web.archive.org/web/20261212150606/https://www.eedh.us/feeds/posts/default/7719923380689662723?alt=json",
+   "h": "sha384-+gqeKNm7nWLXibNVuz+OW0UBgX1d7FDmRgW/GgAqvCtKr3BfWfZaceo7g9LONGSk",
+   "url": "https://web.archive.org/web/20261212150604/https://www.eedh.us/2026/11/el-primer-vicerrector-pedro-luengo-y-el.html"
+  }
  },
  "/2026/11/el-sabio-de-cumana-humboldt-llega-la.html": {
   "bloque": 978121,
