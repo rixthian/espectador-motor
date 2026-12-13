@@ -1144,6 +1144,7 @@
   "tx": "3e1906a7179f105941db3661ec96dd93ad16467d4226ece8be16acb7f6134d1e",
   "wayback": {
    "fecha": "2026-12-12T15:02:29Z",
+   "feed": "https://web.archive.org/web/20261213055921/https://www.eedh.us/feeds/posts/default/6749394476368578?alt=json",
    "h": "sha384-ZIK/IOcl+ZcMT+H5lofChcF8OKi+swunNVxjOjAYa0MLCAUFSKQM/jIIxJ1DacCK",
    "url": "https://web.archive.org/web/20261212150229/https://www.eedh.us/2026/11/el-mapa-que-viajaba-por-correo-los.html"
   }
@@ -1228,7 +1229,12 @@
    "n": 134
   },
   "sello": "2026-11-28",
-  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
+  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
+  "wayback": {
+   "fecha": "2026-12-13T06:01:55Z",
+   "h": "sha384-EvC6aYZcAy9zIfy0Z1j6QWYOMNAQyHgz7DrrAGrKP1dE7Jilxw9QDR1gRbDoBcSb",
+   "url": "https://web.archive.org/web/20261213060155/https://www.eedh.us/2026/11/escribir-america-sin-verla-la-polemica.html"
+  }
  },
  "/2026/11/la-moneda-que-caracas-pidio-y-la-corona.html": {
   "bloque": 978121,
@@ -1285,7 +1291,12 @@
    "n": 122
   },
   "sello": "2026-11-28",
-  "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7"
+  "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7",
+  "wayback": {
+   "fecha": "2026-12-13T06:07:18Z",
+   "h": "sha384-HVlkoH/NzMAJa5gzoNDyopMrvUK7Zv0OosePUC5q0axAe5TBH4evOUK2slnnw8cR",
+   "url": "https://web.archive.org/web/20261213060718/https://www.eedh.us/2026/11/los-ojos-de-francia-depons-y-dauxion.html"
+  }
  },
  "/2026/11/moneda-de-guerra-lo-que-acunaron.html": {
   "bloque": 978121,
