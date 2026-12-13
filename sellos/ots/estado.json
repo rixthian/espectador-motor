@@ -1191,7 +1191,12 @@
    "n": 126
   },
   "sello": "2026-11-28",
-  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
+  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
+  "wayback": {
+   "fecha": "2026-12-13T21:52:06Z",
+   "h": "sha384-Tk+S/ulZy1ZKpfFv+cRHNw6Ki9W7VT3nXp3kpNDme/az5QqhWuUfJMurwmW9YCIx",
+   "url": "https://web.archive.org/web/20261213215206/https://www.eedh.us/2026/11/el-sabio-de-cumana-humboldt-llega-la.html"
+  }
  },
  "/2026/11/el-sultan-del-sello-llevaba-casi-un-mes.html": {
   "bloque": 978121,
@@ -1253,7 +1258,12 @@
    "n": 60
   },
   "sello": "2026-11-27",
-  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
+  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
+  "wayback": {
+   "fecha": "2026-12-13T21:54:37Z",
+   "h": "sha384-WC0j1PZogftDDIJQoK25f/8+nrokvMml+QJ/uy7rtEuu/1ViwWn5s+IvXpM9kpSu",
+   "url": "https://web.archive.org/web/20261213215437/https://www.eedh.us/2026/11/la-moneda-que-caracas-pidio-y-la-corona.html"
+  }
  },
  "/2026/11/la-perla-que-delataba-al-falsificador.html": {
   "bloque": 978121,
@@ -1334,7 +1344,12 @@
    "n": 64
   },
   "sello": "2026-11-27",
-  "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7"
+  "tx": "050cf2e429614d4100b1ee7adfbb10126b66fa1fca01d2164c4e635ec3d359e7",
+  "wayback": {
+   "fecha": "2026-12-13T22:01:22Z",
+   "h": "sha384-dDJ0cT/3EmomzywspfyJUYJe4iu1bLlNC/gDoaP56N171Xy4MaWeWtODxDP40BjS",
+   "url": "https://web.archive.org/web/20261213220122/https://www.eedh.us/2026/11/pena-de-muerte-al-falsificador-el.html"
+  }
  },
  "/2026/11/quien-escribio-venezuela-cuatro-siglos.html": {
   "bloque": 978741,
