@@ -1244,6 +1244,7 @@
   "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
   "wayback": {
    "fecha": "2026-12-13T06:01:55Z",
+   "feed": "https://web.archive.org/web/20261217001622/https://www.eedh.us/feeds/posts/default/8857037975167755567?alt=json",
    "h": "sha384-EvC6aYZcAy9zIfy0Z1j6QWYOMNAQyHgz7DrrAGrKP1dE7Jilxw9QDR1gRbDoBcSb",
    "url": "https://web.archive.org/web/20261213060155/https://www.eedh.us/2026/11/escribir-america-sin-verla-la-polemica.html"
   }
@@ -1466,7 +1467,12 @@
    "n": 46
   },
   "sello": "2026-11-27",
-  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f"
+  "tx": "41bdfc4a9ac8f514ca28a83e7f7cfcfd4a779d33c7b95fe3a59f79a94354320f",
+  "wayback": {
+   "fecha": "2026-12-17T00:21:12Z",
+   "h": "sha384-bU0cL/Le9D/OoW2ZTS4X9aJK9Z+gJEZGU4yRck2fzCE5rSfclRodbtsC8LOZYSJN",
+   "url": "https://web.archive.org/web/20261217002112/https://www.eedh.us/2026/11/un-sello-de-370-que-valia-diez-centimos.html"
+  }
  },
  "/2026/12/el-dia-que-el-dueno-tomo-el-negocio-1.html": {
   "bloque": 978651,
