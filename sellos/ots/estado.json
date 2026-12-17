@@ -1591,7 +1591,12 @@
    "n": 147
   },
   "sello": "2026-12-04",
-  "tx": "6ff1d1dc0340088947166d7944aeb3c5f1a3cafbba0f0e0101b1f28aad7bfdb2"
+  "tx": "6ff1d1dc0340088947166d7944aeb3c5f1a3cafbba0f0e0101b1f28aad7bfdb2",
+  "wayback": {
+   "fecha": "2026-12-17T13:20:38Z",
+   "h": "sha384-eXdpZSbNJt73+MOJMzSAkZ5KJuFhKSMgklHBQhtSBTgTGGYlHoQ3PqSuM/trC0bE",
+   "url": "https://web.archive.org/web/20261217132038/https://www.eedh.us/2026/12/la-ley-que-nadie-retiro-la-ley-del.html"
+  }
  },
  "/2026/12/sembrar-el-petroleo-cuarenta-anos-de.html": {
   "bloque": 978651,
@@ -1629,6 +1634,11 @@
    "n": 194
   },
   "sello": "2026-12-03",
-  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6"
+  "tx": "6076d914e88afca15d2c052b10051f6711bfd4bd8cb9d0c1f37edf087d63b2f6",
+  "wayback": {
+   "fecha": "2026-12-17T13:22:53Z",
+   "h": "sha384-zJ1QAYrmMh22nXpJAJEskxNZBKiiNP//t4PlZ6vqZizLcyd0tsua1sDNUVi2/C7w",
+   "url": "https://web.archive.org/web/20261217132253/https://www.eedh.us/2026/12/tres-intentos-y-una-firma-1958-el-ano.html"
+  }
  }
 }
