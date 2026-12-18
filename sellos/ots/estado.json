@@ -1616,7 +1616,12 @@
    "n": 136
   },
   "sello": "2026-12-03",
-  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a"
+  "tx": "1f53eb95c93da6dc6b637c525d1d039660556c50758a9812d69c93b6b5c1b49a",
+  "wayback": {
+   "fecha": "2026-12-18T00:43:54Z",
+   "h": "sha384-GS6xIzrMk5waBYgSJ5+qRL3Pu8fhf8BzavwGMAsH69HmlneECqY/MAkztYtwhQ/q",
+   "url": "https://web.archive.org/web/20261218004354/https://www.eedh.us/2026/12/sembrar-el-petroleo-cuarenta-anos-de.html"
+  }
  },
  "/2026/12/tres-intentos-y-una-firma-1958-el-ano.html": {
   "bloque": 978651,
